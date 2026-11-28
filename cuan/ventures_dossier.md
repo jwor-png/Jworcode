@@ -10416,3 +10416,5 @@ Status: logged; no action; John's role question held for John and Shane.
 - 28 Nov 2026: John chose the Range Rover Sport and a company lease; one-page PDF built: cuan/scratch/Company_Lease_Q7_v_Range_Rover_Sport_28Nov2026.pdf (known facts, same-quote table for Audi and Land Rover dealers, accountant questions, pre-signing checks). Nothing committed.
 
 ## 28 Nov 2026 09:07 UTC email check: clean. Only the board email sent to John (07:03) and newsletters; nothing from Pat, Shane, Niall Mackey, Karl Keane, Vincent, Malachy, Walter, UHL or BDO overnight.
+
+## 28 Nov 2026 13:07 UTC email check: clean (Jim FitzPatrick sale, Simple.life promotion, Growth Mindset newsletter). Still no email on the term sheet, Niall Mackey or Karl Keane reply, Shane's Portlaoise visit, Pat, Walter, Vincent, Malachy, UHL or BDO.
