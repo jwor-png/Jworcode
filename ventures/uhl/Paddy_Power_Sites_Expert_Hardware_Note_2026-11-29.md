@@ -4,13 +4,15 @@
 
 29 Nov 2026. For John Webb O'Rourke. Status IN REVIEW. Private and confidential. A first-pass screen, not a property or investment recommendation. Tags: CONFIRMED (search) = several sources agreed in search today; REPORTED = said by John; UNVERIFIED (U) = Meridian's general understanding.
 
+**UPDATE, map screenshot from John (experthardware.ie).** The official map shows about 35 individual pins, a Dublin-area cluster marked 16, and one pin cut off on the east edge, so roughly 50 or more stores, in line with the reported "over 50" and 51 figures. Matching my sites to the pins (approximate, 5 to 10 km accuracy, pins overlap): **a pin lies within about 10 to 12 km of Cavan, Letterkenny, Claremorris and Wexford (Selskar), so those four move out of "Priority" to "Assess (overlap)".** Priority now has four: Kilkenny (John Street), Navan, Macroom and Mitchelstown. A pin also appears near Carlow, Shannon, Galway (Salthill, Huntsman), Bantry and Glanmire, and one on the east edge close to Bray and Greystones. The map does not name towns, so confirm each by tapping the pins on the site or from United Hardware's member list.
+
 ## What the list is
 42 shops transcribed from John's photograph, with addresses and Eircodes. It gives no unit sizes, rents, lease terms, tenure or trading data. The spreadsheet `Paddy_Power_Sites_First_Pass_Screen_2026-11-29.xlsx` holds the transcription and a first-pass sort by location type. Eircodes may contain misreads and the Ballymun one is cut off.
 
 ## First-pass result (location type only, not suitability)
-- **Priority (8):** main-street or town-centre frontage in county or market towns where no Expert Hardware listing was found in search: Cavan, Claremorris, Kilkenny (John Street), Letterkenny, Navan, Selskar (Wexford), Macroom, Mitchelstown. Absence from directories is not proof of none.
+- **Priority (4):** main-street or town-centre frontage in county or market towns with no Expert Hardware pin within about 25 km: Kilkenny (John Street), Navan, Macroom, Mitchelstown. Cavan, Claremorris, Letterkenny and Wexford were here on the directory evidence and moved to overlap after the map.
 - **Assess (17):** could work, needs the checks.
-- **Assess, overlap (6):** Athlone, Hanlons Corner and Phibsboro (near the New Cabra Road listing), Santry, Crumlin and Sarsfield Road (near the Ballyfermot Road listing). Several of these listings are ambiguous (the same address appears under another hardware brand), and Santry's is unreliable (U, directory listings only). Carlow, Ardee, Drogheda, Artane, Sandymount, Ringsend, Greystones and Raheen also have an Expert Hardware listing nearby (see the spreadsheet).
+- **Assess, overlap (10):** Cavan, Claremorris, Letterkenny, Selskar (map pins), Athlone, Hanlons Corner and Phibsboro (near the New Cabra Road listing), Santry, Crumlin and Sarsfield Road (near the Ballyfermot Road listing). Several of these listings are ambiguous (the same address appears under another hardware brand), and Santry's is unreliable (U, directory listings only). Carlow, Ardee, Drogheda, Artane, Sandymount, Ringsend, Greystones and Raheen also have an Expert Hardware listing nearby (see the spreadsheet).
 - **Weaker (11):** shopping-centre units (Ardkeen, Ballymun, Drogheda, Carlow Haddens Centre, Raheen, Ballincollig, Killarney) and very high-rent or small Dublin units (Baggot Street, Greeg Court, Smithfield, Sandymount). Centre units typically restrict loading, hours and fit-out, and are small (U).
 
 ## Four things the list does not settle

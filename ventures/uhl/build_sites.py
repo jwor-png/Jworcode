@@ -48,6 +48,37 @@ R = [
 ("Sandymount","2A Seafort Avenue, Sandymount, Dublin 4., D04 P9V6","Sandymount","Dublin 4","Village street","Weaker","Small premium village unit. Rent high (U)."),
 ]
 
+MAPPIN = {
+"Ardee":"Nearest visible pin ~26 km (map screenshot, approximate)",
+"Ardkeen":"Nearest visible pin ~28 km (approx.)",
+"Athlone":"Pin ~22 km east of Athlone, probably Moate or the Athlone area (approx.)",
+"Boyne Centre Drogheda":"Nearest visible pin ~46 km (approx.)",
+"Carlow":"Pin ~11 km, probably the Carlow Retail Park listing (approx.)",
+"Cavan":"Pin ~12 km, likely Cavan town or adjacent (approx.)",
+"Claremorris":"Pin ~12 km, likely Claremorris or adjacent (approx.)",
+"Greystones":"Pin on the east edge ~7 km, probably Bray (approx.)",
+"John Street Kilkenny":"Nearest visible pin ~27 km (approx.)",
+"Letterkenny":"Pin ~10 km, likely Letterkenny or adjacent (approx.)",
+"Navan":"Nearest visible pin ~46 km (approx.)",
+"Selskar":"Pin ~8 km, likely Wexford town area (approx.)",
+"Macroom":"Nearest visible pin ~35 km (approx.)",
+"Mitchelstown":"Nearest visible pin ~28 km (approx.)",
+"Bantry":"Pin ~11 km (West Cork) (approx.)",
+"Park Road Killarney":"Nearest visible pin ~29 km (approx.)",
+"Raheen":"Nearest visible pin ~23 km (approx.)",
+"Bogside House":"Nearest visible pin ~23 km (approx.)",
+"Fergus Drive Shannon":"Pin ~10 km (approx.)",
+"Salthill":"Pin ~14 km (Galway area) (approx.)",
+"Huntsman":"Pin ~14 km (Galway area) (approx.)",
+"Tramore":"Nearest visible pin ~39 km (approx.)",
+"St Johns Park":"Nearest visible pin ~28 km (approx.)",
+"Ballincolling West":"Nearest visible pin ~25 km (approx.)",
+"Glanmire":"Pin ~13 km north of Cork city (approx.)",
+"Rush":"Nearest non-Dublin pin ~63 km. The Dublin cluster is not resolved",
+}
+FIT_OVERRIDE = {"Cavan":"Assess (overlap)","Letterkenny":"Assess (overlap)","Claremorris":"Assess (overlap)","Selskar":"Assess (overlap)"}
+R=[(r[0],r[1],r[2],r[3],r[4],FIT_OVERRIDE.get(r[0],r[5]),r[6]) for r in R]
+
 # Expert Hardware (not Expert Electrical) presence near each site, from directory listings only. Absence means none found in search, not proof of none.
 OV = {
 "Athlone":"Athlone listed in a search summary (address not seen). Confirm (U).",
@@ -70,15 +101,15 @@ OV = {
 "Blanchardstown Village":"Dublin 15 area: none found in search (U).",
 }
 wb=openpyxl.Workbook(); ws=wb.active; ws.title="Sites (first pass)"
-hdr=["#","Shop name (as shown)","Address (as shown)","Town or area","County or Dublin district","Setting","First-pass format fit","Reason (location type only)","Expert Hardware nearby? (directory evidence, NOT Expert Electrical)","Checks before any view is formed"]
+hdr=["#","Shop name (as shown)","Address (as shown)","Town or area","County or Dublin district","Setting","First-pass format fit","Reason (location type only)","Expert Hardware nearby? (directories, NOT Expert Electrical)","Expert Hardware website map pin (screenshot, approximate)","Checks before any view is formed"]
 ws.append(hdr)
 checks="Unit size, floor plan, loading, parking, lease term and break dates, rent, rent review, freehold or leasehold, planning history, local hardware competition, population and catchment, existing UH or Expert store within 10 km"
 for i,r in enumerate(R,1):
-    ws.append([i,r[0],r[1],r[2],r[3],r[4],r[5],r[6],OV.get(r[0],"None found in search. Not proof of none (U)."),checks])
+    ws.append([i,r[0],r[1],r[2],r[3],r[4],r[5],r[6],OV.get(r[0],"None found in search. Not proof of none (U)."),MAPPIN.get(r[0],"Dublin area: the map shows one cluster of 16 pins. Individual stores not resolved (U)."),checks])
 fill=PatternFill("solid",fgColor="1F3A5F")
 for c in ws[1]:
     c.font=Font(bold=True,color="FFFFFF"); c.fill=fill; c.alignment=Alignment(wrap_text=True,vertical="top")
-widths=[4,22,52,22,18,24,16,50,50,50]
+widths=[4,22,52,22,18,24,16,50,50,45,50]
 for i,w in enumerate(widths,1): ws.column_dimensions[get_column_letter(i)].width=w
 for row in ws.iter_rows(min_row=2):
     for c in row: c.alignment=Alignment(wrap_text=True,vertical="top")
@@ -134,6 +165,7 @@ notes=["First-pass screen of the shop list John supplied (photograph of a spread
 "Two rows in the photo show partial notes in a further column (F/ at Tramore, F/H at Crumlin). If these mean freehold, there is no lease to assign. Check the missing columns.",
 "EXPERT HARDWARE IS NOT EXPERT ELECTRICAL. expert.ie, the 67-71 store electrical chain, is a different group and has been excluded. The Expert Hardware sheet lists only listings named Expert Hardware or an Expert Hardware member name. It is NOT an official list: the store locator could not be opened from this environment, and the directory listings are partial, may be out of date and some are ambiguous. United Hardware, as owner of Expert Hardware, holds the authoritative member list.",
 "Expert Hardware is a co-operative buying group for independently owned hardware and DIY stores. It is not itself a store operator. A taken-over unit would be run by an independent member.",
+"MAP SCREENSHOT (29 Nov, John): the official experthardware.ie map shows about 35 individual pins plus a Dublin-area cluster marked 16 and one pin cut off on the east edge, so roughly 50 or more stores, consistent with the reported figures. Pin positions were estimated from the image against city dots, accuracy about 5 to 10 km, and pins overlap, so the map column is approximate. The towns are not named on the map and the store list was not captured. Zoom or tap each pin on the site to get names.",
 "Tags: (U) unverified. Meridian Intelligence, private and confidential, status IN REVIEW."]
 for n in notes: ws2.append([n])
 ws2.column_dimensions["A"].width=150
