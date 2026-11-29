@@ -1,10 +1,16 @@
 # Board: Live Dashboard
 
-**As at Sat 28 Nov 2026, 05:13.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Sun 29 Nov 2026, 05:13.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
 
-## Sat 28 Nov (from Fri 27 Nov evening)
+## Sun 29 Nov
+- **Today: email Vincent Leonard the Golden Generation 16-week emails and slides** (before the Wed 2 Dec 3pm Limerick session); agree with Shane first; do not name United Hardware or Paul Candon in the material without consent.
+- **Shane's IP transfer was planned for today (Sun 29 Nov):** John wants a long gap before any money moves (Pat flagged this as the main tax timing issue); no word seen; money and AIB personal account for Shane still to settle.
+- Overnight (to 05:13): nothing substantive. Google Apps Script failure notice ("Untitled project", 23:46; probably the Velocity Gmail script, already tracked as blocked) and another unsolicited hello@my.simple.life "Order update" (do not click). Still no email on the term sheet, Niall Mackey or Karl Keane reply, Shane's Portlaoise visit, or Walter's A1 confirmation.
+- Carried from Sat 28: check John's page-1 date on the Asterial Labs A1 (should read 11 Nov); Malachy Harkin call back; solar, battery and wind enquiry (needs location, field status, usage); Range Rover Sport and Q7 lease quotes (after cleared funds only).
+
+## Sat 28 Nov (from Fri 27 Nov evening; carried)
 - **Sun 29 Nov: email Vincent Leonard the Golden Generation 16-week emails and slides** before the **Wed 2 Dec 3pm** hands-on session in Limerick city centre (Clean Habit AI orchestration and CRM; bring laptop). Agree with Shane first; no fees, entity or terms agreed. Flags: Fathom recap names United Hardware and its CEO's "co-op will fail in 3 years" remark (Paul Candon's consent not given); call was recorded, share link in Gmail (do not forward); recap says an audit/risk committee was "unnecessary" (check it was not about Noesis or Asterial).
 - **Asterial Labs Form A1 (SR10311493):** Walter (Pat's accounts) 27 Nov: must be dated 11 Nov, page 1 only; Shane scanned and sent it 14:28; check John's own page-1 date; original by post.
 - **Term sheet expiry (Fri 27 Nov 17:00) passed:** no email seen; status unknown: ask Shane. Currency flag (euro 35m net in plan v7 against sterling in the AIB email) still to settle.
