@@ -1,14 +1,16 @@
 # NOTE: PADDY POWER SHOP LIST AND THE EXPERT HARDWARE OPPORTUNITY
 
+**CORRECTION, 29 Nov (second version).** The first version cited expert.ie as the Expert Hardware website. **expert.ie is Expert Electrical, a different group.** That source is removed. The overlap flags were rechecked against listings named Expert Hardware only, and the results are in the spreadsheet's new sheet. Expert Electrical's 67 to 71 stores are not included anywhere.
+
 29 Nov 2026. For John Webb O'Rourke. Status IN REVIEW. Private and confidential. A first-pass screen, not a property or investment recommendation. Tags: CONFIRMED (search) = several sources agreed in search today; REPORTED = said by John; UNVERIFIED (U) = Meridian's general understanding.
 
 ## What the list is
 42 shops transcribed from John's photograph, with addresses and Eircodes. It gives no unit sizes, rents, lease terms, tenure or trading data. The spreadsheet `Paddy_Power_Sites_First_Pass_Screen_2026-11-29.xlsx` holds the transcription and a first-pass sort by location type. Eircodes may contain misreads and the Ballymun one is cut off.
 
 ## First-pass result (location type only, not suitability)
-- **Priority (9):** main-street or town-centre frontage in county or market towns: Athlone, Cavan, Claremorris, Kilkenny (John Street), Letterkenny, Navan, Selskar (Wexford), Macroom, Mitchelstown.
+- **Priority (8):** main-street or town-centre frontage in county or market towns where no Expert Hardware listing was found in search: Cavan, Claremorris, Kilkenny (John Street), Letterkenny, Navan, Selskar (Wexford), Macroom, Mitchelstown. Absence from directories is not proof of none.
 - **Assess (17):** could work, needs the checks.
-- **Assess, overlap (5):** Hanlons Corner and Phibsboro (near Cabra), Santry, Crumlin, Sarsfield Road (Ballyfermot). A directory shows an Expert Hardware in Cabra, Crumlin, Ballyfermot and at Omni Park Santry (U, directory listings only).
+- **Assess, overlap (6):** Athlone, Hanlons Corner and Phibsboro (near the New Cabra Road listing), Santry, Crumlin and Sarsfield Road (near the Ballyfermot Road listing). Several of these listings are ambiguous (the same address appears under another hardware brand), and Santry's is unreliable (U, directory listings only). Carlow, Ardee, Drogheda, Artane, Sandymount, Ringsend, Greystones and Raheen also have an Expert Hardware listing nearby (see the spreadsheet).
 - **Weaker (11):** shopping-centre units (Ardkeen, Ballymun, Drogheda, Carlow Haddens Centre, Raheen, Ballincollig, Killarney) and very high-rent or small Dublin units (Baggot Street, Greeg Court, Smithfield, Sandymount). Centre units typically restrict loading, hours and fit-out, and are small (U).
 
 ## Four things the list does not settle
@@ -31,6 +33,6 @@ Unit sizes and floor plans, rent and rent reviews, lease expiry and break dates,
 This is a United Hardware management matter. John is a director of United Hardware and chairs its Audit and Risk Committee, so any work should be requested and received through the chief executive, kept apart from Meridian's and Noesis's work, and not used in public posts. If Meridian were paid by United Hardware for this, the conflict and independence point recorded earlier would apply.
 
 ## Verification record
-Four searches on 29 Nov 2026: the Expert Hardware acquisition, Expert Hardware store locations, Paddy Power closures, and betting-shop planning use. No lease, planning file or sizes were seen. Sources: [Irish Examiner on the deal](https://www.irishexaminer.com/business/companies/arid-41860965.html); [CCPC M/26/016](https://www.ccpc.ie/business/mergers-acquisitions/merger-notifications/m-26-016-united-hardware-expert-hardware); [Irish Examiner on Paddy Power closures](https://www.irishexaminer.com/business/companies/arid-41906200.html); [Irish Times on Paddy Power's retreat](https://www.irishtimes.com/business/2026/09/05/paddy-powers-long-goodbye-from-betting-shops-accelerates/); [planning case PL04.246261](https://www.pleanala.ie/en-ie/case/246261); [Expert Hardware about us](https://expert.ie/about-us).
+Four searches on 29 Nov 2026: the Expert Hardware acquisition, Expert Hardware store locations, Paddy Power closures, and betting-shop planning use. No lease, planning file or sizes were seen. Sources: [Irish Examiner on the deal](https://www.irishexaminer.com/business/companies/arid-41860965.html); [CCPC M/26/016](https://www.ccpc.ie/business/mergers-acquisitions/merger-notifications/m-26-016-united-hardware-expert-hardware); [Irish Examiner on Paddy Power closures](https://www.irishexaminer.com/business/companies/arid-41906200.html); [Irish Times on Paddy Power's retreat](https://www.irishtimes.com/business/2026/09/05/paddy-powers-long-goodbye-from-betting-shops-accelerates/); [planning case PL04.246261](https://www.pleanala.ie/en-ie/case/246261).
 
 *Meridian Intelligence. 29 Nov 2026.*

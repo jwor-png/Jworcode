@@ -6,7 +6,7 @@ from openpyxl.utils import get_column_letter
 R = [
 ("Ardee","Ashwalk, Ardee, Co. Louth","Ardee","Louth","Town (development address)","Assess","Town address in a county market town. Ashwalk may be a parade or development, so check frontage."),
 ("Ardkeen","Unit 1 Beech House, Ardkeen SC, Dunmore Road, Co. Waterford, X91 DD27","Ardkeen, Waterford","Waterford","Shopping centre unit","Weaker","Centre unit: mall rules, limited loading and trading hours, small floor typical (U)."),
-("Athlone","2 Dublin Gate Street, Athlone, Co Westmeath, N37 D789","Athlone","Westmeath","Town centre street","Priority","Main-street frontage in a large midlands town."),
+("Athlone","2 Dublin Gate Street, Athlone, Co Westmeath, N37 D789","Athlone","Westmeath","Town centre street","Assess (overlap)","Main-street frontage in a large midlands town."),
 ("Baggot Street Upper","40 Upper Baggot Street, Baggot Street, Dublin 4, D04 H920","Baggot St, Dublin 4","Dublin 4","Dublin city street","Weaker","Prime office and residential area, very high rent, little loading. Low likelihood of a hardware store working (U)."),
 ("Ballymun Plaza","Unit 2B, Ballymun Plaza, Ballymun Rd, Dublin 11, Ballymun, Dublin 11, D09 AC9 (cut off in photo)","Ballymun","Dublin 11","Shopping centre unit","Weaker","Centre unit. Eircode truncated in the photo."),
 ("Blanchardstown Village","Adj Kasks Public House, Main Street, Blanchardstown, Dublin 15, D15 NHP1","Blanchardstown Village","Dublin 15","Village main street","Assess","Village main street frontage in a large suburb. Check parking and loading."),
@@ -47,16 +47,38 @@ R = [
 ("Rathfarnham","52 Main Street, Rathfarnham, Dublin 14, D14 P2HP","Rathfarnham","Dublin 14","Village main street","Assess","Affluent village main street. Check rent and loading."),
 ("Sandymount","2A Seafort Avenue, Sandymount, Dublin 4., D04 P9V6","Sandymount","Dublin 4","Village street","Weaker","Small premium village unit. Rent high (U)."),
 ]
+
+# Expert Hardware (not Expert Electrical) presence near each site, from directory listings only. Absence means none found in search, not proof of none.
+OV = {
+"Athlone":"Athlone listed in a search summary (address not seen). Confirm (U).",
+"Carlow":"Directory lists an Expert Hardware at Carlow Retail Park, Carlow (U).",
+"Ardee":"A directory shows 'Expert Hardware - Ardee' with no address. Ferdia Homevalue (a United Hardware brand) also trades in Ardee (U).",
+"Boyne Centre Drogheda":"Directory listings show Expert Hardware names around Drogheda and a branch at Dunleer Business Park, Co Louth. Addresses ambiguous (U).",
+"Hanlons Corner":"Listing at 56 New Cabra Road, Dublin 7. The same address also appears as Macs Hardware, so the brand is ambiguous (U).",
+"Phibsboro":"As Hanlons Corner: 56 New Cabra Road listing, brand ambiguous (U).",
+"Sarsfield Road":"Listing at 349 Ballyfermot Road, Dublin 10. The same address also appears as Boland's Hardware, so ambiguous (U).",
+"Crumlin - Clonard Rd.":"Listing 'Expert Hardware, Crumlin Village', no street address. Kimmage listing (Unit 9 Sundrive Rd) also near (U).",
+"Santry":"Listing at Omni Park Shopping Centre, Santry. Source is unreliable (U).",
+"The Goblet Artane":"Listing at 437B Howth Road, Raheny, Dublin 5, close to Artane (U).",
+"Sandymount":"Listings at Donnybrook (D4) and Ranelagh (D6), a few km away (U).",
+"Ringsend":"Listings at Donnybrook (D4) a few km away (U).",
+"Baggot Street Upper":"Listings at Donnybrook and Ranelagh nearby (U).",
+"Rathfarnham":"Listings at Kimmage (Sundrive Rd) and Rathmines nearby. A different business (Devines) trades in Rathfarnham (U).",
+"Greystones":"Williams Expert Hardware listed at Bray Retail Park and an Expert Hardware website listing in Wicklow town, both near Greystones (U).",
+"Raheen":"A listing at Unit 1A Eastway Business Park, Ballysimon Road, Limerick, some km away (U).",
+"Rush":"Listings at Baldoyle, Howth, Raheny in north Dublin, some distance away (U).",
+"Blanchardstown Village":"Dublin 15 area: none found in search (U).",
+}
 wb=openpyxl.Workbook(); ws=wb.active; ws.title="Sites (first pass)"
-hdr=["#","Shop name (as shown)","Address (as shown)","Town or area","County or Dublin district","Setting","First-pass format fit","Reason (location type only)","Checks before any view is formed"]
+hdr=["#","Shop name (as shown)","Address (as shown)","Town or area","County or Dublin district","Setting","First-pass format fit","Reason (location type only)","Expert Hardware nearby? (directory evidence, NOT Expert Electrical)","Checks before any view is formed"]
 ws.append(hdr)
 checks="Unit size, floor plan, loading, parking, lease term and break dates, rent, rent review, freehold or leasehold, planning history, local hardware competition, population and catchment, existing UH or Expert store within 10 km"
 for i,r in enumerate(R,1):
-    ws.append([i,r[0],r[1],r[2],r[3],r[4],r[5],r[6],checks])
+    ws.append([i,r[0],r[1],r[2],r[3],r[4],r[5],r[6],OV.get(r[0],"None found in search. Not proof of none (U)."),checks])
 fill=PatternFill("solid",fgColor="1F3A5F")
 for c in ws[1]:
     c.font=Font(bold=True,color="FFFFFF"); c.fill=fill; c.alignment=Alignment(wrap_text=True,vertical="top")
-widths=[4,22,52,22,18,24,16,60,60]
+widths=[4,22,52,22,18,24,16,50,50,50]
 for i,w in enumerate(widths,1): ws.column_dimensions[get_column_letter(i)].width=w
 for row in ws.iter_rows(min_row=2):
     for c in row: c.alignment=Alignment(wrap_text=True,vertical="top")
@@ -64,12 +86,53 @@ colors={"Priority":"C6E0B4","Assess":"FFF2CC","Assess (overlap)":"FCE4D6","Weake
 for row in ws.iter_rows(min_row=2):
     row[6].fill=PatternFill("solid",fgColor=colors[row[6].value])
 ws.freeze_panes="C2"
+ws3=wb.create_sheet("Expert Hardware (directory)")
+ws3.append(["Location as listed","Listing name","County","Source type","Confidence"])
+E=[
+("Baldoyle, Brookstone Rd, Dublin 13","Expert Hardware","Dublin","Directory (Golden Pages)","Medium"),
+("56 New Cabra Road, Dublin 7","Expert Hardware (same address also shown as Macs Hardware)","Dublin","Directory (LocalMint, Golden Pages)","Low, brand ambiguous"),
+("349 Ballyfermot Road, Dublin 10","Expert Hardware (same address also shown as Boland's Hardware)","Dublin","Directory (LocalMint)","Low, brand ambiguous"),
+("Unit 9 Sundrive Road, Kimmage, Dublin 12","Expert Hardware Kimmage","Dublin","Directory (Golden Pages)","Medium"),
+("Crumlin Village, Dublin 12 (no street address)","Expert Hardware","Dublin","Directory","Low"),
+("Omni Park Shopping Centre, Santry","Expert Hardware Santry","Dublin","Waste directory only","Low, unreliable"),
+("Donnybrook, Dublin 4","Expert Hardware Donnybrook (a company named Expert Hardware Donnybrook Limited also appears)","Dublin","Directory","Medium"),
+("Inchicore, Dublin 8","Expert Hardware Inchicore","Dublin","Directory","Medium"),
+("Howth, Dublin 13","Expert Hardware Howth","Dublin","Directory","Medium"),
+("437B Howth Road, Raheny, Dublin 5","Expert Hardware Raheny","Dublin","Directory","Medium"),
+("Ranelagh, Dublin 6","Expert Hardware (Ranelagh)","Dublin","Directory","Low"),
+("Rathmines, Dublin 6","Expert Hardware, Rathmines","Dublin","Facebook page","Low"),
+("Carlow Retail Park, Carlow Town","Expert Hardware","Carlow","Directory","Low"),
+("Kilmuckridge, Litter Beg, Gorey","Hammels Expert Hardware","Wexford","Waste directory","Medium"),
+("Bray Retail Park, Southern Cross Rd, Bray","Williams Expert Hardware","Wicklow","Waste directory","Medium"),
+("Abbey Street, Wicklow","O'Reilly Hardware & DIY (listing shows experthardware.ie)","Wicklow","Directory","Medium"),
+("Main Street, Monasterevin","Williams Expert Hardware","Kildare","Waste directory","Medium"),
+("Circular Road, Kilkee","Williams Expert Hardware","Clare","Directory (Golden Pages)","Medium"),
+("Unit 1A Eastway Business Park, Ballysimon Rd, Limerick","Expert Hardware (listing name unclear)","Limerick","Waste directory","Low"),
+("Main Street, Dingle","Expert Hardware","Kerry","Waste directory","Low"),
+("Waterville and Murreigh","Daly's Expert Hardware","Kerry","Directory (verified listing)","Medium"),
+("Dunmanway (address ambiguous)","Donoghue's Expert Hardware","Cork","Waste directory","Low"),
+("Forge Hill, Airport Road, Ballyphehane, Cork","Williams Expert Hardware (probable)","Cork","Waste directory","Low"),
+("Dunleer Business Park, Unit 1","Expert Hardware Dunleer","Louth","Directory (Golden Pages)","Medium"),
+("Mell, Drogheda; Drogheda Retail Park (ambiguous)","Donoghue's / Hammels Expert Hardware","Louth","Waste directory","Low, ambiguous"),
+("Ardee (no address)","Expert Hardware - Ardee","Louth","Directory (LocalMint)","Low"),
+("Lower Main Street, Granard","Donoghue's Expert Hardware","Longford","Waste directory","Medium"),
+("Garryshane, Donohill","Donoghue's Expert Hardware","Tipperary","Waste directory","Low"),
+("Fough West, Oughterard","Oughterard Expert Hardware & Building Supplies","Galway","Waste directory","Medium"),
+("Athlone and Clara (addresses not seen)","Expert Hardware","Westmeath, Offaly","Search summary","Low"),
+]
+for e in E: ws3.append(list(e))
+for c in ws3[1]:
+    c.font=Font(bold=True,color="FFFFFF"); c.fill=fill; c.alignment=Alignment(wrap_text=True,vertical="top")
+for i,w in enumerate([50,60,16,34,22],1): ws3.column_dimensions[get_column_letter(i)].width=w
+for row in ws3.iter_rows(min_row=2):
+    for c in row: c.alignment=Alignment(wrap_text=True,vertical="top")
 ws2=wb.create_sheet("Read me")
 notes=["First-pass screen of the shop list John supplied (photograph of a spreadsheet, 29 Nov 2026).",
 "Transcribed from a photograph. Eircodes may contain misreads (letter O versus zero). The Ballymun Eircode is cut off. Verify against the source file.",
 "The fit column is based ONLY on the type of location shown by the address. It is NOT a suitability finding. The list gives no unit size, rent, lease term, tenure, trading history or catchment data.",
 "Priority = main-street or town-centre frontage in a county or market town. Assess = could work, needs the checks. Assess (overlap) = a directory listing shows an Expert Hardware nearby (unverified). Weaker = shopping centre unit or very high rent area.",
 "Two rows in the photo show partial notes in a further column (F/ at Tramore, F/H at Crumlin). If these mean freehold, there is no lease to assign. Check the missing columns.",
+"EXPERT HARDWARE IS NOT EXPERT ELECTRICAL. expert.ie, the 67-71 store electrical chain, is a different group and has been excluded. The Expert Hardware sheet lists only listings named Expert Hardware or an Expert Hardware member name. It is NOT an official list: the store locator could not be opened from this environment, and the directory listings are partial, may be out of date and some are ambiguous. United Hardware, as owner of Expert Hardware, holds the authoritative member list.",
 "Expert Hardware is a co-operative buying group for independently owned hardware and DIY stores. It is not itself a store operator. A taken-over unit would be run by an independent member.",
 "Tags: (U) unverified. Meridian Intelligence, private and confidential, status IN REVIEW."]
 for n in notes: ws2.append([n])
@@ -78,4 +141,4 @@ for row in ws2.iter_rows():
     for c in row: c.alignment=Alignment(wrap_text=True,vertical="top")
 wb.save("Paddy_Power_Sites_First_Pass_Screen_2026-11-29.xlsx")
 from collections import Counter
-print(len(R), Counter(r[5] for r in R))
+print(len(R), Counter(r[5] for r in R), len(E))
