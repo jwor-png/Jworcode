@@ -10528,3 +10528,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Fabrica AI: open as the third bank account, get the forms.
 - Counsel (log): Malachy knows Tom Lawless (Kirkland and Ellis, London); recommends Orlaith O'Brien (BHSM solicitors, Dublin) to act for the Noesis group opposite Kirkland and Ellis. Spelling and firm to confirm. Not yet engaged; nothing committed without Shane.
 - To do: text PJ Byrne; meet Mike Mulvihill; email Fintan Shine; Dr Khan (skin test); Christy Crowley, Bantry (lands at Portauns, possible house planning); MWCF fashion show ticket; contact Mayor John Moran re Limerick City property (name to confirm); Sean O'Sullivan under Velocity (detail to come); Shane apartment: Malachy recommends the casino complex, Maynooth (confirm); UHL: Paddy Power Shops, expert hardware.
+
+- AHL additions (30 Nov): Ignatius Cahill share transfer; BDO re options for the Magna property.
