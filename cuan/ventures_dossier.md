@@ -10530,3 +10530,6 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - To do: text PJ Byrne; meet Mike Mulvihill; email Fintan Shine; Dr Khan (skin test); Christy Crowley, Bantry (lands at Portauns, possible house planning); MWCF fashion show ticket; contact Mayor John Moran re Limerick City property (name to confirm); Sean O'Sullivan under Velocity (detail to come); Shane apartment: Malachy recommends the casino complex, Maynooth (confirm); UHL: Paddy Power Shops, expert hardware.
 
 - AHL additions (30 Nov): Ignatius Cahill share transfer; BDO re options for the Magna property.
+
+## 30 Nov 2026 Daily page draft 9
+- Notes box moved up under Paritas AI and Mac Enterprises (space left by the Noesis group). New boxes in its place: ILEX Healthcare (salary and money owed to me) and Midleton Primary Care Centre (development commencement notice served, to confirm; PCC tender process: search online; TUSLA tenders: enquire if ILEX successful).
