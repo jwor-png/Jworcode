@@ -10543,3 +10543,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Draft 9: UHL AGM added (30 Nov, John). Date not given.
 
 - Draft 9: UHL AGM removed from the page (John: AGM is June 2027).
+
+- Draft 9: Midleton PCC development, PCC tender process and TUSLA tenders moved under ILEX Healthcare (one box); separate Midleton box removed.
