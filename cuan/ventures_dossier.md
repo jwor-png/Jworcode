@@ -10541,3 +10541,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Draft 9 Legacy Debt edits (30 Nov, John): pay-when-able now Nigel Roche only (Keith Hogan, Clinton Tiernan removed); Lisa Doyle wages claim, Milltown fees and BOI loan thread removed from the page. Still on the board and records.
 
 - Draft 9: UHL AGM added (30 Nov, John). Date not given.
+
+- Draft 9: UHL AGM removed from the page (John: AGM is June 2027).
