@@ -10505,3 +10505,7 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ## 30 Nov 2026 (evening): daily page design draft 4
 - John's changes to draft 3 applied: creed line larger with 1) to 6); week strip: Mon 30 and Tue 1 home office; Wed 2 1pm lunch (Yuxel, spelling to confirm) and 3pm Vincent, Limerick; Thu 3 UHL conference and awards at Lyrath, Kilkenny; Fri 4 home from Kilkenny; Sat 5 Tim's anniversary mass 7pm (to confirm); Sun 6 blank; the Shane call and the readiness review removed from the strip; Noesis header comment removed; Mac Enterprises moved inside the Matutina AI card; small notes after UHL, AHL and Meridian headings removed; bottom boxes deepened to fill the page. File: cuan/scratch/Daily_Page_Design_Draft4_30Nov2026.pdf. John to print now (grandson visiting); detail comments to follow.
+
+## 30 Nov 2026 17:08 UTC email check
+- **Ballyneety Golf Club Men's Club AGM: Tue 1 Dec at 7pm** (reminder 14:41 and last year's minutes 14:51). Not on the draft 4 week strip (Tue 1 shows home office): ask John whether he is attending.
+- Nothing from Shane, Pat, Walter, Niall Mackey, Karl Keane, Diarmuid, Vincent (since the forwards logged at 13:10), Malachy, UHL or BDO. No term sheet email yet. UHL members' price lists, Substack, Simple.life ("profile reviewed": unsolicited, do not click) and other promotions only.
