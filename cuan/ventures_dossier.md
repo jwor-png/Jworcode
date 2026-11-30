@@ -10551,3 +10551,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Draft 9: Velocity AI: Sean O'Sullivan, call him about the Velocity training proposal.
 
 - Draft 9 Velocity AI clean-up (30 Nov, John): removed Johnny voice note; the Barber Republic paragraph (third invoice dispute, Reuzel letter of intent, investor document, replies to John Jones and Anthony Laban, discretionary POA for Johnny); the UHL audit tender / Velocity AI training / Intelligence Concierge, Ambrion, Skillnets item; the Velocity and SPA collaboration document; phone Pat McGrath (now under Meridian). Ger Blake Decision Brief (overdue 29 Oct) moved to Meridian Intelligence. All remain on the board and in records.
+
+- Draft 9 AHL (30 Nov, John): added pay directors' fees for 2026 and travelling expenses; pay rebate retention monies to members. AHL box complete for now.
