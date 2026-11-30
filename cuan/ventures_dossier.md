@@ -10509,3 +10509,7 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 ## 30 Nov 2026 17:08 UTC email check
 - **Ballyneety Golf Club Men's Club AGM: Tue 1 Dec at 7pm** (reminder 14:41 and last year's minutes 14:51). Not on the draft 4 week strip (Tue 1 shows home office): ask John whether he is attending.
 - Nothing from Shane, Pat, Walter, Niall Mackey, Karl Keane, Diarmuid, Vincent (since the forwards logged at 13:10), Malachy, UHL or BDO. No term sheet email yet. UHL members' price lists, Substack, Simple.life ("profile reviewed": unsolicited, do not click) and other promotions only.
+
+## 30 Nov 2026 Daily page draft 5
+- Noesis group block rebuilt to match Shane's 14 Nov tree (five columns: Asterial with Labs nested, Phronethos, Zubelsala, SanCelvio; Soliditas, Praeco, Táirseach, Sensai; Inneall, Fabrica, Velocity; Verdeur, Paritas; Matutina with Mac Enterprises outside the group).
+- SanCelvio: Childen, Vatican approach and working group added. Golden Generation (Vincent) moved from Velocity AI to Verdeur AI. Northstone removed from Legacy Debt (it belongs with Smyths and AHL).
