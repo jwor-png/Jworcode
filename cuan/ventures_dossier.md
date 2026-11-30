@@ -10522,3 +10522,9 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Detail from Friday's "Live but not scheduled today" page and the Daily Tree (red writing ignored, John to dictate that later) allocated into the project boxes. One page at about 9 point print (smaller than draft 6).
 - Northstone claim sits in AHL under Smyths (John's instruction), not Legacy Debt.
 - Held and not listed, per John's instruction: Shane's investor notes (ODIN 20 percent).
+
+## 30 Nov 2026 Daily page draft 8 (John's dictated red-writing items)
+- Priority: AIB account, awaiting the link. John to correct his email display name (shows "first name, last name").
+- Fabrica AI: open as the third bank account, get the forms.
+- Counsel (log): Malachy knows Tom Lawless (Kirkland and Ellis, London); recommends Orlaith O'Brien (BHSM solicitors, Dublin) to act for the Noesis group opposite Kirkland and Ellis. Spelling and firm to confirm. Not yet engaged; nothing committed without Shane.
+- To do: text PJ Byrne; meet Mike Mulvihill; email Fintan Shine; Dr Khan (skin test); Christy Crowley, Bantry (lands at "Port Downs", possible house planning; place name to confirm); MWCF fashion show ticket; contact Mayor John Moran re Limerick City property (name to confirm); Sean O'Sullivan under Velocity (detail to come); Shane apartment: Malachy recommends the casino complex, Maynooth (confirm); UHL: Paddy Power Shops, expert hardware.
