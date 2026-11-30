@@ -10533,3 +10533,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ## 30 Nov 2026 Daily page draft 9
 - Notes box moved up under Paritas AI and Mac Enterprises (space left by the Noesis group). New boxes in its place: ILEX Healthcare (salary and money owed to me) and Midleton Primary Care Centre (development commencement notice served, to confirm; PCC tender process: search online; TUSLA tenders: enquire if ILEX successful).
+
+- Draft 9 edits (30 Nov): Unpaid Roles lists Tangible Ireland Group and Kilmallock Water; Croom lands adjoining the hospital moved under ILEX Healthcare (ask Yuxel); AHL: Mulvey's added to the Northstone claim, and AHL debt due to the group.
