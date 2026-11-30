@@ -10547,3 +10547,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Draft 9: Midleton PCC development, PCC tender process and TUSLA tenders moved under ILEX Healthcare (one box); separate Midleton box removed.
 
 - Draft 9: BARPAT Pharma (liquidation, John's loan included) added under ILEX Healthcare.
+
+- Draft 9: Velocity AI: Sean O'Sullivan, call him about the Velocity training proposal.
