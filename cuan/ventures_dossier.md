@@ -10513,3 +10513,7 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 ## 30 Nov 2026 Daily page draft 5
 - Noesis group block rebuilt to match Shane's 14 Nov tree (five columns: Asterial with Labs nested, Phronethos, Zubelsala, SanCelvio; Soliditas, Praeco, Táirseach, Sensai; Inneall, Fabrica, Velocity; Verdeur, Paritas; Matutina with Mac Enterprises outside the group).
 - SanCelvio: Childen, Vatican approach and working group added. Golden Generation (Vincent) moved from Velocity AI to Verdeur AI. Northstone removed from Legacy Debt (it belongs with Smyths and AHL).
+
+## 30 Nov 2026 Daily page draft 6
+- Friday 27 Nov sheet items allocated to the project boxes (Noesis bar, Asterial, Labs, SanCelvio, Táirseach, Velocity, Verdeur, UHL, AHL, Julianstown, Shane Personal, Me and Family, Legacy Debt). Tangible Ireland Group added to Unpaid Roles with MWCF and KEED.
+- Not carried: John Lynch send-statement and Maria Greenisle call (struck through by John on the print), Niall Mackey email (done 26 Nov), Priority order D and Creed section E (the page itself replaces them).
