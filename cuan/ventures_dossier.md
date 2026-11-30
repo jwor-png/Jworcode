@@ -10539,3 +10539,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Draft 9 edits (30 Nov): Pat McGrath follow-up moved from UHL to Meridian Intelligence; UHL: Maria and Greenisle Hotel complaint (Mahek), risk register review; Armagh (24 Nov) moved to SanCelvio Childen (met Archbishop Martin with Shane). John's message cut off after "and" under UHL: awaiting the rest.
 
 - Draft 9 Legacy Debt edits (30 Nov, John): pay-when-able now Nigel Roche only (Keith Hogan, Clinton Tiernan removed); Lisa Doyle wages claim, Milltown fees and BOI loan thread removed from the page. Still on the board and records.
+
+- Draft 9: UHL AGM added (30 Nov, John). Date not given.
