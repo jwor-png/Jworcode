@@ -1,10 +1,16 @@
 # Board: Live Dashboard
 
-**As at Sun 29 Nov 2026, 05:13.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Mon 30 Nov 2026, 05:13.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
 
-## Sun 29 Nov
+## Mon 30 Nov
+- **Asterial diligence (Sun 29 Nov night):** the investment fund has appointed **New York lawyers "Kirkland & ..."** (almost certainly Kirkland & Ellis LLP: confirm). John received the Pre-Diligence Requirements, the technical diligence briefing, the Investment Diligence Constitution (Review Draft 0.2), his Governance Brief and an Executive Brief; Cuan's reviews are in cuan/scratch (Chairman's review of the diligence material; Chairman's review of the Constitution). **Decide:** appoint Asterial's own independent counsel; confirm who Fasheed acts for (earlier records: investor or family side); board adoption and Chair appointment; term sheet status after the 27 Nov expiry; investor entity named; Diarmuid's interest; a deputy for exceptions; NDA signatory.
+- **Shane's "IP constitution"** (being drafted): Cuan checklist built (cuan/scratch/IP_Constitution_Checklist_30Nov2026.pdf); ask Shane for the draft, the IP register and the status of the IP assignment into Asterial. Shane keeps the word "constitution": suggested a legend (not the statutory constitution), board adoption and a short name ("Diligence Framework", "IP Framework") for outside use.
+- **Today:** Golden Generation materials to Vincent (due Sun 29 Nov; unconfirmed) before Wed 2 Dec 3pm; AIB follow-up (Niall Mackey, Karl Keane); check your page-1 date on the Asterial Labs A1 (11 Nov); G1 filing about 5 Dec; readiness review Fri 4 Dec; completion target Fri 11 Dec.
+- Overnight to 05:13: nothing substantive (newsletters, Temu, Simple.life: do not click).
+
+## Sun 29 Nov (carried)
 - **Today: email Vincent Leonard the Golden Generation 16-week emails and slides** (before the Wed 2 Dec 3pm Limerick session); agree with Shane first; do not name United Hardware or Paul Candon in the material without consent.
 - **Shane's IP transfer was planned for today (Sun 29 Nov):** John wants a long gap before any money moves (Pat flagged this as the main tax timing issue); no word seen; money and AIB personal account for Shane still to settle.
 - Overnight (to 05:13): nothing substantive. Google Apps Script failure notice ("Untitled project", 23:46; probably the Velocity Gmail script, already tracked as blocked) and another unsolicited hello@my.simple.life "Order update" (do not click). Still no email on the term sheet, Niall Mackey or Karl Keane reply, Shane's Portlaoise visit, or Walter's A1 confirmation.
