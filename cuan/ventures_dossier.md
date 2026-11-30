@@ -10517,3 +10517,8 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 ## 30 Nov 2026 Daily page draft 6
 - Friday 27 Nov sheet items allocated to the project boxes (Noesis bar, Asterial, Labs, SanCelvio, Táirseach, Velocity, Verdeur, UHL, AHL, Julianstown, Shane Personal, Me and Family, Legacy Debt). Tangible Ireland Group added to Unpaid Roles with MWCF and KEED.
 - Not carried: John Lynch send-statement and Maria Greenisle call (struck through by John on the print), Niall Mackey email (done 26 Nov), Priority order D and Creed section E (the page itself replaces them).
+
+## 30 Nov 2026 Daily page draft 7
+- Detail from Friday's "Live but not scheduled today" page and the Daily Tree (red writing ignored, John to dictate that later) allocated into the project boxes. One page at about 9 point print (smaller than draft 6).
+- Northstone claim sits in AHL under Smyths (John's instruction), not Legacy Debt.
+- Held and not listed, per John's instruction: Shane's investor notes (ODIN 20 percent).
