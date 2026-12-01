@@ -10556,3 +10556,6 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ## 1 Dec 2026 09:08 UTC email check
 - Clean. Only the 07:15 board email (sent to John), newsletters (Fruit Hill Farm, Substack, One Big Switch) and parcel notices (Dr Martens, UPS due Wed 2 Dec). Nothing from Shane, Pat, AIB, Asterial or the fund; still no term sheet email. Board email note: board.md not refreshed since 30 Nov 05:13.
+
+## 1 Dec 2026
+- Mother (Joan) health insurance: closed. She sorted it last month and is happy; John has a diary note for the first week of November 2027. Removed from board.md and the daily page (draft 9).
