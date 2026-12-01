@@ -10568,3 +10568,6 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Kirkland and Ellis still unconfirmed.
 
 - Confirmed by John 1 Dec: the 12 page document Shane and Tom reviewed is the Diligence Constitution v0.4, not the separate IP document. The governance view and Jurgen brief therefore cover the right document; the IP document (ownership map, register, assignment) remains separate and unseen.
+
+## 1 Dec 2026 13:09 UTC email check
+- Clean. Newsletters and promotions only (Zeteo, Rundown, Substack, Equitas, Ticketmaster, SVP, JFG retail report, Ridge) plus UPS (Dr Martens parcel due Wed 2 Dec). Another Simple.life "Response requested" email (unsolicited, do not click). Nothing from Shane, Pat, AIB, Asterial, the fund, UHL, AHL or Malachy. Still no term sheet email (Diarmuid promised by Tue 1 Dec).
