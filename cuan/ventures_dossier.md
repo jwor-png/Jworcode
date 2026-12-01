@@ -10591,3 +10591,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Tracker built (cuan/scratch/Noesis_Group_Appointments_Filings_Tracker_1Dec2026.xlsx and .pdf): one row per company, Log sheet to keep, and nine questions for Pat's office. Update as emails arrive.
 
 - 1 Dec 15:03: John corrected the Noesis email sender name: Gmail Send mail as now reads John Webb O'Rourke <john@noesisgroup.ai> (was First Name Last Name). Test email and directory name (admin) still to check if the placeholder shows elsewhere.
+
+- 1 Dec 15:15: Daily page for Tue 1 Dec built from draft 9 (cuan/scratch/Daily_Page_Tue1Dec2026.pdf): TODAY marked on the week strip with Ballyneety Men's Club AGM 7pm (confirm); Noesis bar: AIB onboarding call, Pat Carroll check, Noesis email test, AIB email correction; Asterial: term sheet due today, A11 bank resolution, Diligence Constitution items, founder share sale steps; Verdeur: Golden Generation sent 30 Nov, check Shane and UHL content. Mother's insurance already off.
