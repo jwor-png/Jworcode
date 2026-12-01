@@ -1292,3 +1292,6 @@ Sinéad Ryan's ranking of savings options (deposits, paying off debt, State savi
 
 ## 2026-12-01 [Cuan → John and Meridian] McWilliams, Irish Times Weekend 21 Nov: the economics of AI
 Photographed column: AI as old-fashioned heavy industry (1 gigawatt campus about 50bn dollars with chips about 70 percent; power for about 650,000 houses; 700 to 1,100 acres), a buildout of about 1 trillion dollars this year increasingly debt-funded (about 10 percent of global investment-grade bonds, neo-clouds paying more), and Anthropic's listing at just over 1 trillion dollars (figure differs from earlier entries). Supports Tairseach site analysis, the Asterial raise climate and Meridian's macro-risk framing. Full note: market_intel_mcwilliams_economics_of_ai_nov2026.md.
+
+## 2026-12-01 [Cuan → John] Dear Mary (Sunday Independent, 29 Nov): will excluding a daughter-in-law
+Photographed advice column: a widow in her seventies wants to leave nothing to a daughter-in-law; advice is a trust for the son only that passes to his children, tell him in advance, and take solicitor guidance. Cuan notes the column omits the legal share and moral duty protections. Reference only; supports John's estate plan and the Golden Generation succession thesis. Full note: market_intel_dear_mary_will_daughter_in_law_nov2026.md.
