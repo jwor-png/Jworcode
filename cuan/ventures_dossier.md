@@ -10593,3 +10593,9 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - 1 Dec 15:03: John corrected the Noesis email sender name: Gmail Send mail as now reads John Webb O'Rourke <john@noesisgroup.ai> (was First Name Last Name). Test email and directory name (admin) still to check if the placeholder shows elsewhere.
 
 - 1 Dec 15:15: Daily page for Tue 1 Dec built from draft 9 (cuan/scratch/Daily_Page_Tue1Dec2026.pdf): TODAY marked on the week strip with Ballyneety Men's Club AGM 7pm (confirm); Noesis bar: AIB onboarding call, Pat Carroll check, Noesis email test, AIB email correction; Asterial: term sheet due today, A11 bank resolution, Diligence Constitution items, founder share sale steps; Verdeur: Golden Generation sent 30 Nov, check Shane and UHL content. Mother's insurance already off.
+
+## 1 Dec 2026 16:40 AIB onboarding started; email to Pat
+- 15:35 John to Niall Mackey (cc Shane): Shane on the way to AIB Portlaoise for his personal account (application in order); asks that Isabel (AIB onboarding) contact John for the three companies (Asterial, Noesis, Fabrica). By 16:25 John reports Niall has sent a login email to start secure remote onboarding; order: Asterial, then Noesis, then Fabrica, others after. The login email is in the Noesis mailbox, not visible to Cuan.
+- 16:25 John (from john@noesisgroup.ai) emailed Pat Carroll's office for the CRO status of each company, Asterial first (cc accounts3, accounts4, Shane, Tom). The To line reads pat@pat.carroll.ie, not pat.carroll@patcarroll.ie: check delivery. Nothing in this inbox yet from Pat's office.
+- John's process note: company documents to be taken to AIB 106/108 O'Connell St once Dublin is satisfied the form is in order.
+- Still to correct with AIB when answering source and expected funds: 35m euro net into Asterial (term sheet), not 35m sterling straight into Asterial; the balance goes to sellers.
