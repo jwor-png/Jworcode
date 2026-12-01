@@ -10559,3 +10559,10 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ## 1 Dec 2026
 - Mother (Joan) health insurance: closed. She sorted it last month and is happy; John has a diary note for the first week of November 2027. Removed from board.md and the daily page (draft 9).
+
+## 1 Dec 2026 Constitution feedback and governance view
+- Shane relayed Tom Stapleton's nine comments on the 12 page Diligence Constitution v0.4 (clauses 1.1, 1.4, 1.5, 1.7, 2.1, 2.9, 3.2 to 3.4, 6.2, 6.8, 9.1). Checked against v0.4 text: 6.8 does not exist (Article VI ends at 6.7) and 9.1 is "Security Events", not dual representation; placed by subject. John to ask Shane whether Tom read v0.4.
+- Cuan view (cuan/scratch/Diligence_Constitution_Chairmans_Governance_View_1Dec2026.pdf, 2 pages, draft for John to send to Shane): agree with most points; reword "void" to a right to terminate and withdraw access; Security veto over access but not authority to release IP; one legal-clarity paragraph for the investor-facing version (framework adopted by board, not the statutory constitution, binds external parties only through an executed diligence agreement). Shane does not want the naming debated: paragraph framed as legal clarity only.
+- Jürgen brief (cuan/scratch/Jurgen_Brief_Diligence_Constitution_1Dec2026.pdf): John runs it in Jürgen and pastes the answer back; Cuan then folds it in.
+- Separate IP document (ownership map, register, assignment): Shane's draft not yet seen; Cuan checklist ready.
+- Kirkland and Ellis still unconfirmed.
