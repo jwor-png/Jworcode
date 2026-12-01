@@ -87,7 +87,7 @@ Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ 
 - **Thu 5 Nov 11:00:** MWCF Strategy Meeting (Google Meet), accepted. Map circulated Wed 4 Nov.
 - **Fri 6 Nov 11:00:** "Meet with Shane etc Noesis", 93 O'Connell Street (confirm in person and where). **Fri 6 Nov 11:30:** reminder to draft the introduction of Malachy Harkin and Eamon Eastwood (Taste, Australia). **Fri 6 Nov:** Noesis Zoom, continuation of 30 Oct (times and recorder blank). John expects Fridays weekly.
 - **Mon 9 Nov 09:30:** reminder, follow up ORS (Gerard Heffernan) on the fire certificate if no reply by Fri 6 Nov.
-- **Mon 16 Nov:** reminder, follow up the Revenue reply. **1 Dec week:** mother's health insurance.
+- **Mon 16 Nov:** reminder, follow up the Revenue reply. (Mother's health insurance closed 1 Dec.)
 
 ## Noesis (priority)
 
@@ -118,7 +118,7 @@ Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ 
 
 - 🟡 **Majella:** health follow-up in hand; details held outside the repo.
 - 🟡 **John:** post-consultant check-up and bloods to arrange. [Aug, confirm]
-- 🟡 **Mother's health insurance:** first week of December (reminder set).
+- 🟢 **Mother's health insurance:** closed 1 Dec. Joan sorted it last month and is happy; John's diary has it for the first week of November 2027.
 - ⚪ **Carer's Allowance exploration** (Joan, Nana Helen): not actioned.
 - 🟢 **Life balance:** golf, gardening, family time scheduled as fixed slots.
 
