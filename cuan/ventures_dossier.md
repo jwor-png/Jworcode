@@ -10566,3 +10566,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - Jürgen brief (cuan/scratch/Jurgen_Brief_Diligence_Constitution_1Dec2026.pdf): John runs it in Jürgen and pastes the answer back; Cuan then folds it in.
 - Separate IP document (ownership map, register, assignment): Shane's draft not yet seen; Cuan checklist ready.
 - Kirkland and Ellis still unconfirmed.
+
+- Confirmed by John 1 Dec: the 12 page document Shane and Tom reviewed is the Diligence Constitution v0.4, not the separate IP document. The governance view and Jurgen brief therefore cover the right document; the IP document (ownership map, register, assignment) remains separate and unseen.
