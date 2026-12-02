@@ -1,0 +1,35 @@
+# Noesis group company schedule from Pat Carroll's office, as at Wed 2 Dec 2026
+
+Source: image in Pat Carroll's email "noesis group companies list" (16:28 UTC, 2 Dec), prepared by Jacquie Morales (accounts3) at Pat's request that morning. Transcribed by Cuan from a screenshot. Pat's office schedule, not a CRO extract: confirm against the CRO register. Percentages as shown.
+
+## Companies held by or linked to Noesis
+
+| Company | Year end | Shareholders | Directors | Secretary | Status |
+|---|---|---|---|---|---|
+| NOESIS AI AGENT SYSTEM LIMITED | 31 Dec | Shane McCarthy 100% | Shane McCarthy, John Michael Webb O'Rourke, Pat Carroll, Thomas Stapleton | John Michael Webb O'Rourke | Dormant |
+| Asterial Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | Dormant |
+| Mainly Velocity | 31 Dec | Noesis 80%, John Michael Webb O'Rourke 20% | Shane McCarthy | John Michael Webb O'Rourke | Active |
+| Sancelvio Limited | 30 Jun | John Michael Webb O'Rourke 5%, Tom Stapleton 5%, Noesis 90% | Shane McCarthy | John Michael Webb O'Rourke | Dormant |
+| Zubelsala Limited | 30 Jun | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | Dormant |
+| Soliditas AI Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | (not shown) |
+| Praeco AI Media Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | (not shown) |
+| Verdeur AI Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | (not shown) |
+| Matutina AI Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | (not shown) |
+| Paritas AI Limited | 31 Dec | Noesis 51%, Patrick Carroll 49% | Shane McCarthy | Patrick Carroll | (not shown) |
+| Fabrica AI Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | (not shown) |
+| Phronethos LLM Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | (not shown) |
+| Táirseach AI Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | (not shown) |
+| Sensai Personalised Intelligence Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | (not shown) |
+| Inneall AI Limited | 31 Dec | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | (not shown) |
+| ORDERED FOR INCORPORATION: Asterial Labs Limited | | Noesis 100% | Shane McCarthy | John Michael Webb O'Rourke | Not incorporated yet |
+
+## Shane's other companies on the same schedule (outside the Noesis group)
+VRM Social Media Limited (struck off listed; shareholders Kevin Vaughan 45 shares and Shane 45 shares, 50/50; directors Kevin Vaughan and Shane; secretary Kevin Vaughan); The Grassroots (Shane 100%; directors Shane and Gareth Michael Monaghan; secretary Shane; active); Equitas Accounts (year end 30 Apr; Shane 44%, Sarah Elebert 44%, Muireann Gabriel O Toole 10%, Marie Salova 2%; directors Shane and Sarah Elebert; secretary Shane; active); Valhalla Studio (year end 31 Aug; Shane 50%, John Fitzgerald 50%; dormant).
+
+## What this changes in Cuan's earlier records
+- John is shown as a DIRECTOR of Noesis (with Shane, Pat Carroll and Thomas Stapleton) and as company SECRETARY of Noesis and of Asterial. Earlier Cuan notes said Shane was sole director of Noesis and that no appointment of John existed: superseded by this schedule (still to confirm on the CRO register).
+- Asterial: Noesis owns 100%; Shane is the only director; John is secretary. No other shareholder is shown: Diarmuid's 10 percent equity (John's understanding, signed) and any B shares are NOT on this schedule.
+- Noesis shareholder: Shane 100%. John's 2 percent Performance B shares (agreement signed 23 Nov) are not shown.
+- John holds 20% of Mainly Velocity and 5% of Sancelvio; Tom holds 5% of Sancelvio; Pat Carroll holds 49% of Paritas AI Limited and is its secretary (Paritas is formed, not "not formed").
+- Asterial Labs is still not incorporated.
+- Pat's note: Shane to provide the three forms of business plans ASAP; the inspector of taxes is requesting information ASAP.
