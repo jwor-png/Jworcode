@@ -10632,3 +10632,10 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ## 1 Dec 2026 Midleton flood scheme
 - Echo 1 Dec: Midleton flood scheme cleared to go to planning; John says it helps advance the Midleton PCC. Logged in cuan/market_intel_midleton_flood_scheme_planning_dec2026.md; daily page ILEX box updated (planning application due December).
+
+## 2 Dec 2026 09:08 UTC email check (covers 1 Dec 18:00 to 2 Dec 08:30)
+- FLAG: Google security alert (1 Dec 20:33 UTC) for jwor@meridianintelligence.ie (copy to John's Gmail as recovery address): a new sign-in; John to confirm it was him (Meridian account).
+- FLAG: Brick Oven reservation confirmation for Fri 11 Dec 2026 (the funds and completion target day): John to check it does not clash.
+- No reply yet from Pat Carroll's office, AIB onboarding (visible side), BDO (confirmation of the Wed 11:00 call), Shane, Diarmuid or the fund. No term sheet email seen.
+- John forwarded to family: Irish Life Health claim payment notice (personal) and the United Hardware Conference and Awards final event information (Emer O'Donnell). Google Apps Script failure summary forwarded again (Velocity Gmail script, already tracked). Dr Martens parcel arrives today. Otherwise newsletters and promotions.
+- The 07:15 board email for 2 Dec did NOT send: John interrupted the approval. board.md was refreshed (Wed 2 Dec block) and committed. Held for John's word, as on 14, 15 and 22 Nov.
