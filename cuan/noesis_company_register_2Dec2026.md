@@ -33,3 +33,6 @@ VRM Social Media Limited (struck off listed; shareholders Kevin Vaughan 45 share
 - John holds 20% of Mainly Velocity and 5% of Sancelvio; Tom holds 5% of Sancelvio; Pat Carroll holds 49% of Paritas AI Limited and is its secretary (Paritas is formed, not "not formed").
 - Asterial Labs is still not incorporated.
 - Pat's note: Shane to provide the three forms of business plans ASAP; the inspector of taxes is requesting information ASAP.
+
+## Correction from Shane, Thu 3 Dec 2026 00:21 UTC (reply to Pat, John cc'd)
+Shane says the shareholdings on Pat's 2 Dec table are incorrect or out of date. Required, per Shane: Asterial Noesis 85%, Shane 5%, Diarmuid 10% (change immediately if not done since Diarmuid signed last week); Fabrica AI Noesis 85%, Diarmuid 10%, Pat Carroll 5%; Praeco AI Media Noesis 85%, Sarah 5%, Muireann 5%, Colin 5% (starts January); Táirseach AI Noesis 95%, Thomas Weinberg 5%. These companies are engaging investors; Fabrica is next most time sensitive. Awaiting Pat's office. Pat Carroll's 5% of Fabrica adds to his 49% of Paritas (related-party point).
