@@ -1,8 +1,14 @@
 # Board: Live Dashboard
 
-**As at Wed 2 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Thu 3 Dec 2026, 07:20.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
+
+## Thu 3 Dec
+- **Today:** UHL conference and awards, Lyrath, Kilkenny (John away all day). 08:30 reminder: WhatsApp the Limerick employment law firms note (Martina Murphy, Hogan Dowling McNamara; addresses and phones added) to Dervila.
+- **Pat Carroll's 2 Dec schedule (new evidence):** John is listed as a director of Noesis (with Shane, Pat, Tom) and secretary of Noesis and Asterial; Asterial director Shane only; Paritas AI formed (Noesis 51, Pat Carroll 49); John's Performance B shares and Diarmuid's 10 percent not on it. John to confirm his Noesis directorship. Pat asks Shane for three business plans; inspector of taxes wants information ASAP. Documents corrected and tracker updated (see cuan/noesis_company_register_2Dec2026.md).
+- **Vinny Leonard:** Sales Tracker v2 pack (note, clean template, practice workbook, design note, user guide) sent to John 2 Dec for WhatsApp to Vinny; Vinny to vet in Excel and challenge.
+- **Still open:** AIB onboarding (Asterial first); Asterial counsel (urgent); readiness review Fri 4 Dec; completion target Fri 11 Dec; no investor term sheet yet; Barry Scannell reply open; BDO confirmed receipt of signed AHL AGM minutes page (closed).
 
 ## Wed 2 Dec
 - **Today:** 11:00 to 11:30 BDO call (Peter Doherty, AHL premises, shareholding and related matters; John proposed it, confirmation not seen; Simon Carbery away to Mon 7 Dec); 13:00 lunch (Yuxel); 15:00 Vincent Leonard, Limerick (he has reviewed 2 training sessions, very well presented, questions on the exercises); speak to Shane (Neil Dignam, Barber Republic, was told John will revert after speaking to Shane; no fund, route or deck detail to Neil without Shane).
