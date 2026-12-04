@@ -1,8 +1,13 @@
 # Board: Live Dashboard
 
-**As at Thu 3 Dec 2026, 07:20.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Fri 4 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
+
+## Fri 4 Dec
+- **Today:** Asterial readiness review; home from Kilkenny (UHL conference was Thu 3 Dec; outcome of John's question to Mark Little not recorded). G1 filing about 5 Dec.
+- **Carried from Thu 3 Dec evening (needs John):** Paul Dempsey (AG) wants a call early next week and his email dates the Smyths motion 15 Jan 2026 (likely 2027: confirm); Clann Credo KEED November direct debit 2,517.43 euro bounced, Dominic Macken handed to John and Richard Egan; HDS statement for Webbor Consultants Limited overdue (amount not read); Pat Carroll's 10 inspector of taxes queries were due close of business Thu 3 Dec (status unknown); Shane's corrected shareholdings (Asterial Noesis 85, Shane 5, Diarmuid 10, and others) awaiting Pat's office. SEDCO Capital named as investor; still no term sheet.
+- **Open for John:** car idea (Defender 110 hybrid, trade in Evoque) after cleared funds and Shane/Pat advice; Vinny pack sent to John for WhatsApp; Dervila firms note sent 3 Dec reminder.
 
 ## Thu 3 Dec
 - **Today:** UHL conference and awards, Lyrath, Kilkenny (John away all day). 08:30 reminder: WhatsApp the Limerick employment law firms note (Martina Murphy, Hogan Dowling McNamara; addresses and phones added) to Dervila.
