@@ -10721,3 +10721,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - 4 Dec 17:08 UTC email check: ran clean. Only newsletters, promotions and the already logged Hosting Ireland reminder (meridianintelligence.ie, due 11 Dec). No replies yet on the 3 Dec items; nothing from AIB, Diarmuid, SEDCO or Kirkland and Ellis; no term sheet. John not messaged.
 
 - 5 Dec 09:08 UTC email check: ran clean (a newsletter, a Dunnes promotion and one unsolicited adult-dating spam message: do not open or click). No replies yet on the 3 Dec items; nothing from AIB, Diarmuid, SEDCO or Kirkland and Ellis; no term sheet. The 5 Dec 07:15 board email was NOT sent (send approval interrupted); board.md and cuan/scratch/Board_Live_Dashboard_5Dec2026.txt are ready. John not messaged.
+
+- 5 Dec 13:08 UTC email check: ran clean. Only newsletters and promotions (the "Simple" Case S-1024 "review complete" mailing is the same unsolicited sender flagged before: do not click). No replies on the 3 Dec items; nothing from AIB, Diarmuid, SEDCO or Kirkland and Ellis; no term sheet. John not messaged.
