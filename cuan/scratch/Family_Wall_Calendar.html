@@ -1,0 +1,212 @@
+<title>Webb O'Rourke Wall Calendar</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: sidebar of views and calendars, header with tiles, main week/day/month/agenda/lists board. Built for a kitchen iPad in landscape. */
+:root{
+  --bg:#f6e9ee; --ink:#2b2433; --muted:#7a6f86; --glass:rgba(255,255,255,.62); --line:rgba(70,50,90,.14);
+  --shell1:#fbe3ea; --shell2:#e7e3fb; --accent:#2b2347; --accent-ink:#ffffff; --today:#e4694f;
+  --c-family:#d9534f; --c-john:#4f6bd9; --c-majella:#e8844a; --c-home:#3f9d6a; --c-health:#8b5cc4; --c-golf:#2f9fc9;
+  --font-d:'Space Grotesk','Helvetica Neue',Arial,sans-serif; --font-b:'Inter','Helvetica Neue',Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1b1626; --ink:#f3edf8; --muted:#a99db8; --glass:rgba(255,255,255,.08); --line:rgba(255,255,255,.14);
+  --shell1:#2a1f3a; --shell2:#1d2340; --accent:#f3edf8; --accent-ink:#1b1626; --today:#ff7a5e;
+  --c-family:#e2706b; --c-john:#7b92f0; --c-majella:#f09a62; --c-home:#58b987; --c-health:#a883dc; --c-golf:#4fb5dd; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1b1626; --ink:#f3edf8; --muted:#a99db8; --glass:rgba(255,255,255,.08); --line:rgba(255,255,255,.14);
+  --shell1:#2a1f3a; --shell2:#1d2340; --accent:#f3edf8; --accent-ink:#1b1626; --today:#ff7a5e;
+  --c-family:#e2706b; --c-john:#7b92f0; --c-majella:#f09a62; --c-home:#58b987; --c-health:#a883dc; --c-golf:#4fb5dd; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-b);padding-block:12px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.shell{background:linear-gradient(135deg,var(--shell1),var(--shell2));border-radius:28px;padding:14px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px;min-height:calc(100vh - 40px)}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(6px)}
+aside{padding:14px;display:flex;flex-direction:column;gap:6px}
+.brand{font-family:var(--font-d);font-weight:700;font-size:17px;line-height:1.15;margin-bottom:8px}
+.nav button{width:100%;text-align:left;border:0;background:transparent;color:var(--ink);font:500 15px var(--font-b);padding:10px 12px;border-radius:12px;cursor:pointer}
+.nav button[aria-pressed="true"]{background:var(--glass);box-shadow:0 1px 0 var(--line);font-weight:600}
+.nav button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.cals{margin-top:10px;font-size:13px;color:var(--muted);display:grid;gap:6px}
+.cals h4{margin:0 0 2px;font:600 12px var(--font-b);letter-spacing:.06em;text-transform:uppercase}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:baseline}
+.spacer{flex:1}
+.btn{border:0;background:var(--accent);color:var(--accent-ink);font:600 14px var(--font-b);padding:11px 14px;border-radius:12px;cursor:pointer}
+.btn.ghost{background:var(--glass);color:var(--ink);border:1px solid var(--line)}
+main{display:flex;flex-direction:column;gap:12px;min-width:0}
+.top{display:flex;gap:12px;flex-wrap:wrap}
+.title{flex:1 1 280px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.title h1{margin:0;font:700 clamp(22px,3.2vw,34px)/1.1 var(--font-d);text-wrap:balance}
+.title small{color:var(--muted);font-size:13px}
+.ctrl{display:flex;gap:8px;align-items:center;padding:0 4px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tile{padding:12px 16px;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:86px}
+.tile .big{font:700 30px/1 var(--font-d);font-variant-numeric:tabular-nums}
+.tile .lab{font-size:13px;color:var(--muted)}
+.board{padding:10px;flex:1;min-height:0;overflow:auto}
+.week{display:grid;grid-template-columns:repeat(7,minmax(112px,1fr));gap:8px;min-width:820px}
+.day{background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:8px;min-height:340px;display:flex;flex-direction:column;gap:6px}
+.day.today{border:2px solid var(--today)}
+.day.past{opacity:.6}
+.dh{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;font-size:14px}
+.dh .n{font:700 20px var(--font-d)}
+.day.today .n{background:var(--today);color:#fff;border-radius:50%;width:32px;height:32px;display:inline-grid;place-items:center;font-size:17px}
+.ev{border:0;width:100%;text-align:left;color:#fff;border-radius:9px;padding:6px 8px;font:500 13px/1.25 var(--font-b);cursor:pointer;background:var(--c)}
+.ev b{display:block;font-weight:600;font-size:12px;opacity:.92;font-variant-numeric:tabular-nums}
+.addhere{margin-top:auto;border:1px dashed var(--line);background:transparent;color:var(--muted);border-radius:9px;padding:5px;font-size:12px;cursor:pointer}
+.month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;min-width:640px}
+.mh{font-size:12px;font-weight:600;color:var(--muted);text-align:center;padding:4px}
+.mc{background:var(--glass);border:1px solid var(--line);border-radius:10px;min-height:92px;padding:4px;display:flex;flex-direction:column;gap:3px;cursor:pointer}
+.mc.out{opacity:.45}.mc.today{border:2px solid var(--today)}
+.mc .n{font-weight:600;font-size:13px}
+.pill{font-size:11px;color:#fff;background:var(--c);border-radius:6px;padding:2px 5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.agenda{display:grid;gap:8px;max-width:760px}
+.ag{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:start;padding:8px 10px;background:var(--glass);border:1px solid var(--line);border-radius:12px}
+.ag .d{font-weight:600;font-size:14px}.ag .d span{display:block;color:var(--muted);font-weight:400;font-size:12px}
+.lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.list{padding:12px}
+.list h3{margin:0 0 8px;font:700 17px var(--font-d)}
+.item{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.item input{width:20px;height:20px;accent-color:var(--accent)}
+.item.done span{text-decoration:line-through;color:var(--muted)}
+.item .x{margin-left:auto;border:0;background:transparent;color:var(--muted);font-size:18px;cursor:pointer}
+.row{display:flex;gap:8px;margin-top:8px}
+input[type=text],input[type=date],input[type=time],select{font:15px var(--font-b);padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--glass);color:var(--ink);min-width:0;width:100%}
+dialog-like{display:none}
+.modal{position:fixed;inset:0;background:rgba(20,10,30,.45);display:grid;place-items:center;padding:16px;z-index:20}
+.modal[hidden]{display:none}
+.card{background:var(--bg);color:var(--ink);border-radius:20px;padding:18px;width:min(420px,100%);display:grid;gap:10px;border:1px solid var(--line)}
+.card h2{margin:0;font:700 20px var(--font-d)}
+.card label{font-size:12px;font-weight:600;color:var(--muted);display:grid;gap:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.empty{color:var(--muted);font-size:13px;padding:6px}
+@media (max-width:760px){.shell{grid-template-columns:1fr}aside{flex-direction:row;flex-wrap:wrap;align-items:center}.cals,.spacer{display:none}.nav{display:flex;flex-wrap:wrap;gap:4px}.nav button{width:auto}}
+@media (prefers-reduced-motion:no-preference){.btn,.ev,.mc{transition:transform .12s}.btn:active,.ev:active{transform:scale(.98)}}
+</style>
+
+<div class="shell">
+  <aside class="glass">
+    <div class="brand">Webb<br>O'Rourke<br>Family</div>
+    <nav class="nav" id="nav" aria-label="Views">
+      <button data-v="day">Day</button><button data-v="week">Week</button><button data-v="month">Month</button><button data-v="agenda">Agenda</button><button data-v="lists">Lists</button>
+    </nav>
+    <div class="cals" id="cals"></div>
+    <div class="spacer"></div>
+    <button class="btn ghost" id="theme" type="button">Light or dark</button>
+  </aside>
+  <main>
+    <div class="top">
+      <div class="title glass"><h1 id="h1"></h1><small id="sub"></small></div>
+      <div class="ctrl"><button class="btn ghost" id="prev" type="button" aria-label="Previous">&#8249;</button><button class="btn" id="today" type="button">Today</button><button class="btn ghost" id="next" type="button" aria-label="Next">&#8250;</button><button class="btn" id="add" type="button">+ Add</button></div>
+    </div>
+    <div class="tiles">
+      <div class="tile glass"><div class="lab" id="greet"></div><div class="big" id="clock"></div></div>
+      <div class="tile glass"><div class="big" id="xmas"></div><div class="lab">days to Christmas</div></div>
+      <div class="tile glass"><div class="lab">Up next</div><div id="next1" style="font-weight:600"></div><div class="lab" id="next2"></div></div>
+      <div class="tile glass"><div class="lab">This week</div><div class="big" id="wcount"></div><div class="lab">things on</div></div>
+    </div>
+    <div class="board glass" id="board"></div>
+  </main>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <form class="card" id="form">
+    <h2 id="mt">Add to the calendar</h2>
+    <label for="f-title">What<input type="text" id="f-title" required></label>
+    <div class="two"><label for="f-date">Date<input type="date" id="f-date" required></label><label for="f-time">Time (blank for all day)<input type="time" id="f-time"></label></div>
+    <label for="f-cal">Whose calendar<select id="f-cal"></select></label>
+    <div class="row"><button class="btn" type="submit">Save</button><button class="btn ghost" type="button" id="cancel">Cancel</button><button class="btn ghost" type="button" id="del" hidden>Delete</button></div>
+  </form>
+</div>
+
+<script>
+(function(){
+var CALS=[['family','Family'],['john','John'],['majella','Majella'],['home','House'],['health','Health'],['golf','Golf']];
+var KEY='wor-wall-calendar-v1';
+var state={view:'week',anchor:new Date(),events:[],lists:[],editing:null};
+var seedEvents=[
+ {id:'s1',title:"Tim's anniversary mass",date:'2026-12-05',time:'19:00',cal:'family'},
+ {id:'s2',title:'Dinner, Strand Hotel (example)',date:'2026-12-09',time:'19:00',cal:'family'},
+ {id:'s3',title:'Brick Oven booking (example)',date:'2026-12-11',time:'19:30',cal:'family'},
+ {id:'s4',title:'Golf (example)',date:'2026-12-12',time:'10:00',cal:'golf'},
+ {id:'s5',title:'Doctor check-up (example)',date:'2026-12-08',time:'09:30',cal:'health'}];
+var seedLists=[{name:'Shopping',items:[{t:'Christmas cards',d:false},{t:'Wrapping paper',d:false}]},{name:'Jobs about the house',items:[{t:'Portable charger in the car',d:true},{t:'Book Evoque service',d:false}]}];
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s){state.events=s.events||[];state.lists=s.lists||[];state.view=s.view||'week';return}}catch(e){}
+ state.events=seedEvents.slice();state.lists=JSON.parse(JSON.stringify(seedLists))}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({events:state.events,lists:state.lists,view:state.view}))}catch(e){}}
+function $(i){return document.getElementById(i)}
+function pad(n){return n<10?'0'+n:''+n}
+function iso(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function parse(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2])}
+function addDays(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x}
+function monday(d){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate());var w=(x.getDay()+6)%7;return addDays(x,-w)}
+var DN=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function fmtT(t){if(!t)return'All day';var p=t.split(':'),h=+p[0],ap=h>=12?'pm':'am';h=h%12||12;return h+(p[1]==='00'?'':':'+p[1])+ap}
+function evOn(ds){return state.events.filter(function(e){return e.date===ds}).sort(function(a,b){return (a.time||'')<(b.time||'')?-1:1})}
+function calColor(c){return 'var(--c-'+c+')'}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function evBtn(e){var b=el('button','ev');b.type='button';b.style.setProperty('--c',calColor(e.cal));var t=el('b',null,fmtT(e.time));b.appendChild(t);b.appendChild(document.createTextNode(e.title));b.onclick=function(ev){ev.stopPropagation();openForm(e)};return b}
+function todayStr(){return iso(new Date())}
+
+function render(){
+ var a=state.anchor,v=state.view,board=$('board');board.innerHTML='';
+ Array.prototype.forEach.call($('nav').children,function(b){b.setAttribute('aria-pressed',b.dataset.v===v)});
+ var h1=$('h1'),sub=$('sub');
+ if(v==='day'){h1.textContent=DN[(a.getDay()+6)%7]+' '+a.getDate()+' '+MN[a.getMonth()];sub.textContent=a.getFullYear();board.appendChild(dayView(a))}
+ else if(v==='week'){var m=monday(a),s=addDays(m,6);h1.textContent=MN[m.getMonth()]+' '+m.getDate()+(m.getMonth()!==s.getMonth()?' to '+MN[s.getMonth()]+' '+s.getDate():' to '+s.getDate());sub.textContent='Week of '+m.getFullYear();board.appendChild(weekView(m))}
+ else if(v==='month'){h1.textContent=MN[a.getMonth()]+' '+a.getFullYear();sub.textContent='Tap a day to add something';board.appendChild(monthView(a))}
+ else if(v==='agenda'){h1.textContent='Coming up';sub.textContent='Next 30 days';board.appendChild(agendaView())}
+ else{h1.textContent='Lists';sub.textContent='Shopping and jobs';board.appendChild(listsView())}
+ $('add').hidden=(v==='lists');
+ tiles();save()}
+
+function weekView(m){var w=el('div','week');for(var i=0;i<7;i++){(function(d){var ds=iso(d),c=el('div','day'+(ds===todayStr()?' today':'')+(ds<todayStr()?' past':''));
+  var h=el('div','dh');h.appendChild(el('span',null,DN[(d.getDay()+6)%7]));h.appendChild(el('span','n',d.getDate()));c.appendChild(h);
+  var evs=evOn(ds);evs.forEach(function(e){c.appendChild(evBtn(e))});
+  var ad=el('button','addhere','+ add');ad.type='button';ad.onclick=function(){openForm(null,ds)};c.appendChild(ad);w.appendChild(c)})(addDays(m,i))}return w}
+function dayView(d){var ds=iso(d),w=el('div','agenda');var evs=evOn(ds);if(!evs.length)w.appendChild(el('div','empty','Nothing on. Tap + Add.'));evs.forEach(function(e){var r=el('div','ag');var dd=el('div','d',fmtT(e.time));r.appendChild(dd);r.appendChild(evBtn(e));w.appendChild(r)});return w}
+function monthView(d){var w=el('div','month');DN.forEach(function(n){w.appendChild(el('div','mh',n))});
+ var first=new Date(d.getFullYear(),d.getMonth(),1),st=monday(first);
+ for(var i=0;i<42;i++){(function(x){var ds=iso(x),c=el('div','mc'+(x.getMonth()!==d.getMonth()?' out':'')+(ds===todayStr()?' today':''));c.appendChild(el('div','n',x.getDate()));
+  evOn(ds).slice(0,3).forEach(function(e){var p=el('div','pill',(e.time?fmtT(e.time)+' ':'')+e.title);p.style.setProperty('--c',calColor(e.cal));c.appendChild(p)});
+  c.onclick=function(){openForm(null,ds)};w.appendChild(c)})(addDays(st,i))}return w}
+function agendaView(){var w=el('div','agenda'),n=0;for(var i=0;i<30;i++){var d=addDays(new Date(),i),ds=iso(d),evs=evOn(ds);if(!evs.length)continue;n++;
+  var r=el('div','ag'),dd=el('div','d',DN[(d.getDay()+6)%7]+' '+d.getDate()+' '+MN[d.getMonth()].slice(0,3));if(i===0)dd.appendChild(el('span',null,'Today'));r.appendChild(dd);
+  var col=el('div');col.style.display='grid';col.style.gap='6px';evs.forEach(function(e){col.appendChild(evBtn(e))});r.appendChild(col);w.appendChild(r)}
+ if(!n)w.appendChild(el('div','empty','Nothing in the next 30 days.'));return w}
+function listsView(){var w=el('div','lists');
+ state.lists.forEach(function(L,li){var c=el('div','list glass');c.appendChild(el('h3',null,L.name));
+  L.items.forEach(function(it,ii){var r=el('label','item'+(it.d?' done':''));var cb=document.createElement('input');cb.type='checkbox';cb.checked=it.d;cb.onchange=function(){it.d=cb.checked;render()};r.appendChild(cb);r.appendChild(el('span',null,it.t));var x=el('button','x','×');x.type='button';x.setAttribute('aria-label','Remove');x.onclick=function(e){e.preventDefault();L.items.splice(ii,1);render()};r.appendChild(x);c.appendChild(r)});
+  var row=el('div','row'),inp=document.createElement('input');inp.type='text';inp.placeholder='Add an item';inp.id='li'+li;inp.setAttribute('aria-label','Add item to '+L.name);
+  var go=el('button','btn','Add');go.type='button';var add=function(){if(inp.value.trim()){L.items.push({t:inp.value.trim(),d:false});render()}};go.onclick=add;inp.onkeydown=function(e){if(e.key==='Enter')add()};row.appendChild(inp);row.appendChild(go);c.appendChild(row);w.appendChild(c)});
+ var nl=el('div','list glass');nl.appendChild(el('h3',null,'New list'));var row=el('div','row'),inp=document.createElement('input');inp.type='text';inp.placeholder='List name';inp.id='newlist';inp.setAttribute('aria-label','New list name');var go=el('button','btn','Create');go.type='button';go.onclick=function(){if(inp.value.trim()){state.lists.push({name:inp.value.trim(),items:[]});render()}};row.appendChild(inp);row.appendChild(go);nl.appendChild(row);w.appendChild(nl);return w}
+
+function tiles(){var n=new Date(),h=n.getHours();$('greet').textContent=(h<12?'Good morning':h<18?'Good afternoon':'Good evening')+', Webb O’Rourke family';
+ $('clock').textContent=pad(n.getHours())+':'+pad(n.getMinutes());
+ var x=new Date(n.getFullYear(),11,25);if(x<new Date(n.getFullYear(),n.getMonth(),n.getDate()))x=new Date(n.getFullYear()+1,11,25);
+ $('xmas').textContent=Math.round((x-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+ var nowS=iso(n),nowT=pad(n.getHours())+':'+pad(n.getMinutes());
+ var up=state.events.filter(function(e){return e.date>nowS||(e.date===nowS&&(e.time||'23:59')>=nowT)}).sort(function(a,b){return (a.date+(a.time||''))<(b.date+(b.time||''))?-1:1})[0];
+ $('next1').textContent=up?up.title:'Nothing coming up';$('next2').textContent=up?(up.date===nowS?'Today ':DN[(parse(up.date).getDay()+6)%7]+' '+parse(up.date).getDate()+' ')+fmtT(up.time):'';
+ var m=monday(new Date()),c=0;for(var i=0;i<7;i++)c+=evOn(iso(addDays(m,i))).length;$('wcount').textContent=c}
+
+function openForm(e,ds){state.editing=e;$('mt').textContent=e?'Edit':'Add to the calendar';$('f-title').value=e?e.title:'';$('f-date').value=e?e.date:(ds||iso(state.anchor));$('f-time').value=e?(e.time||''):'';$('f-cal').value=e?e.cal:'family';$('del').hidden=!e;$('modal').hidden=false;$('f-title').focus()}
+function closeForm(){$('modal').hidden=true;state.editing=null}
+function shift(n){var v=state.view,a=state.anchor;if(v==='day')state.anchor=addDays(a,n);else if(v==='week')state.anchor=addDays(a,7*n);else if(v==='month')state.anchor=new Date(a.getFullYear(),a.getMonth()+n,1);render()}
+
+load();
+var sel=$('f-cal');CALS.forEach(function(c){var o=document.createElement('option');o.value=c[0];o.textContent=c[1];sel.appendChild(o)});
+CALS.forEach(function(c){var d=el('div');var s=el('span','dot');s.style.background=calColor(c[0]);d.appendChild(s);d.appendChild(document.createTextNode(c[1]));$('cals').appendChild(d)});
+$('cals').insertBefore(el('h4',null,'Calendars'),$('cals').firstChild);
+$('nav').onclick=function(e){var v=e.target.dataset&&e.target.dataset.v;if(v){state.view=v;render()}};
+$('prev').onclick=function(){shift(-1)};$('next').onclick=function(){shift(1)};$('today').onclick=function(){state.anchor=new Date();render()};$('add').onclick=function(){openForm(null)};
+$('cancel').onclick=closeForm;$('modal').onclick=function(e){if(e.target===$('modal'))closeForm()};
+$('del').onclick=function(){if(state.editing){state.events=state.events.filter(function(x){return x!==state.editing})}closeForm();render()};
+$('form').onsubmit=function(e){e.preventDefault();var o={title:$('f-title').value.trim(),date:$('f-date').value,time:$('f-time').value,cal:$('f-cal').value};if(!o.title||!o.date)return;
+ if(state.editing){for(var k in o)state.editing[k]=o[k]}else{o.id='e'+Date.now();state.events.push(o)}closeForm();render()};
+$('theme').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme');var dark=d?d==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;r.setAttribute('data-theme',dark?'light':'dark')};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeForm()});
+setInterval(function(){tiles();var n=new Date();if(n.getHours()===0&&n.getMinutes()<1)render()},30000);
+try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){})}catch(e){}
+render();
+})();
+</script>
