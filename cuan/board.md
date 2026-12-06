@@ -1,8 +1,14 @@
 # Board: Live Dashboard
 
-**As at Sat 5 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Sun 6 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
+
+## Sun 6 Dec
+- **Today:** Sunday; nothing fixed in the diary. Week ahead: Wed 9 Dec dinner at the Strand Hotel 7pm (MWCF menu choice due); Thu 10 Dec MWCF Board 4pm; Fri 11 Dec Asterial completion target, Hosting Ireland invoice (meridianintelligence.ie) due, Brick Oven booking; Thu 17 Dec UHL Board 14:00 Brook Lodge.
+- **Still needs John (from 3 Dec, no replies seen):** Paul Dempsey (AG) call early this coming week and confirm the Smyths motion date (15 Jan 2026 is likely 2027); Clann Credo KEED November direct debit 2,517.43 euro bounced; HDS statement for Webbor Consultants Limited overdue; Pat Carroll's 10 inspector of taxes queries (status unknown); Shane's corrected shareholdings awaiting Pat's office.
+- **Investor:** SEDCO Capital (Luxembourg) named by John; entity and any Shariah terms to confirm; no term sheet; own Irish counsel not engaged; readiness review Fri 4 Dec outcome not recorded (ask Shane).
+- **New:** family wall calendar for the kitchen iPad built (artifact link in the dossier); car idea (Defender 110 hybrid) parked until cleared funds.
 
 ## Sat 5 Dec
 - **Today:** Sat 5 Dec, Tim's anniversary mass 7pm (confirm); G1 filing about 5 Dec; Asterial readiness review was Fri 4 Dec (outcome not recorded: ask Shane); completion target Fri 11 Dec.
