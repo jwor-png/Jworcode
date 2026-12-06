@@ -10729,3 +10729,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - 6 Dec 09:08 UTC email check: ran clean (newsletters and the unsolicited "Simple" mailing: do not click). No replies on the 3 Dec items; nothing from AIB, Diarmuid, SEDCO or Kirkland and Ellis; no term sheet. The 6 Dec 07:15 board email was NOT sent (approval interrupted again; third day running). board.md refreshed to Sun 6 Dec and cuan/scratch/Board_Live_Dashboard_6Dec2026.txt ready; ask John whether he wants the daily send retried or switched off. John not messaged about the check.
 
 - 6 Dec 13:08 UTC email check: ran clean (newsletters only, including the Renatus weekly Irish M&A and fundraising digest: possible comparables for Asterial, not read). No replies on the 3 Dec items; nothing from AIB, Diarmuid, SEDCO or Kirkland and Ellis; no term sheet. John not messaged.
+
+- 6 Dec 17:08 UTC email check: ran clean (a supermarket survey and the Renatus weekly digest only). No replies on the 3 Dec items; nothing from AIB, Diarmuid, SEDCO or Kirkland and Ellis; no term sheet. John not messaged.
