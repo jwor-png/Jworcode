@@ -1295,3 +1295,5 @@ Photographed column: AI as old-fashioned heavy industry (1 gigawatt campus about
 
 ## 2026-12-01 [Cuan → John] Dear Mary (Sunday Independent, 29 Nov): will excluding a daughter-in-law
 Photographed advice column: a widow in her seventies wants to leave nothing to a daughter-in-law; advice is a trust for the son only that passes to his children, tell him in advance, and take solicitor guidance. Cuan notes the column omits the legal share and moral duty protections. Reference only; supports John's estate plan and the Golden Generation succession thesis. Full note: market_intel_dear_mary_will_daughter_in_law_nov2026.md.
+
+- 2026-12-06 [Cuan -> Meridian]: NIS2 and the National Cyber Security Bill 2026 (Ireland), UHL ARC angle: Bill approved for publication, not passed; CJEU referral July 2026; board duties, 24h/72h/1 month reporting; UHL probably out of direct scope but chemicals distribution and supply-chain pressure to be checked. Source: John's pasted summary from another thread; unverified. Cross-reference: `market_intel_nis2_cyber_delay_oct2026.md`; dossier entry 6 Dec.

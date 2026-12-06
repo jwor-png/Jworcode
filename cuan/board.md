@@ -7,6 +7,7 @@ Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ 
 ## Sun 6 Dec
 - **Today:** Sunday; nothing fixed in the diary. Week ahead: Wed 9 Dec dinner at the Strand Hotel 7pm (MWCF menu choice due); Thu 10 Dec MWCF Board 4pm; Fri 11 Dec Asterial completion target, Hosting Ireland invoice (meridianintelligence.ie) due, Brick Oven booking; Thu 17 Dec UHL Board 14:00 Brook Lodge.
 - **Still needs John (from 3 Dec, no replies seen):** Paul Dempsey (AG) call early this coming week and confirm the Smyths motion date (15 Jan 2026 is likely 2027); Clann Credo KEED November direct debit 2,517.43 euro bounced; HDS statement for Webbor Consultants Limited overdue; Pat Carroll's 10 inspector of taxes queries (status unknown); Shane's corrected shareholdings awaiting Pat's office.
+- **UHL ARC (logged 6 Dec):** NIS2 and the National Cyber Security Bill 2026: ask UHL's CEO for a written scope assessment with legal sign-off before the next ARC (chemicals distribution and supply-chain exposure), cyber on the standing agenda, gap analysis, incident test, board training; declare the Velocity and Ambrion training interest. Note to Paul Candon not drafted (John to confirm).
 - **Investor:** SEDCO Capital (Luxembourg) named by John; entity and any Shariah terms to confirm; no term sheet; own Irish counsel not engaged; readiness review Fri 4 Dec outcome not recorded (ask Shane).
 - **New:** family wall calendar for the kitchen iPad built (artifact link in the dossier); car idea (Defender 110 hybrid) parked until cleared funds.
 
