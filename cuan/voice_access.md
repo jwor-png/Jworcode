@@ -17,3 +17,6 @@ Ask Cuan for a "drive brief": short plain sentences, top five items, no tables o
 - Hands-free only while driving; in Ireland holding the phone is an offence. Set up while parked.
 - Screen safety: read aloud, Cuan would say names and figures in the car. Private mode only, or earphones.
 - Priority pop-up: cuan/priorities.md; shown at session start and by scheduled reminders at about 08:50, 12:50 and 16:50 on weekdays.
+
+## Status 7 Dec 2026
+Tested by John: Speak Screen is on and reads Cuan's replies aloud ("Read and Speak" menu on his iPhone, then Speak Screen). Controller button optional. Siri trigger check pending. Priority item 16 ticked.
