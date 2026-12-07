@@ -1,0 +1,28 @@
+# Cuan priority list (John)
+
+Order = priority. `[ ]` open, `[x]` done. Format: `N. [ ] Screen-safe label | Detail (private mode only)`.
+Cuan ticks items when John says they are done or when Gmail shows they are done, and re-orders when asked.
+The pop-up at session start shows only the screen-safe label.
+
+## Today, Mon 7 Dec 2026
+1. [ ] Sign the bank application form with Shane | Asterial AIB application: Shane signs today; check shareholding shown (Noesis 85, Shane 5, Diarmuid 10) and signing rule (director plus secretary).
+2. [ ] Two meetings in Dublin: 2:30 and 4:00 | Matheson 2:30 (70 Sir John Rogerson's Quay, confirm); BDO 4pm (Miesian Plaza, Lower Baggot St) with Simon Carbery; collect Shane 11:45.
+3. [ ] Car collection and Jeep faults | Ring Clinton Kieran (rang out): collect the Evoque; Jeep wipers not working, battery to be connected, hazard lights stay on; key in the Jeep; needed later this week.
+4. [ ] Fix the Noesis email display name on the phone | iPhone shows "First Name Last Name": fix account name; if not, Workspace admin profile.
+5. [ ] Messaging security contact | Noesis messaging security: reach the contact (Kim) through Mike Molloy and Andrew; details in John's WhatsApp.
+6. [ ] Send the follow-up email to Dave | AHL 2026 directors' fees and travelling expenses; Gmail draft ready, John sends.
+7. [ ] Reply to a priority email | Neil Dignam, Barber Republic; priority; no term sheet or fund detail without Shane.
+8. [ ] Family: letter from the solicitor | Majella's inheritance from her Aunt Sheila's estate: letter from the solicitors (Taft) expected today, not yet received.
+
+## This week
+9. [ ] Premises on Lord Edward Street / O'Connell Street, Limerick | Send the photo to John and Mairead (MWCF); ring the Mayor's office again (possible temporary occupation; said to be coming up for sale); reply to Tina Knox (Limerick City and County Council property section: earlier emails unanswered); contact Richard Rice, architect.
+10. [ ] Midwest Cancer Foundation updates | Update emails to John and Mairead; Thursday Board 4pm clashes with the Limerick day.
+11. [ ] Will and powers of attorney for a family member | Draft Shane's will; arrange power of attorney (discretionary and/or enduring); first review his WhatsApp instructions.
+12. [ ] Board risk register follow-up | UHL: cyber is risk 1; read pages 4 to 14 and the framework document; NIS2 note; Paul Candon.
+13. [ ] Title deeds follow-up | AHL Magna premises: no reply to 3 Sep email to Dave; ask Dave or Addleshaw Goddard (Frances Colclough).
+14. [ ] Meridian Intelligence: restart | Nothing done for weeks; hosting invoice due Fri 11 Dec; DNS decision; not incorporated.
+15. [ ] Dealer call about a vehicle | Lyons of Limerick, Adrian McMahon: Defender, trade-in of the Evoque, lease and deposit, one or two week rental drive test; company route needs Shane and Pat and cleared funds.
+
+## Less pressing
+16. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
+17. [ ] Watch a podcast | Johnny Baba podcast link he sent.
