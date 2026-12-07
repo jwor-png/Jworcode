@@ -10764,3 +10764,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 - 7 Dec 11:12 UTC: **Noesis email display name fixed.** John changed the Name on the iPhone mail account; his test from john@noesisgroup.ai to his Gmail now arrives as "John Webb-O'Rourke" (previously "First Name Last Name"). Priority item 4 ticked. Note the apostrophe shows as a curly one in the display name; harmless.
 - 7 Dec 12:51 UTC: John sent the follow-up to Dave Geoghegan (AHL 2026 directors' fees and travelling expenses) at 11:13 UTC; priority item 6 ticked.
+
+- 7 Dec 13:08 UTC email check: ran clean. Only UHL member circulars (Velux price rise from 1 Feb 2027; native timber price lists; weekly update), newsletters, and John's own mail already logged (Dave email sent 11:13 UTC; Noesis name test). Nothing from AIB, Diarmuid, SEDCO, Kirkland and Ellis, Paul Dempsey, Shane or Pat; no term sheet. John not messaged.
