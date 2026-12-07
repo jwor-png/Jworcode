@@ -23,7 +23,7 @@ The pop-up at session start shows only the screen-safe label.
 14. [ ] Meridian Intelligence: restart | Nothing done for weeks; hosting invoice due Fri 11 Dec; DNS decision; not incorporated.
 15. [ ] Dealer call about a vehicle | Lyons of Limerick, Adrian McMahon: Defender, trade-in of the Evoque, lease and deposit, one or two week rental drive test; company route needs Shane and Pat and cleared funds.
 
-16. [ ] Set up voice access | Speak Screen on the iPhone (Settings, Accessibility, Spoken Content); notes in cuan/voice_access.md; do it while parked. Speak Screen switched on 7 Dec but NOT yet reading aloud: try volume, Show Controller, Speak Selection, swipe.
+16. [x] Set up voice access | Speak Screen on the iPhone (Settings, Accessibility, Spoken Content); notes in cuan/voice_access.md; do it while parked. Speak Screen switched on 7 Dec but NOT yet reading aloud: try volume, Show Controller, Speak Selection, swipe.
 
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
