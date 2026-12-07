@@ -9,7 +9,7 @@ The pop-up at session start shows only the screen-safe label.
 2. [x] Two meetings in Dublin: 2:30 and 4:00 | Matheson 2:30 (70 Sir John Rogerson's Quay, confirm); BDO 4pm (Miesian Plaza, Lower Baggot St) with Simon Carbery; collect Shane 11:45.
 3. [ ] Car collection and Jeep faults | Ring Clinton Kieran (rang out): collect the Evoque; Jeep wipers not working, battery to be connected, hazard lights stay on; key in the Jeep; needed later this week.
 4. [x] Fix the Noesis email display name on the phone | iPhone shows "First Name Last Name": fix account name; if not, Workspace admin profile.
-5. [ ] Messaging security contact | Noesis messaging security: reach the contact (Kim) through Mike Molloy and Andrew; details in John's WhatsApp.
+5. [ ] Messaging security contact | Tue 8 Dec at 10:15: speak to Mike Molloy to reach Kim in Finland about the secure messaging on offer (John does not yet understand it; review the WhatsApp first; Andrew also involved). Reminder set.
 6. [x] Send the follow-up email to Dave | AHL 2026 directors' fees and travelling expenses; Gmail draft ready, John sends.
 7. [ ] Reply to a priority email | Neil Dignam, Barber Republic; priority; no term sheet or fund detail without Shane.
 8. [ ] Family: letter from the solicitor | Majella's inheritance from her Aunt Sheila's estate: letter from the solicitors (Taft) expected today, not yet received.
@@ -29,6 +29,9 @@ The pop-up at session start shows only the screen-safe label.
 15. [ ] Dealer call about a vehicle | Lyons of Limerick VIP Defender test drive event Wed 9 Dec (showroom, Ballysimon Rd; book on 061 439900; time not stated; the Strand Hotel dinner is that evening); Adrian McMahon: Defender, trade-in of the Evoque, lease and deposit, one or two week rental drive test; company route needs Shane and Pat and cleared funds.
 
 16. [x] Set up voice access | Speak Screen on the iPhone (Settings, Accessibility, Spoken Content); notes in cuan/voice_access.md; do it while parked. Speak Screen switched on 7 Dec but NOT yet reading aloud: try volume, Show Controller, Speak Selection, swipe.
+
+19. [ ] Calendar connection | Google Calendar connector not visible in this session; John to recheck Settings, Connectors, then start a new session. Reminder set Tue 9:20.
+20. [ ] Paste the earlier dictation | John sent a dictation and update to a different Claude chat by mistake: paste it here so Cuan can log it.
 
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.

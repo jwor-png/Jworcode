@@ -10780,3 +10780,5 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 - **Noesis:** team meeting Thu 10 Dec morning, possibly Castletroy Park Hotel, until lunch; John not needed after. So Thursday: Noesis to lunch, UHL ARC Teams 2pm, MWCF Board 4pm Mungret.
 - **Personal:** Wed 9 Dec Majella and Helen to hairdresser in Charleville 2:30, collect 5:30, home 6, leave for the Strand at 7 (arrive about 7:40). Andrew coming home (date not stated).
 - Meetings today (Matheson 2:30, BDO 4pm): done. The Asterial AIB form signing: outcome not stated.
+
+- 7 Dec night (John): reminders set for Tue 8 Dec: 09:20 revisit calendar connection and priority list; 10:15 speak to Mike Molloy to reach Kim in Finland about secure messaging (review WhatsApp first; John does not yet understand the offer). John sent a dictation and update into a different Claude chat by mistake and will paste it here; Cuan's briefing was only partly captured elsewhere. Google Calendar connector not visible in this session (only Gmail and Drive connected).
