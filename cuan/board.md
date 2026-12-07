@@ -1,8 +1,13 @@
 # Board: Live Dashboard
 
-**As at Sun 6 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Mon 7 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
+
+## Mon 7 Dec
+- **John's brain dump (Sun night):** (1) just after 9: ring Clinton Kieran to collect the Evoque, leave its key out, take Shane's Jeep today (check insurance cover for driving it). (2) Ring Lyons of Limerick, ask for Adrian McMahon: possible Defender, trade in the Evoque, lease and deposit options, and a one or two week Defender rental as a drive test (company route needs Shane and Pat first; cleared funds only). (3) Midwest Cancer Foundation: update emails to John and Mairead, and send them a photo of the O'Connell Street premises. (4) Wed 9 Dec 7pm Strand Hotel event (menu choice due). (5) MWCF Board Thu 10 Dec afternoon, BUT John is now likely in or around Limerick all day Thu with Shane, Andrew and others on Asterial and the group: check the clash. (6) Morning: read the UHL risk register attachments (Niamh's 23 Jan email), 9:30 reminder and drive brief.
+- **Sources:** the Nadella essay and the NIS2 and UHL legislation note both came from Shane.
+- **Still needs John:** Paul Dempsey call and date check; Clann Credo KEED direct debit 2,517.43 euro; HDS statement (Webbor Consultants Limited); Hosting Ireland invoice due Fri 11 Dec; Pat's tax queries; Shane's corrected shareholdings; note to Paul Candon on NIS2 (not drafted).
 
 ## Sun 6 Dec
 - **Today:** Sunday; nothing fixed in the diary. Week ahead: Wed 9 Dec dinner at the Strand Hotel 7pm (MWCF menu choice due); Thu 10 Dec MWCF Board 4pm; Fri 11 Dec Asterial completion target, Hosting Ireland invoice (meridianintelligence.ie) due, Brick Oven booking; Thu 17 Dec UHL Board 14:00 Brook Lodge.
