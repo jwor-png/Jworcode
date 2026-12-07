@@ -19,4 +19,4 @@ Ask Cuan for a "drive brief": short plain sentences, top five items, no tables o
 - Priority pop-up: cuan/priorities.md; shown at session start and by scheduled reminders at about 08:50, 12:50 and 16:50 on weekdays.
 
 ## Status 7 Dec 2026
-Tested by John: Speak Screen is on and reads Cuan's replies aloud ("Read and Speak" menu on his iPhone, then Speak Screen). Controller button optional. Siri trigger check pending. Priority item 16 ticked.
+Speak Screen is switched on (Settings, Accessibility, Read & Speak). NOT yet confirmed working: John heard nothing at the first test. Troubleshoot: media volume and silent switch; Show Controller; Speak Selection on a highlighted paragraph; two-finger swipe from the very top (Zoom is on). Priority item 16 reopened.
