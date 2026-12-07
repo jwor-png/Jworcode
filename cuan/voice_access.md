@@ -20,3 +20,11 @@ Ask Cuan for a "drive brief": short plain sentences, top five items, no tables o
 
 ## Status 7 Dec 2026
 WORKING. Cause of the first failure: the phone was on silent. John uses the Speak Screen floating button (Show Controller on), taps play. It reads all visible text from the top, so scroll Cuan's latest reply to the top of the screen, or highlight a paragraph and tap Speak (Speak Selection), or ask for a drive brief (short reply). Siri trigger not needed. Priority item 16 ticked.
+
+## Dictation name corrections (John's own list, 7 Dec 2026)
+- "Phone Maliki" or "Maliki" = Malachy Harkin
+- "Dave Gagan" or "Dave Gaig" = David Geoghegan (UHL)
+- "Magella" = Majella
+- "Noasis" or "Oasis" = Noesis
+- "Mairead" = Máiréad O'Donnell (MWCF General Manager)
+- Earlier: "Hysteria" = Asterial; "Ellen" = Vinny's orchestration; "Madison" = Matheson (the law firm); "Kuhn" = Cuan; "Mike Malloy" = Mike Molloy.
