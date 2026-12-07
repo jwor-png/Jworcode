@@ -8,7 +8,7 @@ The pop-up at session start shows only the screen-safe label.
 1. [ ] Sign the bank application form with Shane | Asterial AIB application: Shane signs today; check shareholding shown (Noesis 85, Shane 5, Diarmuid 10) and signing rule (director plus secretary).
 2. [ ] Two meetings in Dublin: 2:30 and 4:00 | Matheson 2:30 (70 Sir John Rogerson's Quay, confirm); BDO 4pm (Miesian Plaza, Lower Baggot St) with Simon Carbery; collect Shane 11:45.
 3. [ ] Car collection and Jeep faults | Ring Clinton Kieran (rang out): collect the Evoque; Jeep wipers not working, battery to be connected, hazard lights stay on; key in the Jeep; needed later this week.
-4. [ ] Fix the Noesis email display name on the phone | iPhone shows "First Name Last Name": fix account name; if not, Workspace admin profile.
+4. [x] Fix the Noesis email display name on the phone | iPhone shows "First Name Last Name": fix account name; if not, Workspace admin profile.
 5. [ ] Messaging security contact | Noesis messaging security: reach the contact (Kim) through Mike Molloy and Andrew; details in John's WhatsApp.
 6. [ ] Send the follow-up email to Dave | AHL 2026 directors' fees and travelling expenses; Gmail draft ready, John sends.
 7. [ ] Reply to a priority email | Neil Dignam, Barber Republic; priority; no term sheet or fund detail without Shane.
