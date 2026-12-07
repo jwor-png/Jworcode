@@ -6,7 +6,7 @@ The pop-up at session start shows only the screen-safe label.
 
 ## Today, Mon 7 Dec 2026
 1. [ ] Sign the bank application form with Shane | Asterial AIB application: Shane signs today; check shareholding shown (Noesis 85, Shane 5, Diarmuid 10) and signing rule (director plus secretary).
-2. [ ] Two meetings in Dublin: 2:30 and 4:00 | Matheson 2:30 (70 Sir John Rogerson's Quay, confirm); BDO 4pm (Miesian Plaza, Lower Baggot St) with Simon Carbery; collect Shane 11:45.
+2. [x] Two meetings in Dublin: 2:30 and 4:00 | Matheson 2:30 (70 Sir John Rogerson's Quay, confirm); BDO 4pm (Miesian Plaza, Lower Baggot St) with Simon Carbery; collect Shane 11:45.
 3. [ ] Car collection and Jeep faults | Ring Clinton Kieran (rang out): collect the Evoque; Jeep wipers not working, battery to be connected, hazard lights stay on; key in the Jeep; needed later this week.
 4. [x] Fix the Noesis email display name on the phone | iPhone shows "First Name Last Name": fix account name; if not, Workspace admin profile.
 5. [ ] Messaging security contact | Noesis messaging security: reach the contact (Kim) through Mike Molloy and Andrew; details in John's WhatsApp.
@@ -14,11 +14,16 @@ The pop-up at session start shows only the screen-safe label.
 7. [ ] Reply to a priority email | Neil Dignam, Barber Republic; priority; no term sheet or fund detail without Shane.
 8. [ ] Family: letter from the solicitor | Majella's inheritance from her Aunt Sheila's estate: letter from the solicitors (Taft) expected today, not yet received.
 
+## Tomorrow, Tue 8 Dec
+8a. [ ] Call at 8:45 about computing capacity | Malachy Harkin: data centre and compute availability.
+8b. [ ] Lawyers' decision | A&L Goodbody meeting with Shane at noon (Shane heading to Dublin with Tom after a 9am meeting); same 12 questions as Matheson; decide Matheson or A&L Goodbody after; Matheson is front runner after today. Key test: who can predict the Kirkland and Ellis term sheet before it arrives.
+8c. [ ] Accountants | BDO (Simon Carberry, audit partner, and Kevin) met 7 Dec on audit and tax for Asterial, went well; PwC: Shane impressed, reviewing tonight; aim to work with a few firms.
+
 ## This week
 9. [ ] Premises on Lord Edward Street / O'Connell Street, Limerick | Send the photo to John and Mairead (MWCF); ring the Mayor's office again (possible temporary occupation; said to be coming up for sale); reply to Tina Knox (Limerick City and County Council property section: earlier emails unanswered); contact Richard Rice, architect.
-10. [ ] Midwest Cancer Foundation updates | Board pack for Thu 10 Dec sent by Mairead 7 Dec (minutes of 11 Nov, November overview, agenda; meeting is Board and 2025 accounts presentation). Update emails to John and Mairead; Thursday Board 4pm clashes with the Limerick day.
+10. [ ] Midwest Cancer Foundation updates | Board Thu 10 Dec 4pm in Mungret (tea 3:45); 2025 accounts presentation 5pm (William Lomasney, Xeinadin). Ask Mairead to correct the minutes (dated 21 Oct not 11 Nov; errors in the paragraph about John; Gordon's surname). Your item: location update (San Martino ruled out; Mayor's office; HSE; vacant crèche idea 18 to 24 months); raise risk register and governance sub-committee under governance. Board pack for Thu 10 Dec sent by Mairead 7 Dec (minutes of 11 Nov, November overview, agenda; meeting is Board and 2025 accounts presentation). Update emails to John and Mairead; Thursday Board 4pm clashes with the Limerick day.
 11. [ ] Will and powers of attorney for a family member | Draft Shane's will; arrange power of attorney (discretionary and/or enduring); first review his WhatsApp instructions.
-12. [ ] Board risk register follow-up | UHL Risk Register Review with the Audit and Risk Committee: Thu 10 Dec 2026 14:00 to 15:00 on Teams (invite from Dave Geoghegan, 7 Dec); you are in Limerick with Shane that day, join by Teams. UHL: cyber is risk 1; read pages 4 to 14 and the framework document; NIS2 note; Paul Candon.
+12. [ ] Board risk register follow-up | Ask Dave for the current register (the invite has none attached; John holds the Dec 2025 draft from Niamh's email). UHL Risk Register Review with the Audit and Risk Committee: Thu 10 Dec 2026 14:00 to 15:00 on Teams (invite from Dave Geoghegan, 7 Dec); you are in Limerick with Shane that day, join by Teams. UHL: cyber is risk 1; read pages 4 to 14 and the framework document; NIS2 note; Paul Candon.
 13. [ ] Title deeds follow-up | AHL Magna premises: no reply to 3 Sep email to Dave; ask Dave or Addleshaw Goddard (Frances Colclough).
 14. [ ] Meridian Intelligence: restart | Nothing done for weeks; hosting invoice due Fri 11 Dec; DNS decision; not incorporated.
 15. [ ] Dealer call about a vehicle | Lyons of Limerick VIP Defender test drive event Wed 9 Dec (showroom, Ballysimon Rd; book on 061 439900; time not stated; the Strand Hotel dinner is that evening); Adrian McMahon: Defender, trade-in of the Evoque, lease and deposit, one or two week rental drive test; company route needs Shane and Pat and cleared funds.
