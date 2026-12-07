@@ -5,7 +5,7 @@ Cuan ticks items when John says they are done or when Gmail shows they are done,
 The pop-up at session start shows only the screen-safe label.
 
 ## Today, Mon 7 Dec 2026
-1. [ ] Sign the bank application form with Shane | Asterial AIB application: Shane signs today; check shareholding shown (Noesis 85, Shane 5, Diarmuid 10) and signing rule (director plus secretary).
+1. [x] Sign the bank application form with Shane | Asterial AIB application: Shane signs today; check shareholding shown (Noesis 85, Shane 5, Diarmuid 10) and signing rule (director plus secretary).
 2. [x] Two meetings in Dublin: 2:30 and 4:00 | Matheson 2:30 (70 Sir John Rogerson's Quay, confirm); BDO 4pm (Miesian Plaza, Lower Baggot St) with Simon Carbery; collect Shane 11:45.
 3. [ ] Car collection and Jeep faults | Ring Clinton Kieran (rang out): collect the Evoque; Jeep wipers not working, battery to be connected, hazard lights stay on; key in the Jeep; needed later this week.
 4. [x] Fix the Noesis email display name on the phone | iPhone shows "First Name Last Name": fix account name; if not, Workspace admin profile.
@@ -15,6 +15,9 @@ The pop-up at session start shows only the screen-safe label.
 8. [ ] Family: letter from the solicitor | Majella's inheritance from her Aunt Sheila's estate: letter from the solicitors (Taft) expected today, not yet received.
 
 ## Tomorrow, Tue 8 Dec
+8z. [ ] Send the signed bank form to the bank | Scan the Asterial AIB application (signed by Shane and John on 7 Dec) and send it through the bank's secure onboarding route (Niall Mackey's team); print more copies of the Noesis and Fabrica application forms; bring them to Thursday's meeting for signing so the accounts open without delay. Check signers: Noesis mandate per Shane's call (Shane, Pat, Tom); Fabrica director Shane, John secretary; two-signature pages need director plus director or secretary.
+8y. [ ] Pat Carroll: where are the companies at | Review his email from last week; ask where the companies stand (CRO, VAT, shareholdings per Shane 3 Dec, ten tax queries).
+8x. [ ] Chair's agenda for Thursday morning's group meeting (about six people; Andrew flies Cork Wed night, Limerick Thu, out of Shannon Thu evening) | Wait for Shane to revert; likely order of companies: Noesis, Asterial, Fabrica, SanCelvio, Praeco (Praeco is a guess for "Preta"): brief updates; AIB forms to sign; lawyers decision; accountants; data centre. Thursday afternoon Shane, Andrew and Colin on PR and public affairs.
 8a. [ ] Call at 8:45 about computing capacity | Malachy Harkin: data centre and compute availability.
 8b. [ ] Lawyers' decision | A&L Goodbody meeting with Shane at noon (Shane heading to Dublin with Tom after a 9am meeting); same 12 questions as Matheson; decide Matheson or A&L Goodbody after; Matheson is front runner after today. Key test: who can predict the Kirkland and Ellis term sheet before it arrives.
 8c. [ ] Accountants | BDO (Simon Carberry, audit partner, and Kevin) met 7 Dec on audit and tax for Asterial, went well; PwC: Shane impressed, reviewing tonight; aim to work with a few firms.
