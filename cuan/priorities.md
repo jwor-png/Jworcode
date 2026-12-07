@@ -16,12 +16,12 @@ The pop-up at session start shows only the screen-safe label.
 
 ## This week
 9. [ ] Premises on Lord Edward Street / O'Connell Street, Limerick | Send the photo to John and Mairead (MWCF); ring the Mayor's office again (possible temporary occupation; said to be coming up for sale); reply to Tina Knox (Limerick City and County Council property section: earlier emails unanswered); contact Richard Rice, architect.
-10. [ ] Midwest Cancer Foundation updates | Update emails to John and Mairead; Thursday Board 4pm clashes with the Limerick day.
+10. [ ] Midwest Cancer Foundation updates | Board pack for Thu 10 Dec sent by Mairead 7 Dec (minutes of 11 Nov, November overview, agenda; meeting is Board and 2025 accounts presentation). Update emails to John and Mairead; Thursday Board 4pm clashes with the Limerick day.
 11. [ ] Will and powers of attorney for a family member | Draft Shane's will; arrange power of attorney (discretionary and/or enduring); first review his WhatsApp instructions.
-12. [ ] Board risk register follow-up | UHL: cyber is risk 1; read pages 4 to 14 and the framework document; NIS2 note; Paul Candon.
+12. [ ] Board risk register follow-up | UHL Risk Register Review with the Audit and Risk Committee: Thu 10 Dec 2026 14:00 to 15:00 on Teams (invite from Dave Geoghegan, 7 Dec); you are in Limerick with Shane that day, join by Teams. UHL: cyber is risk 1; read pages 4 to 14 and the framework document; NIS2 note; Paul Candon.
 13. [ ] Title deeds follow-up | AHL Magna premises: no reply to 3 Sep email to Dave; ask Dave or Addleshaw Goddard (Frances Colclough).
 14. [ ] Meridian Intelligence: restart | Nothing done for weeks; hosting invoice due Fri 11 Dec; DNS decision; not incorporated.
-15. [ ] Dealer call about a vehicle | Lyons of Limerick, Adrian McMahon: Defender, trade-in of the Evoque, lease and deposit, one or two week rental drive test; company route needs Shane and Pat and cleared funds.
+15. [ ] Dealer call about a vehicle | Lyons of Limerick VIP Defender test drive event Wed 9 Dec (showroom, Ballysimon Rd; book on 061 439900; time not stated; the Strand Hotel dinner is that evening); Adrian McMahon: Defender, trade-in of the Evoque, lease and deposit, one or two week rental drive test; company route needs Shane and Pat and cleared funds.
 
 16. [x] Set up voice access | Speak Screen on the iPhone (Settings, Accessibility, Spoken Content); notes in cuan/voice_access.md; do it while parked. Speak Screen switched on 7 Dec but NOT yet reading aloud: try volume, Show Controller, Speak Selection, swipe.
 
