@@ -23,6 +23,8 @@ The pop-up at session start shows only the screen-safe label.
 14. [ ] Meridian Intelligence: restart | Nothing done for weeks; hosting invoice due Fri 11 Dec; DNS decision; not incorporated.
 15. [ ] Dealer call about a vehicle | Lyons of Limerick, Adrian McMahon: Defender, trade-in of the Evoque, lease and deposit, one or two week rental drive test; company route needs Shane and Pat and cleared funds.
 
+16. [ ] Set up voice access | Speak Screen on the iPhone (Settings, Accessibility, Spoken Content); notes in cuan/voice_access.md; do it while parked.
+
 ## Less pressing
-16. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
-17. [ ] Watch a podcast | Johnny Baba podcast link he sent.
+17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
+18. [ ] Watch a podcast | Johnny Baba podcast link he sent.
