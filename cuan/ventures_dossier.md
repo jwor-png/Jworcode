@@ -10805,3 +10805,7 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ### 8 Dec 2026 (afternoon): Noesis group brands logo sheet
 - John sent a sheet of 16 group brand logos. Filed as `cuan/noesis_group_brands_8Dec2026.md`. Open point: "Preta" for the chair's agenda may be Paritas AI, not Praeco.
+
+## 8 Dec 2026: John's December AHL Chairman invoice prepared
+- Built from the November invoice (No. 30): scratch/JWOR_AHL_Invoice_Chairman_Fees_December_26.docx and PDF. Five items changed: "December Invoice", No. 31, dated 8 Dec 2026, "Re: AHL Chairman Fees December 2026", period 01/12/26 to 31/12/26, 1,667.00 euro. Bank and tax details as on the November invoice.
+- Caution: John said earlier on 8 Dec that he had already sent his December invoice; Gmail sent mail showed none in this account. John to confirm whether it went from elsewhere (risk of a duplicate and a number clash). Not sent by Cuan; John sends it himself (to David Geoghegan, cc Nicola Hegarty McMillan).
