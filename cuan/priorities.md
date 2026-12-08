@@ -34,7 +34,7 @@ The pop-up at session start shows only the screen-safe label.
 16. [x] Set up voice access | Speak Screen on the iPhone (Settings, Accessibility, Spoken Content); notes in cuan/voice_access.md; do it while parked. Speak Screen switched on 7 Dec but NOT yet reading aloud: try volume, Show Controller, Speak Selection, swipe.
 
 19. [ ] Calendar connection | Google Calendar connector not visible in this session; John to recheck Settings, Connectors, then start a new session. Reminder set Tue 9:20.
-20. [ ] Paste the earlier dictation | John sent a dictation and update to a different Claude chat by mistake: paste it here so Cuan can log it.
+20. [x] Paste the earlier dictation | John sent a dictation and update to a different Claude chat by mistake: paste it here so Cuan can log it.
 
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
