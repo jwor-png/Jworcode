@@ -36,6 +36,8 @@ The pop-up at session start shows only the screen-safe label.
 19. [ ] Calendar connection | Google Calendar connector not visible in this session; John to recheck Settings, Connectors, then start a new session. Reminder set Tue 9:20.
 20. [x] Paste the earlier dictation | John sent a dictation and update to a different Claude chat by mistake: paste it here so Cuan can log it.
 
+21. [ ] Send a date and time for a call next week | Wez Pooley (Biz Dev Dir, new company Health and Wellness Solutions, hws-group.co.uk): John said he would revert in days; Wez asked for a slot after Tuesday 15 Dec. Thu 17 Dec is taken (UHL board, Wicklow, 1 to 5pm). Calendar not connected, so check diary first.
+
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
 18. [ ] Watch a podcast | Johnny Baba podcast link he sent.
