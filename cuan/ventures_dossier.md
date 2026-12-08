@@ -10818,3 +10818,6 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ## 8 Dec 2026: AIB signatories per Shane (WhatsApp screenshots)
 - Asterial Limited (CRO 804907): Pat, John, Diarmuid, Shane; John and Pat to be removed when a finance team and head of finance are in place. Noesis: Tom, Shane, Pat. Fabrica AI: Pat, Shane, John, Diarmuid. Two to approve at all times (Shane "I would think so"). John is completing only the Asterial form for now. Detail and checks in `cuan/noesis_company_register_2Dec2026.md` and priority 8z.
+
+## 8 Dec 2026 (16:50 UTC): sent-mail check
+- Sent by John today: December AHL Chairman invoice No. 31 to David Geoghegan (14:52 UTC); reply to David accepting the 2026 directors' mileage expenses as accurate (16:36 UTC); reply to Pat Carroll's office (Walter, Pat copied) on "Asterial - AIB Bank account" thanking them for copy documents (16:39 UTC). Keith Cronin risk register email is still a draft (not sent). No priority item completed by these.
