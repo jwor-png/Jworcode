@@ -10809,3 +10809,6 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 ## 8 Dec 2026: John's December AHL Chairman invoice prepared
 - Built from the November invoice (No. 30): scratch/JWOR_AHL_Invoice_Chairman_Fees_December_26.docx and PDF. Five items changed: "December Invoice", No. 31, dated 8 Dec 2026, "Re: AHL Chairman Fees December 2026", period 01/12/26 to 31/12/26, 1,667.00 euro. Bank and tax details as on the November invoice.
 - Caution: John said earlier on 8 Dec that he had already sent his December invoice; Gmail sent mail showed none in this account. John to confirm whether it went from elsewhere (risk of a duplicate and a number clash). Not sent by Cuan; John sends it himself (to David Geoghegan, cc Nicola Hegarty McMillan).
+
+## 8 Dec 2026: Pat's company schedule and Shane's correction re-sent by John (logged)
+- John sent photos of Pat Carroll's 2 Dec group schedule and Shane's 3 Dec correction email. Content already held in `cuan/noesis_company_register_2Dec2026.md`, confirmed row for row, noted there. Not yet confirmed: that Pat's office has changed the shareholdings (Asterial 85/5/10, Fabrica 85/10/5, Praeco 85/5/5/5, Táirseach 95/5) or filed with the CRO. Relevant to the AIB forms (signers and shareholding shown) and the Thursday group meeting. Brand sheet filed separately (`noesis_group_brands_8Dec2026.md`).
