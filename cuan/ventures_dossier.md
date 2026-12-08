@@ -10812,3 +10812,6 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ## 8 Dec 2026: Pat's company schedule and Shane's correction re-sent by John (logged)
 - John sent photos of Pat Carroll's 2 Dec group schedule and Shane's 3 Dec correction email. Content already held in `cuan/noesis_company_register_2Dec2026.md`, confirmed row for row, noted there. Not yet confirmed: that Pat's office has changed the shareholdings (Asterial 85/5/10, Fabrica 85/10/5, Praeco 85/5/5/5, Táirseach 95/5) or filed with the CRO. Relevant to the AIB forms (signers and shareholding shown) and the Thursday group meeting. Brand sheet filed separately (`noesis_group_brands_8Dec2026.md`).
+
+## 8 Dec 2026: ODIN "Which model ODIN runs on" brief (Shane, Draft 1, 4 Dec) logged
+- John sent the six-page PDF and asked whether it was logged; it was not. Now filed as `cuan/odin_llm_model_options_4Dec2026.md`: four options from renting to building a frontier model with rough euro costs, no recommendation, no decision made. Figures Shane's, unverified. Hold for investor use until John says act.
