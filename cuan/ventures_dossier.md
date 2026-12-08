@@ -10815,3 +10815,6 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ## 8 Dec 2026: ODIN "Which model ODIN runs on" brief (Shane, Draft 1, 4 Dec) logged
 - John sent the six-page PDF and asked whether it was logged; it was not. Now filed as `cuan/odin_llm_model_options_4Dec2026.md`: four options from renting to building a frontier model with rough euro costs, no recommendation, no decision made. Figures Shane's, unverified. Hold for investor use until John says act.
+
+## 8 Dec 2026: AIB signatories per Shane (WhatsApp screenshots)
+- Asterial Limited (CRO 804907): Pat, John, Diarmuid, Shane; John and Pat to be removed when a finance team and head of finance are in place. Noesis: Tom, Shane, Pat. Fabrica AI: Pat, Shane, John, Diarmuid. Two to approve at all times (Shane "I would think so"). John is completing only the Asterial form for now. Detail and checks in `cuan/noesis_company_register_2Dec2026.md` and priority 8z.

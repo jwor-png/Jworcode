@@ -39,3 +39,12 @@ Shane says the shareholdings on Pat's 2 Dec table are incorrect or out of date. 
 
 ## Re-confirmed 8 Dec 2026 (John's photos of his laptop screen)
 John sent two photos on 8 Dec: (1) Pat's schedule and (2) Shane's 3 Dec 00:22 reply to Pat, John and Accounts (attachment name "signature-page-10800436 (1).pdf", found by searching "pat carroll" in the Noesis Gmail). Both match the entries above row for row; no new data. Still no sign in what John shows that Pat's office has made the shareholding changes or confirmed the register is out of date. Shane's email adds that Asterial, Fabrica "and the others" are engaging investors and that Praeco starts in January. Unchanged open points: Asterial Noesis 85, Shane 5, Diarmuid 10 (change "immediately"); Fabrica, Praeco and Táirseach as above; Pat Carroll's 49% of Paritas plus 5% of Fabrica (related-party point); John shown as director of Noesis and secretary of Noesis and Asterial (confirm on CRO).
+
+## AIB account signatories per Shane (WhatsApp, timestamps 17:52 to 18:00, date not shown; screenshots sent 8 Dec 14:22)
+Shane's answer when John said he would send questions for three companies:
+- **Asterial Limited (CRO 804907):** Pat, John, Diarmuid and Shane. John and Pat to be removed when the finance team and head of finance are in place.
+- **Noesis:** Tom, Shane and Pat.
+- **Fabrica AI:** Pat, Shane, John and Diarmuid.
+- Approval: John asked "2 to approve at all times?" Shane: "Yes I would think so"; John noted it is right given the amount of money involved. Treat as Shane's view, to confirm on the form's approval rule.
+- John is completing only the Asterial form for now (Noesis and Fabrica later, forms printed for Thursday).
+- Points to check: Diarmuid is not shown as a director of Asterial or Fabrica on Pat's schedule (he is a 10 percent shareholder per Shane), so confirm AIB accepts a non-director signatory and what ID he must supply; the Asterial form John and Shane signed on 7 Dec should list all four signers and the two-to-approve rule; confirm Pat and Diarmuid also sign or give specimen signatures; John's later removal needs a date or trigger so it is not forgotten.
