@@ -50,7 +50,7 @@ The pop-up at session start shows only the screen-safe label.
 28. [ ] Personal text to Paul (Smiley), Newcastle | Brother's friend who married in Newcastle about a week ago; his contact details came from John's mother by WhatsApp. Send a short personal congratulations text. John's own message.
 
 29. [ ] Group NDA for the seven | Draft 1 prepared 9 Dec (Word and PDF in `cuan/scratch/Noesis_Group_NDA_DRAFT1_9Dec2026`). John to send it to Meridian for drafting comments, then bring the version back to Cuan, and run it by Jurgen; then the group's solicitors (Matheson) before signing. Parties: Shane, John, Pat Carroll, Tom Stapleton, Andrew Sharkey, Colin (surname to confirm, hiring plan says Clarke), Jeremiah (Diarmuid) Hudner. Table at the group meeting if ready.
-30. [ ] Thursday group meeting prep | Meeting Thu 10 Dec 9:30 to 1:30; John as chair gets 10 minutes as chairman; Asterial, Noesis and Fabrica AIB forms to be signed at the meeting so they go to AIB on Friday (Asterial the focus); draft agenda to be updated (draft 3).
+30. [ ] Thursday group meeting prep | DRAFT 3 of the chair agenda built 9 Dec (Word and PDF in cuan/scratch); awaiting John comments. Meeting Thu 10 Dec 9:30 to 1:30; John as chair gets 10 minutes as chairman; Asterial, Noesis and Fabrica AIB forms to be signed at the meeting so they go to AIB on Friday (Asterial the focus); draft agenda to be updated (draft 3).
 
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
