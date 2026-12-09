@@ -40,6 +40,7 @@ Copied on 9 Dec 2026 from Meridian Intelligence's saved work (branch `claude/you
 
 | File | Title and opening |
 |---|---|
+| `BarberRepublic_Funding_Options_Note_2026-12-09.docx` (and `.txt`) | **BARBER REPUBLIC: FUNDING OPTIONS NOTE.** 9 Dec 2026, from Meridian, sent by John. Six options, funding ladder, every route assessed, recommended staged hybrid, rules of engagement, open items. Status IN REVIEW. |
 | `BarberRepublic_56_New_VC_Funds_Screen_2026-12-09.md` | **BARBER REPUBLIC: SCREEN OF THE "56 NEW EARLY-STAGE VC FUNDS, NOVEMBER 2026" LIST**. 9 Dec 2026. For John Webb O'Rourke. Status IN REVIEW. Not investment advice. Tags: CONFIRMED (search) = several sources agreed today; REPORTED = from the carousel only; UNVERIFIED (U) = Meridian's judgement. |
 | `BarberRepublic_Funding_Routes_From_Instagram_Captures_2026-12-09.md` | **BARBER REPUBLIC: FUNDING ROUTES FROM THE TWO INSTAGRAM CAPTURES**. 9 Dec 2026. For John Webb O'Rourke. Status IN REVIEW. Not investment, legal or tax advice. Tags: CONFIRMED (search) = several sources agreed in search today; REPORTED = said in the captures or by John; UNVERIFIED (U) = Meridian's  |
 | `BarberRepublic_Wesley_Barron_AVM_Investments_Review_2026-12-09.md` | **Barber Republic: Quick Review of the Wesley Baron / AVM Investments Introduction**. Note (9 Dec, later): John states the correct spelling is Baron (B-A-R-O-N). Johnny's message spelled it Barron. The search profile (Wesley Baron, CEO and founder of AVM Investments Limited) is therefore the likely match. REPORTED  |
