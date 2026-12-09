@@ -102,7 +102,7 @@ para("**Tags.** UNVERIFIED (U) marks an Irish-law or factual point that I believ
 
 h1("Part A. Review notes")
 h2("A1. Verdict")
-para("**Do not sign Draft 1 as it stands, but it is a sound base and close.** The structure is good: one agreement for the whole group, a broad definition, return and deletion, a protected-disclosure carve-out, a Company-held trust for the group companies, and a deed of accession for newcomers. I recommend you **do not approve it as final**. Instead, send **Draft 2 (Part B)** to Jürgen, then to the group's solicitors. Draft 2 fixes eight issues I think matter before signing (A3), adds eleven smaller improvements (A4, including non-circumvention), and gives my view on the open choices the draft left to you (A5).")
+para("**Do not sign Draft 1 as it stands, but it is a sound base and close.** The structure is good: one agreement for the whole group, a broad definition, return and deletion, a protected-disclosure carve-out, a Company-held trust for the group companies, and a deed of accession for newcomers. I recommend you **do not approve it as final**. Instead, send **Draft 2 (Part B)** to Jürgen, then to the group's solicitors. Draft 2 fixes eight issues I think matter before signing (A3), adds more than a dozen smaller improvements (A4, including non-circumvention and the clauses added on 9 December), and gives my view on the open choices the draft left to you (A5).")
 para("The two points I would not leave to the lawyers at the end are **item 1 (the AI tools clause, which as drafted catches your own use of Cuan and Meridian)** and **item 2 (who is allowed to see the investor identity)**.")
 
 h2("A2. What Draft 1 does well")
@@ -158,6 +158,9 @@ for b in [
  "**Variation and lists.** The Company can update Schedules 1, 2 and 4 by written notice. New Participants are approved by a director other than the person being added, and the Company keeps a register of Participants.",
  "**Notices.** Draft 2 adds the Company's own address (registered office) and email addresses.",
  "**Non-circumvention (new clause 2.12, at John's request).** Each Participant must not use Confidential Information or an introduction made through the Group to bypass the Group with its investors, banks, partners or customers, or take an opportunity the Group is pursuing, while Involved and for [twelve] months after. Counterparties the Participant already knew before the Group introduced them are excluded. A non-compete is left to each individual agreement.",
+ "**Added on John's instruction (9 December):** non-solicitation of people (2.13), no third-party information (2.14), no partnership or employment created (8.5), each person liable for their own breach only (10.4), 24-hour security incident notice with data-protection handling (2.6), and survival and ending (9.3).",
+ "**Proposed for decision (bracketed in Part B):** family and household rule (2.15), declaration of interests with a new Schedule 5 (2.16), intellectual property confirmation (5.3), escalation before court (13.11) and Company board approval (13.12).",
+ "**Title.** Now 'Confidentiality, Non-Disclosure and Non-Circumvention Agreement', since it contains restraints beyond confidentiality.",
  "**Cross-enforcement (clause 10.2).** Draft 1 lets any Participant enforce against any other. That could be used in disputes between individuals. Draft 2 brackets it for counsel."]: bullet(b, 10.5)
 
 h2("A5. My view on the open choices in the notes page")
@@ -178,13 +181,17 @@ for b in [
  "**Independent director.** None has been appointed. Clause 10.3 and Schedule 4 approvals sit with the other directors for now. Appointing one would strengthen both.",
  "**Execution.** Counsel to confirm how the Company executes (two directors, or a director and the secretary) given that the signatories are also Participants.",
  "**Non-circumvention period** (12 months in brackets) and whether each individual agreement carries a matching clause.",
- "**Non-compete.** Not in this document. Any non-compete belongs in each Participant's individual agreement."]: bullet(b, 10.5)
+ "**Non-compete.** Not in this document. Any non-compete belongs in each Participant's individual agreement.",
+ "**Bracketed proposals** in Part B (clauses 2.15, 2.16, 5.3, 13.11, 13.12 and Schedule 5) need decisions from the Participants and counsel before they stay in."]: bullet(b, 10.5)
 
 h2("A7. Questions for Jürgen")
 for b in [
  "Is a deed the right route, and how should the Company execute it (two directors, or a director and secretary) given the signatories' own interests?",
  "Should the trust-for-group-companies wording stay, or should each active group company accede directly?",
- "Are the scope and period of the non-circumvention clause (2.12) reasonable and enforceable as a restraint on trade, and should each individual agreement carry a matching clause (U)?",
+ "Are the scope and period of the non-circumvention clause (2.12) and the non-solicitation clause (2.13) reasonable and enforceable as restraints on trade, and should each individual agreement carry matching clauses (U)? Do the restraints bind employees and directors differently from contractors (U)?",
+ "Does every individual agreement, including the Performance B agreement, already assign intellectual property to the right company, so clause 5.3 can be deleted? Do any individual agreements contain confidentiality, non-compete or non-solicit terms that conflict with this Agreement?",
+ "Should there be a mediation step before court (13.11), and what does the board need to record to approve an agreement with its own directors and secretary (13.12, U)?",
+ "Is a family and household rule (2.15) wanted, and is the declaration of interests (2.16 and Schedule 5) better placed in this document or in a separate governance document?",
  "Should Participants be able to enforce against each other, or only the Company and the group companies?",
  "Is five years after involvement the right period, and is the trade secrets wording adequate under the Irish trade secrets rules (U)?",
  "Are the protected-disclosure and regulator references complete, and correct as to the amending legislation (U)?",
@@ -202,6 +209,13 @@ table([
  ["2.10 (new)", "Not a non-compete. Other ventures and own terms excluded.", "Item 6"],
  ["2.11 (new)", "Pre-signing disclosure confirmation.", "Item 7"],
  ["2.12 (new)", "Non-circumvention, while Involved and [12] months after.", "John's request"],
+ ["2.13 (new)", "Non-solicitation of people, [12] months.", "Pairs with 2.12"],
+ ["2.14 (new)", "No third-party information brought in.", "UHL, AHL, former employers"],
+ ["2.15, 2.16 (new, bracketed)", "Family and household rule. Declaration of interests (Schedule 5).", "Gaps for decision"],
+ ["2.6", "24-hour notice. Company handles regulator notifications.", "Security incidents"],
+ ["5.3 (new, bracketed)", "IP confirmation, if individual agreements do not already assign.", "IP ownership"],
+ ["8.5, 9.3, 10.4 (new)", "No partnership or employment. Survival and ending. Several liability.", "Completeness"],
+ ["13.11, 13.12 (new, bracketed)", "Escalation before court. Company board approval.", "Governance"],
  ["2.5", "Carve-out for Company-approved statements by a PR role.", "Sharkey as PR officer"],
  ["3.1", "Added investors, lenders and banks (d) and own solicitor (e). Approval by a director other than the Participant.", "Raise, advice"],
  ["3.3 (new)", "Restricted Information.", "Item 2"],
@@ -216,13 +230,24 @@ table([
  ["Schedules 1 to 4", "Mainly Velocity included. Items 10 and 11 added to Schedule 2. New Schedule 4 written in full.", "Items 1, 2, 5"]
 ], [30, 86, 54])
 
-h2("A9. Verification record")
+h2("A9. Additional comments")
+for b in [
+ "**Send Part B only to the group.** Part A contains my commentary, including conflicts-of-interest points about individual Participants. It is for you and Jürgen. Before the agreement goes to the seven, remove Part A, and remove the blue marking and the square-bracketed drafting notes once decisions are made.",
+ "**Restraints must be reasonable.** Clauses 2.12 and 2.13 are restraints on trade. Irish courts generally enforce them only if they protect a legitimate interest and go no further than needed (U). I kept them to people and counterparties met through the Group, with a twelve-month tail and an exclusion for relationships that pre-date the Group. A wider clause risks being void. Counsel should test the periods and the consideration, which is another reason to execute as a deed.",
+ "**Employees, directors and contractors.** Courts treat restraints on employees more strictly than on commercial parties (U). Sharkey is joining under a contract with Noesis or Asterial, and the employer mapping in the 12 Nov papers shows who is employed by which company. Counsel should check each person's status against the restraints.",
+ "**Harmonise with the individual agreements.** This Agreement says the stricter or more protective term applies (clause 11). That avoids gaps but can create inconsistency over time. Counsel should read this Agreement alongside each individual agreement and the Performance B agreement, align definitions, and decide which document is the home for each restraint.",
+ "**Pat Carroll's practice.** If information passes to his firm's staff as Representatives, clause 2.8 makes him answerable for them. Confirm his firm's staff are bound by written confidentiality terms and his professional duties, and that bookkeeping is on an approved system (Schedule 4).",
+ "**Signing logistics, if the seven sign tomorrow.** A deed needs a witness for each signature, preferably someone who is not a party (U). Counterparts and electronic signature are allowed under clause 13.7, but counsel should confirm they work for a deed (U). Schedule 4 Part 3 may not be complete by then. Part 4 (transitional use) covers tools already in use, provided each person lists them under clause 2.11 before signing. My recommendation is that nobody signs until Jürgen and the solicitors have reviewed it, and that you do not rush the signature because the table is meeting.",
+ "**Record keeping.** Clause 12.2 requires a register of Participants and Restricted Information designations. Appoint who keeps it (you, as secretary, is the natural owner) and keep all seven signed originals together.",
+ "**Your own tools and Meridian.** Clause 2.7 and Schedule 4 treat the assistants behind Cuan and Meridian like any other AI tool. Assess them against the Schedule 4 checks and record the outcome. Meridian's own working files for group matters sit in this repository, so the repository's access controls also need to be on the approved list."]: bullet(b, 10.5)
+
+h2("A10. Verification record")
 para("Read in full: all nine pages of Draft 1, including the notes page. Cross-checked against the Noesis governance overview (12 Nov), the Noesis briefing check, and the Sharkey NDA comments (16 Nov) already on file. I did not search for or confirm any Irish statute, case or CRO record for this review. Every legal statement above marked U comes from my general understanding and must be confirmed by counsel. Part B is a proposal for a solicitor to settle, not a finished legal document.", 10)
 
 pagebreak()
 
 # ====================== PART B ======================
-title("NOESIS GROUP: CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT")
+title("NOESIS GROUP: CONFIDENTIALITY, NON-DISCLOSURE AND NON-CIRCUMVENTION AGREEMENT")
 para("**DRAFT 2 FOR REVIEW.** Revised by Meridian Intelligence from Draft 1 prepared by Cuan, 9 December 2026. Not legal advice. To be reviewed by Jürgen, then by the group's solicitors, before anyone signs. Text in {{blue}} is new or changed from Draft 1.", 10)
 para("**Dated [ ] December 2026**")
 
@@ -264,7 +289,7 @@ para("2.2 Each Participant shall use Confidential Information only for the Permi
 para("2.3 Each Participant shall apply to Confidential Information at least the same care as they apply to their own most sensitive information, and no less than reasonable care.")
 para("2.4 Each Participant shall not copy, photograph, record, forward or summarise Confidential Information beyond what the Permitted Purpose needs, and shall keep copies in secure places.")
 para("2.5 Without the Company's prior written approval, no Participant shall make any public statement, post, interview, press release or social media comment, or give any briefing to the media, that refers to the Group, its funding, its banking, its technology or its plans, or that identifies any investor, bank, adviser or counterparty. {{This clause does not stop a Participant whose role includes public relations from making a statement that the Company has approved in advance in writing, within the terms of that approval.}}")
-para("2.6 Each Participant shall tell the Company at once, in writing, if they become aware of any actual or suspected loss, theft or unauthorised use or disclosure of Confidential Information, and shall give reasonable help to contain and remedy it.")
+para("2.6 Each Participant shall tell the Company at once{{, and in any event within twenty-four (24) hours,}} in writing, if they become aware of any actual or suspected loss, theft or unauthorised use or disclosure of Confidential Information, and shall give reasonable help to contain and remedy it. {{Where personal data is affected, the Company decides what notifications are made to regulators and individuals, and the Participant shall give it the information it needs to make them on time.}}")
 para("2.7 Each Participant shall use only the communication channels, accounts, devices and storage that the Company has approved from time to time {{and recorded in Schedule 4}} for Confidential Information, and shall not put Confidential Information into any messaging application, cloud service or artificial intelligence tool that the Company has not approved. {{No artificial intelligence tool is approved unless Schedule 4 lists it. The Company shall approve a tool only after it has the tool's written data-handling terms (including storage location, retention, access, and whether inputs are used to train any model).}} [Approved channels to be agreed and recorded by the Company {{before this Agreement is signed}}.]")
 para("2.8 Each Participant is responsible for any breach of this Agreement by their Representatives, and shall make sure each Representative who receives Confidential Information from them is told of, and bound to, equivalent obligations.")
 para("{{2.9 Unless it is part of the role the Company has agreed with the Participant in writing, no Participant shall contact any actual or prospective investor, lender, bank, regulator, journalist or other counterparty of the Group about the Group's funding, banking or transactions. This clause does not restrict anything permitted by clause 4.3.}}")
@@ -272,6 +297,11 @@ para("{{2.10 This Agreement is not a non-compete and does not stop a Participant
 para("{{2.11 Each Participant confirms that, before signing, they have not disclosed Confidential Information to any person other than as this Agreement would have permitted, except for the disclosures they have listed to the Company in writing before signing. [Disclosures to the PR adviser, the investor side and any other person to be listed before signature.]}}")
 
 para("{{2.12 **Non-circumvention.** While a Participant is Involved, and for [twelve (12)] months after they stop being Involved, they shall not, directly or indirectly, use Confidential Information, or any introduction made to them through the Group, to: (a) deal with or solicit any investor, lender, bank, partner, customer, supplier or other counterparty of the Group, for any funding, financing, banking, transaction or commercial arrangement within the scope of the Group's business, in a way that bypasses the Group or reduces or excludes its opportunity; or (b) take for themselves or for any other person any opportunity, transaction or relationship that the Group is pursuing or has pursued and that they learned of through the Group. This clause does not apply to: a counterparty with whom the Participant had a relationship before it was introduced through the Group; anything the Company has agreed in writing; or anything permitted by clause 4.3. [Counsel to confirm that the scope and period are reasonable and enforceable in Ireland as a restraint on trade (U), and whether each Participant's individual agreement should carry a matching clause.]}}")
+
+para("{{2.13 **Non-solicitation of people.** While a Participant is Involved, and for [twelve (12)] months after they stop being Involved, they shall not, directly or indirectly, solicit, induce or hire any employee, officer or contractor of the Group with whom they worked, or about whom they learned through the Group, to leave or reduce their work for the Group. A general advertisement not aimed at those people is not a breach. This clause does not apply to anything the Company has agreed in writing or anything permitted by clause 4.3. [Counsel to confirm scope and period (U), as for clause 2.12.]}}")
+para("{{2.14 **No third-party information.** No Participant shall bring into the Group, or use for the Group, confidential information that belongs to another person (including a current or former employer, client, or any other business or office of the Participant) and that they are not free to use or disclose. A Participant who believes they hold any such information shall tell the Company at once and shall not share it.}}")
+para("{{2.15 [**Family and household.** A Participant shall not disclose Confidential Information to a spouse, partner, family member or any other member of their household, except to say that they hold a role in the Group. [Proposed. Decision for the Participants and counsel.]]}}")
+para("{{2.16 [**Declaration of interests.** Each Participant shall declare to the Company in writing, before signing and promptly after any change, each outside business, office or investment of theirs that could conflict or overlap with the Group, in the form in Schedule 5. [Proposed. Decision for the Participants and counsel.]]}}")
 
 h2("3. Permitted disclosure")
 para("3.1 A Participant may disclose Confidential Information only:")
@@ -295,6 +325,7 @@ para("4.3 Nothing in this Agreement {{or in any other agreement between a Partic
 h2("5. Ownership and no licence")
 para("5.1 All Confidential Information, and all intellectual property in it, stays with the Group Company that owns it or the person who disclosed it. This Agreement does not transfer or license any right to any Participant.")
 para("5.2 This Agreement does not change who owns any work or idea a Participant has created, which is governed by the Participant's separate agreements with the Group.")
+para("{{5.3 [Each Participant confirms that any intellectual property they create for the Group is, or on creation will be, owned by the Group Company the Company designates, and shall sign any document reasonably needed to confirm this. Counsel to check that each Participant's individual agreement already assigns this, and to remove this clause if it does.]}}")
 
 h2("6. Return and destruction")
 para("6.1 On the Company's written request, and in any event when a Participant stops being {{Involved}} in the Group, the Participant shall promptly return or permanently delete all Confidential Information and copies in their possession or control, and confirm in writing that they have done so.")
@@ -309,15 +340,18 @@ para("8.1 This Agreement does not oblige any party to enter into any transaction
 para("8.2 No Participant has authority, because of this Agreement, to bind any Group Company or make any commitment on its behalf.")
 para("8.3 This Agreement adds to, and does not replace, the legal and fiduciary duties of any Participant who is a director, secretary or officer of a Group Company.")
 para("8.4 Disclosure of legal advice or privileged material between the parties or to their advisers is not intended to waive privilege, and the parties shall take reasonable steps to preserve it.")
+para("{{8.5 Nothing in this Agreement makes any party the partner, agent or employee of another, or creates any employment relationship.}}")
 
 h2("9. Duration")
 para("9.1 This Agreement takes effect on the date written above and covers Confidential Information received before and after that date.")
 para("9.2 A Participant's obligations continue for five (5) years after the date they stop being {{Involved}} in the Group, except that obligations about trade secrets, source code, models, prompts, data sets and personal data continue for as long as that information stays confidential. [Duration to be confirmed with counsel.]")
+para("{{9.3 **Survival and ending.** A Participant who stops being Involved remains bound as set out in clause 9.2, and this Agreement continues between the Company and the other Participants. If the Company ends this Agreement by written notice, the obligations for Confidential Information already received continue under clause 9.2. Ending this Agreement, or a Participant ceasing to be bound, does not affect any right or liability that arose before it, and clauses 4, 5, 6, 7, 10, 11 and 13 continue for as long as needed to give effect to those obligations.}}")
 
 h2("10. Remedies")
 para("10.1 Each party agrees that damages alone may not be an adequate remedy for breach of this Agreement, and that the Company, any Group Company and any Participant may seek an injunction, an order for specific performance, an account of profits and any other relief, in addition to damages.")
 para("10.2 Each Participant gives these promises to the Company (for itself and as trustee for each Group Company) [and to each other Participant, and each of them may enforce them]{{ [counsel to confirm whether Participants should be able to enforce against each other, or only the Company and the Group Companies]}}. The Company holds the benefit of this Agreement for each Group Company on trust and may enforce it on their behalf.")
 para("{{10.3 Where the alleged breach is by a director, the secretary or an officer of the Company, any decision to enforce this Agreement, or to waive a breach, is taken on behalf of the Company by the directors other than that person, or by an independent director where one has been appointed.}}")
+para("{{10.4 Each Participant is liable only for their own breach and for the breach of their Representatives under clause 2.8, and not for the breach of any other Participant. This does not limit the Company's rights.}}")
 
 h2("11. Other agreements")
 para("11.1 This Agreement is additional to any other confidentiality or non-disclosure agreement or clause between a Participant and the Company or any Group Company, including the confidentiality agreement with Andrew Sharkey, each Participant's individual agreement with the Group {{[and the Performance B agreement]}}. If any of them conflicts with this Agreement, the provision giving greater protection to Confidential Information applies, {{but nothing in any of them overrides clause 4.3.}}")
@@ -337,6 +371,8 @@ para("13.7 **Counterparts and electronic signature.** This Agreement may be sign
 para("13.8 **Consideration.** {{[If executed as a simple contract:]}} In consideration of the Participants' access to Confidential Information and of the mutual promises in this Agreement, and of the sum of one euro paid by the Company to each Participant (receipt acknowledged), the parties agree to be bound by this Agreement. {{[Recommended alternative: execute as a deed. To be decided with counsel.]}}")
 para("13.9 **Governing law and courts.** This Agreement and any dispute arising from it are governed by the laws of Ireland, and the courts of Ireland have exclusive jurisdiction.")
 para("{{13.10 **Independent advice.** Each Participant confirms that they have had the opportunity to take independent legal advice before signing, and that the Company's solicitors act for the Company only.}}")
+para("{{13.11 [**Escalation.** Before starting court proceedings (other than for urgent interim relief), the parties involved shall try in good faith to resolve a dispute by discussion between the directors who are not involved, and then by mediation if that fails. Proposed. Decision for counsel.]}}")
+para("{{13.12 [**Company approval.** The Company confirms that its board has approved this Agreement by resolution recording the interests of each director and the secretary. Counsel to confirm what the Companies Act 2014 requires (U).]}}")
 
 pagebreak()
 h2("Signatures")
@@ -386,7 +422,7 @@ for t in [
 h2("Schedule 3: Deed of accession (form)")
 para("THIS DEED is made on [date] by [full name] of the address notified to the Company (\"**the New Participant**\") in favour of Noesis AI Agent System Limited (for itself and as trustee for each Group Company) and each existing Participant.")
 for t in [
- "1. The New Participant confirms that they have read the Noesis Group Confidentiality and Non-Disclosure Agreement dated [date] (the \"**Agreement**\") {{and Schedule 4}} and agrees, from the date of this Deed, to be bound by it as a Participant, as if named in it and having signed it on its date.",
+ "1. The New Participant confirms that they have read the Noesis Group Confidentiality, Non-Disclosure and Non-Circumvention Agreement dated [date] (the \"**Agreement**\") {{and Schedule 4}} and agrees, from the date of this Deed, to be bound by it as a Participant, as if named in it and having signed it on its date.",
  "2. The Agreement covers all Confidential Information the New Participant has received or receives, whether before or after the date of this Deed. {{The New Participant confirms that, before signing, they have not disclosed Confidential Information other than as the Agreement would have permitted.}}",
  "3. This Deed is governed by the laws of Ireland, and the courts of Ireland have exclusive jurisdiction."]:
     para(t, indent=8, after=3)
@@ -426,6 +462,14 @@ table([
  ["AI tools", "None approved until listed here", "[ ]", "[ ]", "Written data-handling terms on file before approval."],
 ], [24, 34, 30, 22, 60], 8.5)
 para("{{**Part 4. Transitional use.** Under clause 2.11, each Participant lists before signing any channel or tool they have already used for Confidential Information. Items on that list may continue until [date to be agreed] unless the Company withdraws approval sooner, but must not be used for Restricted Information. By that date each is either added to Part 3 or stopped, and the Confidential Information on it is moved or deleted.}}")
+
+para("{{**Schedule 5: Declaration of interests (proposed, see clause 2.16)**}}", size=12, keep=True)
+para("{{Each Participant completes this form before signing and updates it promptly after any change.}}")
+table([
+ ["Participant", "Outside business, office or investment", "Possible overlap with the Group", "Date"],
+ ["[name]", "[ ]", "[ ]", "[ ]"],
+ ["[name]", "[ ]", "[ ]", "[ ]"],
+], [38, 64, 52, 16], 9)
 
 d.core_properties.title = "Noesis Group NDA: Meridian Review and Draft 2"
 d.core_properties.author = "Meridian Intelligence"
