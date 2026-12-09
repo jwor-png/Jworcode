@@ -33,6 +33,29 @@ Nothing found suggests a problem. Equally, nothing found confirms that this is a
 - Proof. The Haatch-type entry bar (MVP live for some weeks, usage, return on investment evidence) applies to any institutional investor. If the MVP is not yet live, expect "come back when you have usage".
 - Existing money. Ed Lawton's £50k bridge (ASA versus CLN, SEIS/EIS) is already in play. Any new investor will ask about it, so the terms need to be settled and clear first.
 
+## 3a. Strategic fit and options (added 9 Dec)
+
+Context (REPORTED, John): Shane and John wanted the Barber Republic founders to follow the startup model (institutional or angel equity, proof of traction first, investor reporting). The founders do not want to. Their reasons are not recorded here, so they are UNVERIFIED. Likely candidates to ask about: dilution, loss of control, reporting burden, pace, or accelerator programmes. Do not assume which.
+
+Strategic fit of AVM (if Wesley Baron is the person and AVM is a venture investor):
+- Fits: early stage, London, warm route, plausible cheque size for a seed or bridge top-up (cheque size UNVERIFIED).
+- Does not fit: a startup-model investor expects the very things the founders resist. Described focus is B2B software, not consumer marketplaces (one source only).
+- If AVM is in fact a multi-family office, it may be more flexible on structure but would still expect clear terms and a credible plan.
+- Net: AVM is a fit test for the founders' appetite, not a solution by itself.
+
+Options, from least to most startup-like:
+1. Founder-led and revenue-funded. Grow on marketplace fees and the existing Ed Lawton bridge, no new equity. Pros: control stays with the founders, no reporting burden. Cons: slow, London launch may stall without cash, and the bridge terms still need settling.
+2. Small angel round on light terms. A few warm angels (SEIS/EIS where eligible, to be confirmed by an adviser), ASA or convertible note, no board seat. Pros: familiar structure, low friction. Cons: still dilution, and angels will still ask for proof.
+3. Strategic or commercial money. Partners with a reason to see it succeed, for example Reuzel (letter of intent is non-binding, so no money should be assumed). Pros: little or no dilution. Cons: dependent on partner timing, may bring conditions.
+4. Debt or grant routes. UK start-up loans or grant schemes, eligibility UNVERIFIED and to be checked. Pros: no equity. Cons: personal liability or eligibility limits, and modest sums.
+5. Full startup model. Accelerator (Antler UK was the best programme fit in the earlier screen) or seed fund after the MVP shows usage. Pros: largest cash and network. Cons: exactly what the founders say they do not want.
+6. Staged hybrid (recommended for discussion, not decided). Take the AVM call as information only, keep the bridge clean, prove usage on revenue, and revisit an angel round on light terms once bookings exist. This keeps the founders' control while leaving the startup route open.
+
+Decisions for the founders, with Shane (no commitment before Shane's alignment):
+- What exactly do they not want about the startup model?
+- How much cash do they need, by when, to launch London?
+- Would they accept an angel on light terms, or only revenue and strategic money?
+
 ## 4. Open items I cannot see from here
 
 - Barber Republic status since 16 November (MVP, bookings, third invoice, target amount, instrument).
