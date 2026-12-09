@@ -97,6 +97,7 @@ fr.font.size = Pt(8); fr.font.color.rgb = RGBColor(0x66,0x66,0x66)
 title("NOESIS GROUP CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT")
 title("Meridian Review of Draft 1, with Revised Draft 2", 13)
 para("**Date:** 9 December 2026. **For:** John Webb O'Rourke, to pass to Jürgen for review. **Reviewed:** Draft 1 dated 9 December 2026, prepared by Cuan (9 pages: notes page, agreement, three schedules). **Status:** IN REVIEW. Meridian is not a solicitor. No independent check has been run, so this is not DECISION-READY. The group's solicitors must review before anyone signs, and nobody signs without Shane McCarthy's alignment.")
+para("**Revision note (9 December).** This version includes John's confirmations of 9 December: the party names (John Webb O'Rourke, with the CRO name shown as an alias; Jeremiah Hudner, known as Diarmid Hudner; Colin Clark), the company numbers in Schedule 1 are correct, and each group company is primarily owned by Noesis, with the odd other shareholder.", 10)
 para("**Tags.** UNVERIFIED (U) marks an Irish-law or factual point that I believe is right but could not confirm here, so counsel must confirm it. REPORTED means taken from your instructions or the earlier Noesis papers on file. **How to read Part B:** text in {{blue}} is new or changed from Draft 1. Black text is unchanged.", 10)
 
 h1("Part A. Review notes")
@@ -170,14 +171,21 @@ table([
  ["Andrew Sharkey as a Participant", "Decide. He already has a one-way NDA. Making him a Participant gives him rights and information flows among all Participants. Draft 2 keeps him in, bracketed. My preference is to keep him under his own NDA unless he needs group-wide access.", "Your decision"],
 ], [58, 88, 24])
 
-h2("A6. Facts to confirm before this goes to solicitors (not verified by me)")
+h2("A6. Facts: confirmed by John, and still open")
+para("**Confirmed by John on 9 December (REPORTED, not checked against the CRO by Meridian):**", 10.5, after=2)
 for b in [
- "**John's name.** Draft 1 uses 'John Michael Webb O'Rourke'. Confirm it matches the CRO and your passport or ID name for the deed.",
- "**Diarmuid Hudner.** The draft uses 'Jeremiah Hudner, known as Diarmuid Hudner'. The Noesis papers also refer to 'Dermot'. Confirm the legal name and the known-as form.",
- "**Colin.** Surname unconfirmed ('Clarke' is from the hiring plan). Remove the bracket once confirmed. The Participant should have a defined role in the group before signing.",
- "**Company details.** Noesis AI Agent System Limited (805939) is taken from the earlier Noesis files. Confirm the registered office, the current directors and secretary, and whether Shane is the sole director.",
- "**Schedule 1 against the CRO.** Asterial Limited (804907) and Mainly Velocity Limited (804908) numbers appear in the draft. Confirm every entity and its number, and whether each is actually owned or controlled by the Company yet (the Noesis holding structure was a working position, not completed). Asterial Labs Limited is not yet incorporated.",
+ "**John's name.** Use John Webb O'Rourke. The CRO records two versions of his name as company secretary of different companies, so Draft 2 uses John Webb O'Rourke and notes that the CRO also records John Michael Webb O'Rourke.",
+ "**Diarmid Hudner.** Formal name Jeremiah, known as Diarmid. Spelled 'Diarmid' throughout Draft 2 (earlier Meridian papers used 'Diarmuid').",
+ "**Colin.** Colin Clark.",
+ "**Company numbers in Schedule 1** (805939, 804907, 804908) are correct, and they relate to the limited companies named.",
+ "**Ownership.** Each group company is primarily owned by Noesis, with the odd other shareholder. That fits the definition of Group Company."]: bullet(b, 10.5)
+para("**Still open:**", 10.5, after=2)
+for b in [
+ "**Company details.** Confirm the registered office for notices, the current directors and secretary, and whether Shane is the sole director (affects execution and clause 10.3).",
+ "**Schedule 1.** Company numbers for companies 4 to 15 are not in the draft. Asterial Labs Limited is not yet incorporated.",
+ "**Minority shareholders.** Some group companies have other shareholders who are not Participants. They may receive information through their shareholder rights. Counsel to consider how it is protected.",
  "**Mainly Velocity Limited.** You have an outside interest in Velocity. Including it brings Velocity information into the group NDA and may sweep in Barber Republic build material. Decide whether it belongs, and if it does, record the interest.",
+ "**Andrew Sharkey.** Participant, or stay under his own NDA.",
  "**Approved channels (Schedule 4).** Needs your, Shane's and Jürgen's decisions.",
  "**Independent director.** Whether one has been appointed affects clause 10.3."]: bullet(b, 10.5)
 
@@ -194,7 +202,7 @@ for b in [
 h2("A8. Table of changes, Draft 1 to Draft 2")
 table([
  ["Clause", "Change", "Why"],
- ["Parties", "Each party on its own line. Andrew Sharkey and Colin bracketed.", "Formatting, open decisions"],
+ ["Parties", "Each party on its own line. Names corrected per John (9 Dec). Andrew Sharkey bracketed.", "Formatting, confirmed names, open decision"],
  ["1 Definitions", "Added 'Involved', 'Restricted Information'. Widened 'Permitted Purpose'.", "Clarity, tiering"],
  ["2.2", "Cross-refers to 2.10.", "Other interests"],
  ["2.7", "Approved channels recorded in Schedule 4. No AI tool approved by default.", "Item 1"],
@@ -228,12 +236,12 @@ h2("Parties")
 for t in [
  "1. **NOESIS AI AGENT SYSTEM LIMITED**, a company registered in Ireland (company number 805939) (\"**the Company**\"), acting for itself and as trustee for each Group Company; {{[counsel to confirm whether each active Group Company should also sign or accede directly]}} and",
  "2. **Shane McCarthy**;",
- "3. **John Michael Webb O'Rourke** {{[confirm legal name]}};",
+ "3. **John Webb O'Rourke** {{(also recorded in the Companies Registration Office as John Michael Webb O'Rourke)}};",
  "4. **Patrick (Pat) Carroll**;",
  "5. **Thomas (Tom) Stapleton**;",
  "6. {{[**Andrew Sharkey** (to decide whether he joins this agreement or remains under his own confidentiality agreement)];}}",
- "7. **Colin [Clarke]** (surname to be confirmed); and",
- "8. **Jeremiah Hudner, known as Diarmuid Hudner** {{[confirm legal name]}}",
+ "7. {{**Colin Clark**}}; and",
+ "8. {{**Jeremiah Hudner, known as Diarmid Hudner**}}",
 ]:
     para(t, indent=6, after=2)
 para("(each a \"**Participant**\" and together \"**the Participants**\").")
@@ -339,12 +347,12 @@ h2("Signatures")
 para("**Signed for and on behalf of NOESIS AI AGENT SYSTEM LIMITED, for itself and as trustee for each Group Company:**")
 para("Director: Shane McCarthy")
 para("Signature: ______________________________ Date: ______________")
-para("Secretary: John Michael Webb O'Rourke")
+para("Secretary: John Webb O'Rourke")
 para("Signature: ______________________________ Date: ______________")
 para("{{[Counsel to confirm the execution formalities for the Company. Consider a board resolution approving this Agreement and recording each director's and the secretary's interest. If an independent director is appointed before signing, consider executing by that director.]}}", 10)
 para("**Signed by each Participant:**")
-for n in ["Shane McCarthy", "John Michael Webb O'Rourke", "Patrick (Pat) Carroll", "Thomas (Tom) Stapleton",
-          "Andrew Sharkey {{[if a Participant]}}", "Colin [Clarke] [surname to be confirmed]", "Jeremiah Hudner, known as Diarmuid Hudner"]:
+for n in ["Shane McCarthy", "John Webb O'Rourke", "Patrick (Pat) Carroll", "Thomas (Tom) Stapleton",
+          "Andrew Sharkey {{[if a Participant]}}", "Colin Clark", "Jeremiah Hudner, known as Diarmid Hudner"]:
     para(n, after=2)
     para("Signature: ______________________________ Date: ______________", after=6)
 para("[If executed as a deed: each signature to be witnessed. Witness name, signature and date to be added under each.]", 10)
@@ -361,7 +369,7 @@ for t in [
  "11. Inneall AI Limited", "12. Fabrica AI Limited", "13. Verdeur AI Limited", "14. Matutina AI Limited", "15. Paritas AI Limited",
  "16. Mainly Velocity Limited (804908) [to confirm whether it is a Group Company for this purpose]"]:
     para(t, indent=8, after=1)
-para("together with any other company that is later owned or controlled by the Company or formed as part of the group. [List to be confirmed against the CRO register and Pat Carroll's schedule.] {{[Also confirm that each company on this list is actually owned or controlled by the Company at the date of signing, and whether Mainly Velocity Limited belongs here, given the Participants' separate interests in it.]}}")
+para("together with any other company that is later owned or controlled by the Company or formed as part of the group. {{[Company numbers for companies 4 to 15 to be added from the CRO register. Each company on this list is primarily owned by the Company, with some other minority shareholders who are not Participants and are not bound by this Agreement (counsel to consider how information reaching them through their shareholder rights is protected). Whether Mainly Velocity Limited belongs here is still to be decided, given the Participants' separate interests in it.]}}")
 
 h2("Schedule 2: Examples of Confidential Information")
 para("This list is for illustration. It does not limit the definition in clause 1.")
