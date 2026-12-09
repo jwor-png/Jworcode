@@ -1,4 +1,6 @@
-# Barber Republic: Quick Review of the Wesley Barron / AVM Investments Introduction
+# Barber Republic: Quick Review of the Wesley Baron / AVM Investments Introduction
+
+Note (9 Dec, later): John states the correct spelling is Baron (B-A-R-O-N). Johnny's message spelled it Barron. The search profile (Wesley Baron, CEO and founder of AVM Investments Limited) is therefore the likely match. REPORTED (John). Still to be confirmed against Companies House officers and the person on the call.
 
 Date: 9 December 2026
 Status: DRAFT (quick review, not independently checked)
@@ -15,7 +17,7 @@ REPORTED (Johnny, by message): everything above. Nothing in it has been checked 
 
 | Point | Finding | Tag |
 |---|---|---|
-| Name | The only matching profile spells the surname "Baron", not "Barron". It names a Wesley Baron as CEO and founder of AVM Investments Limited, a London venture firm, with earlier roles at Octopus Ventures and MMC Ventures (theorg.com). Whether this is the same person Johnny means is not established. | CONFIRMED (search) for the profile. UNVERIFIED that it is the same person. |
+| Name | The only matching profile spells the surname "Baron", which John says is the correct spelling. It names a Wesley Baron as CEO and founder of AVM Investments Limited, a London venture firm, with earlier roles at Octopus Ventures and MMC Ventures (theorg.com). Whether this is the same person Johnny means is not established. | CONFIRMED (search) for the profile. Likely the same person (John says the spelling is Baron), but not yet confirmed. |
 | Company | Companies House lists AVM INVESTMENTS LTD (09782102) and a separate AVM ADVISORY LIMITED (14402459). Officers were not visible in the results, so who runs them is not confirmed. | CONFIRMED (search) that the entities exist. UNVERIFIED who the officers are. |
 | What AVM is | Sources disagree. Foundersuite describes AVM Investments Limited as an England-based early-stage B2B software and SaaS venture investor. Altss describes AVM Investments as a London multi-family office advising high-net-worth families. | CONFIRMED (search) that the descriptions exist. UNVERIFIED which is right. |
 | Regulation | No FCA Financial Services Register entry for AVM Investments was found. This is not proof of absence, only that the search did not return one. | UNVERIFIED |
@@ -40,7 +42,7 @@ Nothing found suggests a problem. Equally, nothing found confirms that this is a
 
 ## 5. Before and on the call (checklist)
 
-1. Check Companies House officers for AVM INVESTMENTS LTD (09782102) and confirm the person's name spelling (Barron or Baron).
+1. Check Companies House officers for AVM INVESTMENTS LTD (09782102) and confirm Wesley Baron is a director of it.
 2. Check the FCA Financial Services Register for AVM Investments Limited and for him personally. Establish whether AVM is a fund manager, a multi-family office or an angel vehicle.
 3. Ask: cheque size, stage, sectors, number of consumer or marketplace deals, portfolio references we can phone, and who the money actually comes from.
 4. Share nothing beyond a one-page teaser, and only under NDA if more is requested.
@@ -50,7 +52,7 @@ Nothing found suggests a problem. Equally, nothing found confirms that this is a
 
 ## 6. Bottom line
 
-Worth taking the call, with John on it. Treat the person as UNVERIFIED until Companies House and the FCA register are checked. Sector fit is the main question. No document, number or commitment goes out before John has spoken to Shane.
+Worth taking the call, with John on it. Treat the person as likely Wesley Baron of AVM Investments Limited, but unconfirmed until Companies House and the FCA register are checked. Sector fit is the main question. No document, number or commitment goes out before John has spoken to Shane.
 
 ## 7. Labels and checks
 
