@@ -49,6 +49,9 @@ The pop-up at session start shows only the screen-safe label.
 27. [ ] Clann Credo and Dominic Mackin | Tomorrow, not tonight (John at the Foundation this evening): reply to Dominic Mackin's email and follow up with Clann Credo, the company that gave the funding for KEED, about the bounced November direct debit (2,517.43 euro) and any other open points.
 28. [ ] Personal text to Paul (Smiley), Newcastle | Brother's friend who married in Newcastle about a week ago; his contact details came from John's mother by WhatsApp. Send a short personal congratulations text. John's own message.
 
+29. [ ] Group NDA for the seven | Draft 1 prepared 9 Dec (Word and PDF in `cuan/scratch/Noesis_Group_NDA_DRAFT1_9Dec2026`). John to send it to Meridian for drafting comments, then bring the version back to Cuan, and run it by Jurgen; then the group's solicitors (Matheson) before signing. Parties: Shane, John, Pat Carroll, Tom Stapleton, Andrew Sharkey, Colin (surname to confirm, hiring plan says Clarke), Jeremiah (Diarmuid) Hudner. Table at the group meeting if ready.
+30. [ ] Thursday group meeting prep | Meeting Thu 10 Dec 9:30 to 1:30; John as chair gets 10 minutes as chairman; Asterial, Noesis and Fabrica AIB forms to be signed at the meeting so they go to AIB on Friday (Asterial the focus); draft agenda to be updated (draft 3).
+
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
 18. [ ] Watch a podcast | Johnny Baba podcast link he sent.
