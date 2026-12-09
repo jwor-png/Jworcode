@@ -10937,3 +10937,6 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 - Key question he raised: what physical compute goes in (computer sizes drive rack count); he may not have seen that Shane's plan and the ODIN model options paper (four options) already set this out. He has not seen the one-page requirements draft.
 - Ownership risk: a centre can be sold to an owner the group does not want (John's parallel: Kilmallock Primary Care Centre, built with others' money, now owned by PHP, UK, which bought from the original funders). Malachy's advice: be selective, approach a short list only, to avoid being hounded by sellers.
 - Next: John to decide the shortlist approach; share the one-page draft with Malachy only after Shane agrees. Nothing sent.
+
+## 9 Dec 2026 (night): deed signing arrangements, John confirmed
+- Witnesses: people in the room. Company signatures: Shane (director) and John (secretary) for Asterial and Noesis. Date left blank for 10 Dec 2026. CRO numbers for nine companies: John to email Pat Carroll's office in the morning. Shane sees the final deed in the morning; John prints it tonight (nine copies). Board resolutions drafted: cuan/scratch/Board_Resolutions_Asterial_Noesis_Deed_10Dec2026.docx/.pdf (Asterial sole director; Noesis four directors: Shane, John, Pat, Tom). Not sent to anyone.
