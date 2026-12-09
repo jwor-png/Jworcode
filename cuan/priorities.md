@@ -19,7 +19,7 @@ The pop-up at session start shows only the screen-safe label.
 8y. [ ] Pat Carroll: where are the companies at | Review his email from last week; ask where the companies stand (CRO, VAT, shareholdings per Shane 3 Dec, ten tax queries).
 8x. [ ] Chair's agenda for Thursday morning's group meeting (about six people; Andrew flies Cork Wed night, Limerick Thu, out of Shannon Thu evening) | Wait for Shane to revert; likely order of companies: Noesis, Asterial, Fabrica, SanCelvio, Praeco (Praeco is a guess for "Preta"): brief updates; AIB forms to sign; lawyers decision; accountants; data centre. Thursday afternoon Shane, Andrew and Colin on PR and public affairs.
 8a. [ ] Call at 8:45 about computing capacity | Malachy Harkin: data centre and compute availability.
-8b. [ ] Lawyers' decision | A&L Goodbody meeting with Shane at noon (Shane heading to Dublin with Tom after a 9am meeting); same 12 questions as Matheson; decide Matheson or A&L Goodbody after; Matheson is front runner after today. Key test: who can predict the Kirkland and Ellis term sheet before it arrives.
+8b. [x] Lawyers' decision | A&L Goodbody meeting with Shane at noon (Shane heading to Dublin with Tom after a 9am meeting); same 12 questions as Matheson; decide Matheson or A&L Goodbody after; Matheson is front runner after today. Key test: who can predict the Kirkland and Ellis term sheet before it arrives.
 8c. [ ] Accountants | BDO (Simon Carberry, audit partner, and Kevin) met 7 Dec on audit and tax for Asterial, went well; PwC: Shane impressed, reviewing tonight; aim to work with a few firms.
 
 ## This week
