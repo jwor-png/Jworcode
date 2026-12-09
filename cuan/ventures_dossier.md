@@ -10930,3 +10930,10 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ### 9 Dec 2026: Asterial confidentiality deed, final Draft 4
 Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP and is to transfer it; Schedule 3 transition (group-domain email allowed, AI tools and personal accounts disclosed within 7 days, 30 days to decide); 2.10 disclosures within 7 days after signing; 2.9, 7.2, 2.12, 2.8(b) carve-outs; execution by director and secretary instead of common seal; new 16.12 independent legal advice; Schedule 1 Phronethos fixed, nine CRO numbers left blank for John. File: cuan/scratch/Asterial_Confidentiality_Deed_FINAL_DRAFT4_9Dec2026.docx/.pdf. Still needed: board resolutions, witnesses, Matheson final check.
+
+## 9 Dec 2026 (evening): John's record of his call with Malachy Harkin on Dublin data centres
+- Malachy (skiing for a few days, then available): plenty of colocation capacity in and around Dublin; compute charges between centres differ only by about 10 to 15%; he cited about 127 data centres in Dublin and Greater Dublin (Cuan check: sources range from about 80 to 130 depending on definition and whether planned sites are counted; an earlier press item on file says 108 operating nationally; not verified as a Dublin-only count). Operators would welcome the business.
+- The IDA has other sites it would make available on an expression of interest to build a data centre: the group is not confined to Belcamp.
+- Key question he raised: what physical compute goes in (computer sizes drive rack count); he may not have seen that Shane's plan and the ODIN model options paper (four options) already set this out. He has not seen the one-page requirements draft.
+- Ownership risk: a centre can be sold to an owner the group does not want (John's parallel: Kilmallock Primary Care Centre, built with others' money, now owned by PHP, UK, which bought from the original funders). Malachy's advice: be selective, approach a short list only, to avoid being hounded by sellers.
+- Next: John to decide the shortlist approach; share the one-page draft with Malachy only after Shane agrees. Nothing sent.
