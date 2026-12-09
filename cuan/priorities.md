@@ -40,6 +40,8 @@ The pop-up at session start shows only the screen-safe label.
 
 22. [ ] Trademarks for the group brands | Consider registering marks for Asterial, Noesis, Fabrica and the others (16 brands on the 8 Dec logo sheet: `cuan/noesis_group_brands_8Dec2026.md`) in due course. Decide owner (Asterial or Noesis), clearance searches first, file before the January public launch; Shane to align; IP counsel. John noted 9 Dec; not urgent today.
 
+23. [ ] Family: post the original signed receipt, then the cheque | Majella's inheritance (Aunt Sheila McManus's estate): Taaffe's office (frank@taaffe.ie, Mr Taaffe) acknowledged the scanned receipt; the original signed receipt is to be posted; payment will be by cheque only, to issue this week, which is acceptable to Majella. Check the original has gone and the cheque arrives; lodge it when it does. (Note: the firm is Taaffe, not Taft.)
+
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
 18. [ ] Watch a podcast | Johnny Baba podcast link he sent.

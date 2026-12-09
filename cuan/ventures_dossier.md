@@ -10853,3 +10853,6 @@ Cuan flags (not actioned): (1) the term sheet is not in hand and expiry history 
 
 ## 9 Dec 2026 (13:10 UTC): email check
 - Majella emailed Mr Taaffe's office (frank@taaffe.ie) at 10:07 UTC, "Sheila McManus Decd.": returned the signed receipt with a copy of the solicitor's letter and her transfer request, asking them to transfer the funds. So the solicitor's letter has arrived and been answered; priority 8 ticked. Funds transfer still to be confirmed. Also: Catherine Hand acknowledged the MWCF board pack; John's reply to Pat Carroll on the trading names (The Noesis Group, Asterial, Fabrica AI) logged earlier. Nothing else substantive.
+
+## 9 Dec 2026: Majella's inheritance, update from John
+- Taaffe's office (Mr Taaffe, frank@taaffe.ie; earlier notes wrote "Taft", corrected) acknowledged the receipt Majella sent with the solicitor's letter. The original signed receipt is being posted. The firm will pay only by cheque, to issue this week; Majella accepts. Added priority 23: post the original, then receive and lodge the cheque. (Estate of Aunt Sheila McManus.)
