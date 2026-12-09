@@ -42,6 +42,10 @@ The pop-up at session start shows only the screen-safe label.
 
 23. [ ] Family: post the original signed receipt, then the cheque | Majella's inheritance (Aunt Sheila McManus's estate): Taaffe's office (frank@taaffe.ie, Mr Taaffe) acknowledged the scanned receipt; the original signed receipt is to be posted; payment will be by cheque only, to issue this week, which is acceptable to Majella. Check the original has gone and the cheque arrives; lodge it when it does. (Note: the firm is Taaffe, not Taft.)
 
+24. [ ] Evening call about a business matter | Johnny (Barber Republic): John to ring this evening (in his diary); John will share a WhatsApp screenshot with the name and details. Priority 7 (Neil Dignam reply) is related.
+25. [ ] Review the funding notes in Meridian Intelligence | John put information about fundraising into Meridian Intelligence on 8 Dec evening; review it and bring it across into Cuan where useful. John to share a screenshot.
+26. [ ] Two priorities from Shane | John says Shane replied with two priority items: not yet received by Cuan; John to send the message.
+
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
 18. [ ] Watch a podcast | Johnny Baba podcast link he sent.
