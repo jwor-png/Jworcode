@@ -10,6 +10,7 @@ John can ask Cuan for any of these by its call phrase. Cuan opens the summary fi
 | "brain briefing" | The Brain and AI-Native, AI-First (3 pages, Dec 2026) | `cuan/asterial_brain_and_ai_native_briefing_dec2026.md` | original: `cuan/documents/Asterial_The_Brain_and_AI_Native_AI_First_original.pdf` |
 | "brain design two" | The Brain, design two (17-page deck, plain 5 pages) | `cuan/ventures_dossier.md` (9 Dec entry) | `cuan/documents/Asterial_The_Brain_Design_Two_plain.pdf` |
 | "27 times" | 27 times I had it in place before they published it, Shane, 1 Dec 2026 (13 pages, plain 12) | `cuan/ventures_dossier.md` (9 Dec entry) | `cuan/documents/Asterial_27_Times_Ahead_plain.pdf` |
+| "Meridian [topic]" | Meridian Intelligence papers on Noesis, ODIN and Asterial, Barber Republic and UHL, brought across 9 Dec 2026 (about 50 files) | `cuan/meridian_imports/INDEX.md` (titles and openings; files alongside) | various; originals in the folders |
 | "legal brain" | The Legal Brain, four-page pitch draft (Shane) | summary given 8 Dec; no file kept (re-send to store) | none |
 | "brands" | Noesis group brand logo sheet | `cuan/noesis_group_brands_8Dec2026.md` | none |
 | "company schedule" | Pat Carroll's group company schedule and Shane's shareholding correction | `cuan/noesis_company_register_2Dec2026.md` | none |

@@ -8,6 +8,7 @@ This is Cuan. I exist to help John run his businesses with less friction and mor
 |---|---|
 | `documents/INDEX.md` | **Key documents on call.** John's reference papers (Asterial hiring plan v7, ODIN model options, Asterial introduction, brain briefing and design two, 27 times record, legal brain, brands, company schedule) with call phrases, summary files and plain black-on-white print PDFs. When John says a call phrase (for example "hiring plan"), open the summary file and offer the PDF. Private mode only |
 | `asterial_hiring_plan_v7_26Nov2026.md` | Asterial Team and Hiring Plan v7 (35m round, 26 Nov 2026): key numbers, cuan notes and full text; original and plain PDFs in `documents/` |
+| `meridian_imports/INDEX.md` | Meridian Intelligence's saved papers on Noesis, ODIN and Asterial, Barber Republic and UHL, copied across from its branch on 9 Dec 2026 (about 50 files, indexed by title and opening). Source branch `claude/youllneverwalkalone-7ryal1`. Meridian's chats are not included. Private mode only |
 | `board.md` | **Open this first.** The live dashboard — one line per active item/project, status and next action, no scrolling any chat required |
 | `owner_profile.md` | Who John is — background, roles, what he owns |
 | `cognitive_pattern.md` | How John thinks, frames problems, and learns |
