@@ -159,7 +159,7 @@ for b in [
  "**Notices.** Draft 2 adds the Company's own address (registered office) and email addresses.",
  "**Non-circumvention (new clause 2.12, at John's request).** Each Participant must not use Confidential Information or an introduction made through the Group to bypass the Group with its investors, banks, partners or customers, or take an opportunity the Group is pursuing, while Involved and for [twelve] months after. Counterparties the Participant already knew before the Group introduced them are excluded. A non-compete is left to each individual agreement.",
  "**Added on John's instruction (9 December):** non-solicitation of people (2.13), no third-party information (2.14), no partnership or employment created (8.5), each person liable for their own breach only (10.4), 24-hour security incident notice with data-protection handling (2.6), and survival and ending (9.3).",
- "**Proposed for decision (bracketed in Part B):** family and household rule (2.15), declaration of interests with a new Schedule 5 (2.16), intellectual property confirmation (5.3), escalation before court (13.11) and Company board approval (13.12).",
+ "**Added in full on John's instruction (9 December):** family and household rule (2.15), declaration of interests with a new Schedule 5 (2.16), inside information and listing (2.17), group intellectual property (5.3), escalation before court (13.11) and Company board approval (13.12). Each is drafted as a firm clause for Jürgen and counsel to confirm or remove.",
  "**Title.** Now 'Confidentiality, Non-Disclosure and Non-Circumvention Agreement', since it contains restraints beyond confidentiality.",
  "**Cross-enforcement (clause 10.2).** Draft 1 lets any Participant enforce against any other. That could be used in disputes between individuals. Draft 2 brackets it for counsel."]: bullet(b, 10.5)
 
@@ -182,7 +182,7 @@ for b in [
  "**Execution.** Counsel to confirm how the Company executes (two directors, or a director and the secretary) given that the signatories are also Participants.",
  "**Non-circumvention period** (12 months in brackets) and whether each individual agreement carries a matching clause.",
  "**Non-compete.** Not in this document. Any non-compete belongs in each Participant's individual agreement.",
- "**Bracketed proposals** in Part B (clauses 2.15, 2.16, 5.3, 13.11, 13.12 and Schedule 5) need decisions from the Participants and counsel before they stay in."]: bullet(b, 10.5)
+ "**Clauses added on 9 December** (2.15, 2.16, 2.17, 5.3, 13.11, 13.12 and Schedule 5) are drafted in full. Counsel and the Participants still need to confirm each one stays in, especially 5.3 (which duplicates the individual agreements if they already assign IP) and 2.15."]: bullet(b, 10.5)
 
 h2("A7. Questions for Jürgen")
 for b in [
@@ -211,11 +211,11 @@ table([
  ["2.12 (new)", "Non-circumvention, while Involved and [12] months after.", "John's request"],
  ["2.13 (new)", "Non-solicitation of people, [12] months.", "Pairs with 2.12"],
  ["2.14 (new)", "No third-party information brought in.", "UHL, AHL, former employers"],
- ["2.15, 2.16 (new, bracketed)", "Family and household rule. Declaration of interests (Schedule 5).", "Gaps for decision"],
+ ["2.15, 2.16, 2.17 (new)", "Family and household rule. Declaration of interests (Schedule 5). Inside information and listing.", "Gaps, added 9 Dec"],
  ["2.6", "24-hour notice. Company handles regulator notifications.", "Security incidents"],
- ["5.3 (new, bracketed)", "IP confirmation, if individual agreements do not already assign.", "IP ownership"],
+ ["5.3 (new)", "Group IP confirmation. Counsel to remove if the individual agreements already assign it.", "IP ownership"],
  ["8.5, 9.3, 10.4 (new)", "No partnership or employment. Survival and ending. Several liability.", "Completeness"],
- ["13.11, 13.12 (new, bracketed)", "Escalation before court. Company board approval.", "Governance"],
+ ["13.11, 13.12 (new)", "Escalation before court. Company board approval.", "Governance"],
  ["2.5", "Carve-out for Company-approved statements by a PR role.", "Sharkey as PR officer"],
  ["3.1", "Added investors, lenders and banks (d) and own solicitor (e). Approval by a director other than the Participant.", "Raise, advice"],
  ["3.3 (new)", "Restricted Information.", "Item 2"],
@@ -300,8 +300,9 @@ para("{{2.12 **Non-circumvention.** While a Participant is Involved, and for [tw
 
 para("{{2.13 **Non-solicitation of people.** While a Participant is Involved, and for [twelve (12)] months after they stop being Involved, they shall not, directly or indirectly, solicit, induce or hire any employee, officer or contractor of the Group with whom they worked, or about whom they learned through the Group, to leave or reduce their work for the Group. A general advertisement not aimed at those people is not a breach. This clause does not apply to anything the Company has agreed in writing or anything permitted by clause 4.3. [Counsel to confirm scope and period (U), as for clause 2.12.]}}")
 para("{{2.14 **No third-party information.** No Participant shall bring into the Group, or use for the Group, confidential information that belongs to another person (including a current or former employer, client, or any other business or office of the Participant) and that they are not free to use or disclose. A Participant who believes they hold any such information shall tell the Company at once and shall not share it.}}")
-para("{{2.15 [**Family and household.** A Participant shall not disclose Confidential Information to a spouse, partner, family member or any other member of their household, except to say that they hold a role in the Group. [Proposed. Decision for the Participants and counsel.]]}}")
-para("{{2.16 [**Declaration of interests.** Each Participant shall declare to the Company in writing, before signing and promptly after any change, each outside business, office or investment of theirs that could conflict or overlap with the Group, in the form in Schedule 5. [Proposed. Decision for the Participants and counsel.]]}}")
+para("{{2.15 **Family and household.** A Participant shall not disclose Confidential Information to a spouse, partner, family member or any other member of their household, except to say that they hold a role in the Group.}}")
+para("{{2.16 **Declaration of interests.** Each Participant shall declare to the Company in writing, before signing and promptly after any change, each outside business, office or investment of theirs that could conflict or overlap with the Group, in the form in Schedule 5.}}")
+para("{{2.17 **Inside information and listing.** Each Participant acknowledges that if any Group Company, or a company in which the Group holds an interest, seeks to have its securities admitted to trading, or is party to a transaction involving such securities, Confidential Information may be inside information under market abuse law. A Participant shall not deal in any such securities, or encourage or help another person to deal, on the basis of Confidential Information. Each Participant shall follow any insider list, closed period or dealing rule the Company notifies, and acknowledges that this Agreement does not replace those rules. [Counsel to confirm the market abuse requirements that would apply (U).]}}")
 
 h2("3. Permitted disclosure")
 para("3.1 A Participant may disclose Confidential Information only:")
@@ -325,7 +326,7 @@ para("4.3 Nothing in this Agreement {{or in any other agreement between a Partic
 h2("5. Ownership and no licence")
 para("5.1 All Confidential Information, and all intellectual property in it, stays with the Group Company that owns it or the person who disclosed it. This Agreement does not transfer or license any right to any Participant.")
 para("5.2 This Agreement does not change who owns any work or idea a Participant has created, which is governed by the Participant's separate agreements with the Group.")
-para("{{5.3 [Each Participant confirms that any intellectual property they create for the Group is, or on creation will be, owned by the Group Company the Company designates, and shall sign any document reasonably needed to confirm this. Counsel to check that each Participant's individual agreement already assigns this, and to remove this clause if it does.]}}")
+para("{{5.3 **Group intellectual property.** Each Participant confirms that any intellectual property they create for the Group is, or on creation will be, owned by the Group Company the Company designates, and shall sign any document reasonably needed to confirm this. [Counsel to check each Participant's individual agreement and remove this clause if it already assigns this.]}}")
 
 h2("6. Return and destruction")
 para("6.1 On the Company's written request, and in any event when a Participant stops being {{Involved}} in the Group, the Participant shall promptly return or permanently delete all Confidential Information and copies in their possession or control, and confirm in writing that they have done so.")
@@ -371,8 +372,8 @@ para("13.7 **Counterparts and electronic signature.** This Agreement may be sign
 para("13.8 **Consideration.** {{[If executed as a simple contract:]}} In consideration of the Participants' access to Confidential Information and of the mutual promises in this Agreement, and of the sum of one euro paid by the Company to each Participant (receipt acknowledged), the parties agree to be bound by this Agreement. {{[Recommended alternative: execute as a deed. To be decided with counsel.]}}")
 para("13.9 **Governing law and courts.** This Agreement and any dispute arising from it are governed by the laws of Ireland, and the courts of Ireland have exclusive jurisdiction.")
 para("{{13.10 **Independent advice.** Each Participant confirms that they have had the opportunity to take independent legal advice before signing, and that the Company's solicitors act for the Company only.}}")
-para("{{13.11 [**Escalation.** Before starting court proceedings (other than for urgent interim relief), the parties involved shall try in good faith to resolve a dispute by discussion between the directors who are not involved, and then by mediation if that fails. Proposed. Decision for counsel.]}}")
-para("{{13.12 [**Company approval.** The Company confirms that its board has approved this Agreement by resolution recording the interests of each director and the secretary. Counsel to confirm what the Companies Act 2014 requires (U).]}}")
+para("{{13.11 **Escalation.** Before starting court proceedings (other than for urgent interim relief), the parties involved shall try in good faith to resolve a dispute by discussion between the directors who are not involved, and then by mediation if that fails.}}")
+para("{{13.12 **Company approval.** The Company confirms that its board has approved this Agreement by resolution recording the interests of each director and the secretary. [Counsel to confirm what the Companies Act 2014 requires (U).]}}")
 
 pagebreak()
 h2("Signatures")
@@ -463,7 +464,7 @@ table([
 ], [24, 34, 30, 22, 60], 8.5)
 para("{{**Part 4. Transitional use.** Under clause 2.11, each Participant lists before signing any channel or tool they have already used for Confidential Information. Items on that list may continue until [date to be agreed] unless the Company withdraws approval sooner, but must not be used for Restricted Information. By that date each is either added to Part 3 or stopped, and the Confidential Information on it is moved or deleted.}}")
 
-para("{{**Schedule 5: Declaration of interests (proposed, see clause 2.16)**}}", size=12, keep=True)
+para("{{**Schedule 5: Declaration of interests (see clause 2.16)**}}", size=12, keep=True)
 para("{{Each Participant completes this form before signing and updates it promptly after any change.}}")
 table([
  ["Participant", "Outside business, office or investment", "Possible overlap with the Group", "Date"],
