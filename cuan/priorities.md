@@ -38,6 +38,8 @@ The pop-up at session start shows only the screen-safe label.
 
 21. [ ] Send a date and time for a call next week | Wez Pooley (Biz Dev Dir, new company Health and Wellness Solutions, hws-group.co.uk): John said he would revert in days; Wez asked for a slot after Tuesday 15 Dec. Thu 17 Dec is taken (UHL board, Wicklow, 1 to 5pm). Calendar not connected, so check diary first.
 
+22. [ ] Trademarks for the group brands | Consider registering marks for Asterial, Noesis, Fabrica and the others (16 brands on the 8 Dec logo sheet: `cuan/noesis_group_brands_8Dec2026.md`) in due course. Decide owner (Asterial or Noesis), clearance searches first, file before the January public launch; Shane to align; IP counsel. John noted 9 Dec; not urgent today.
+
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
 18. [ ] Watch a podcast | Johnny Baba podcast link he sent.
