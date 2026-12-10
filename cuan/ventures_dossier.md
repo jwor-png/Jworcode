@@ -10950,3 +10950,4 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 - 9 Dec night: fresh draft of John's ten minutes built on Shane's brief (order of company attention, start to finish): cuan/scratch/Ten_Minutes_Fresh_Draft_Thu10Dec2026.docx/.pdf. Company order drafted from file, to confirm with Shane.
 
 ## 10 Dec 2026: deed execution pages re-spaced. cuan/scratch/Asterial_Confidentiality_Deed_FINAL_DRAFT5_10Dec2026.docx/.pdf (15 pages): company signatures on one page, two individuals per page with full-width signature, date, witness signature, name and address lines. Wording unchanged from Draft 4.
+- 10 Dec: John asked for the risk register review points as plain bullets under 'Points to be Discussed', one page, to share with Michael, Keith and Dave: cuan/scratch/UHL_Risk_Register_Points_To_Discuss_10Dec2026.docx/.pdf (14 bullets). John sends; nothing sent by Cuan.
