@@ -10960,3 +10960,9 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 
 ## 11 Dec 2026, 13:10 UTC email check
 - Pat Carroll's office (accounts4) sent RBN1B business name registration forms to Shane for wet signature, scan and return, John cc'd: Noesis AI Agent System Limited as 'The Noesis Group' (12:35 UTC) and Asterial Limited as 'Asterial' (12:50 UTC). Fabrica AI form not seen yet. Status change: trading names now being registered. Still open from 10 Dec: B1 annual return signature pages for Sancelvio and Zubelsala (Shane and John). Otherwise newsletters and promotions only.
+
+## 11 Dec 2026, 17:10 UTC email check
+- Trading names: Pat's office (accounts4) sent the third RBN1B form, Fabrica AI Limited as 'Fabrica AI' (13:20 UTC), to Shane for wet signature, John cc'd. All three forms (The Noesis Group, Asterial, Fabrica AI) now with Shane.
+- Beneficial ownership: Pat forwarded RBO (Register of Beneficial Ownership) notices at 14:27 to 14:40 UTC: submissions for Soliditas AI (SR899812, submitted then registered), Verdeur AI (SR899817) and Matutina AI (SR899819). No action noted for John.
+- Legacy debt: Birmingham City Council Revenues (16:35 UTC) says a balance of 79.36 pounds remains on the 2019 council tax bill for the Hall Street apartment (liability order 5795340), asks payment by 28 Jan 2027 to avoid enforcement agents. Small and from the council domain; verify via birmingham.gov.uk (not email links) before paying; belongs with the UK apartments residual debt.
+- Sent by John: BDO invoice forwarded to Dave (15:36), Glynns reply (15:34), Butler & Co reply (14:46): already logged in priorities.
