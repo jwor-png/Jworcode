@@ -1,8 +1,14 @@
 # Board: Live Dashboard
 
-**As at Fri 11 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Sat 12 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
+
+## Sat 12 Dec
+- **Today:** weekend; nothing fixed in the diary. Still open from Fri 11 Dec: email Pat Carroll's office for the nine missing CRO numbers and complete Schedule 1 of the deed; record the outcome of Thursday's deed and resolutions signing (witnesses, who signed); AIB forms to the bank (Asterial, Noesis, Fabrica) if signed Thursday; Shane to sign the three RBN1B trading name forms (The Noesis Group, Asterial, Fabrica AI) and, with John, the B1 annual return pages for Sancelvio and Zubelsala; check the Majella cheque and the original receipt (Friday reminder).
+- **Fri 11 Dec (done or logged):** John forwarded the BDO invoice to Dave (Dave to organise payment: verify bank details by phone); told Butler & Co he will reply early next week; told Glynns he will phone early next week on the AHL share valuation; Pat's office registered beneficial ownership for Soliditas, Verdeur and Matutina; Birmingham council tax balance 79.36 pounds (2019 bill) due 28 Jan 2027, verify on the council site.
+- **Sun 13 Dec:** call with Shane on the Asterial board (about seven directors; advisory board versus board; investor nominee not confirmed). John's candidates: Padraig O Ceidigh and Mark Little; Cuan suggested Patricia Scanlon and others; no approach before Shane agrees. Candidate sheet offered.
+- **Mon 14 Dec:** 11:30 Teams, UHL risk register finalisation (Dave); early in the week: call Liam at Glynns (AHL share valuation) and reply to Butler & Co (S.682 report).
 
 ## Fri 11 Dec
 - **Today:** Asterial completion target (latest 18 Dec). Email Pat Carroll's office for the nine missing CRO numbers (Tairseach, Sensai, Inneall, Praeco, Phronethos, Soliditas, Verdeur, Matutina, Paritas) and complete Schedule 1 of the deed. Hosting Ireland invoice (meridianintelligence.ie) due. Butler & Co liquidator request (S.682, other directorships) was parked to today. Send the AIB forms (Asterial, Noesis, Fabrica) if signed Thursday. Sign and return the first B1 annual return signature pages for Sancelvio and Zubelsala (Pat's office, 10 Dec; Shane and John). Brick Oven booking.
