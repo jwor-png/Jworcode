@@ -10968,3 +10968,4 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 - Sent by John: BDO invoice forwarded to Dave (15:36), Glynns reply (15:34), Butler & Co reply (14:46): already logged in priorities.
 - 12 Dec: Asterial board candidate sheet for Sunday 13 Dec call with Shane: cuan/scratch/Asterial_Board_Candidate_Sheet_Sun13Dec2026.pdf (Ó Céidigh, Little, Scanlon, O'Sullivan, Collisons long shot; seats for finance, security, investor nominee).
 - 12 Dec: board candidates' public roles checked (web search): none shows a confirmed current company directorship; sheet updated.
+- 12 Dec: Mam's Bantry heater (Reina SERRE, Tuya app) set to week program: Comfort 21:00 to 22:00, anti-freeze the rest, all days; card for Mam in cuan/scratch/Mams_Heater_Card_Schedule_LARGE_12Dec2026.pdf. Heater must stay on at panel; check first evening.
