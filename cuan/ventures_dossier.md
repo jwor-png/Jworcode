@@ -10973,3 +10973,7 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 - 12 Dec: John chose a Defender 110 five-door D250 diesel, black, 271, five-year finance; one-page Word quotation request for Lyons drafted for his review (not sent): cuan/scratch/Defender_110_D250_Finance_Quotation_Request_DRAFT_12Dec2026.docx. Company route needs Shane and Pat and cleared funds.
 - 12 Dec: John sent an Indo Money clipping (car insurance for a young driver, inheritance in a current account, PTSB appeal); logged in cuan/market_intel_indo_money_car_insurance_inheritance_dec2026.md.
 - 13 Dec: John asked about a drone to survey his garden and rear lands (about two acres) for a garden design: advised DJI Mini 4 Pro or Mini 5 Pro, IAA operator registration, surveyor for contours; first flight plan: cuan/scratch/Drone_First_Flight_Plan_Garden_Design_13Dec2026.pdf.
+
+## 13 Dec 2026, 17:10 UTC email check
+- Shane (13:24 UTC, to Pat's office, John cc): signed RBN1B business name forms for Fabrica AI, Asterial and The Noesis Group returned to Pat's office (done on Shane's side); wet signatures on the first annual returns (B1) for SanCelvio and Zubelsala from Shane; **"Both the first annual returns need to be signed now by you John."** John has to sign and return the B1 pages (sent by Pat's office on 10 Dec at 14:43 and 15:23 UTC).
+- Shane (13:48 UTC): sent his passport and a recent gas or electric bill to Pat's office for the AML documents (not recorded here).
