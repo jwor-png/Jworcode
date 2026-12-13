@@ -10979,3 +10979,4 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 - Shane (13:48 UTC): sent his passport and a recent gas or electric bill to Pat's office for the AML documents (not recorded here).
 - 13 Dec: John sent a Sunday Times Magazine feature 'Is AI making us more stupid?'; logged in cuan/market_intel_sunday_times_ai_making_us_stupid_dec2026.md.
 - 13 Dec: John sent the Sunday Independent 'Are you in the top 20pc of earners?' feature (Revenue 2025 PAYE bands, tech pay, Dublin versus regions, USC, consumer-rights Q and As); logged in cuan/market_intel_sunday_independent_top_earners_dec2026.md.
+- 13 Dec: John sent Gina London's Christmas gift column and an Enterprise Ireland partner article; logged in cuan/market_intel_gina_london_christmas_gift_dec2026.md.
