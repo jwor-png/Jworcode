@@ -1,8 +1,13 @@
 # Board: Live Dashboard
 
-**As at Sat 12 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Sun 13 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
+
+## Sun 13 Dec
+- **Today:** call with Shane on the Asterial board (about seven directors; advisory board versus board; investor nominee not confirmed). Candidate sheet ready (cuan/scratch/Asterial_Board_Candidate_Sheet_Sun13Dec2026.pdf): John's names Ó Céidigh, Little, Forbes; Cuan's Scanlon, O'Sullivan; suggested list adds Horn, Noble, Rooney, Honan, Traynor and McCabe. No approach before Shane agrees. Weekend: Mam's heater in Bantry set to a weekly schedule (21:00 to 22:00 daily) with a large print card; check it worked on the first evening.
+- **Sat 12 Dec (logged):** Defender 110 D250 five-door in black, 271, five-year finance: Gmail draft to Adrian at Lyons (both with and without the Evoque trade-in; reply by email first), not sent. Drone and garden design advice and first flight plan; bee hives for 2027 (register apiary with DAFM, join a local association); US travel needs an ESTA only; Garda vetting for MWCF goes through the foundation's liaison person (ask Máiréad).
+- **Mon 14 Dec:** 11:30 Teams, UHL risk register finalisation (Dave). Early in the week: call Liam at Glynns (AHL share valuation); reply to Butler & Co (S.682 report). CRO numbers email to Pat's office still to send.
 
 ## Sat 12 Dec
 - **Today:** weekend; nothing fixed in the diary. Still open from Fri 11 Dec: email Pat Carroll's office for the nine missing CRO numbers and complete Schedule 1 of the deed; record the outcome of Thursday's deed and resolutions signing (witnesses, who signed); AIB forms to the bank (Asterial, Noesis, Fabrica) if signed Thursday; Shane to sign the three RBN1B trading name forms (The Noesis Group, Asterial, Fabrica AI) and, with John, the B1 annual return pages for Sancelvio and Zubelsala; check the Majella cheque and the original receipt (Friday reminder).
