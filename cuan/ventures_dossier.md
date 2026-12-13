@@ -10981,3 +10981,4 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 - 13 Dec: John sent the Sunday Independent 'Are you in the top 20pc of earners?' feature (Revenue 2025 PAYE bands, tech pay, Dublin versus regions, USC, consumer-rights Q and As); logged in cuan/market_intel_sunday_independent_top_earners_dec2026.md.
 - 13 Dec: John sent Gina London's Christmas gift column and an Enterprise Ireland partner article; logged in cuan/market_intel_gina_london_christmas_gift_dec2026.md.
 - 13 Dec: John sent a home insurance Q and A (Liam Ryan, OMC Claims); logged in cuan/market_intel_home_insurance_loss_assessor_dec2026.md. Check sums insured and unoccupancy conditions with Campion for the Portauns and Bantry houses.
+- 13 Dec: John sent three Business Post paid AI and cybersecurity features (Datapac, Stryve, Datascan on NIS 2); logged in cuan/market_intel_business_post_ai_cybersecurity_dec2026.md.
