@@ -10977,3 +10977,4 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 ## 13 Dec 2026, 17:10 UTC email check
 - Shane (13:24 UTC, to Pat's office, John cc): signed RBN1B business name forms for Fabrica AI, Asterial and The Noesis Group returned to Pat's office (done on Shane's side); wet signatures on the first annual returns (B1) for SanCelvio and Zubelsala from Shane; **"Both the first annual returns need to be signed now by you John."** John has to sign and return the B1 pages (sent by Pat's office on 10 Dec at 14:43 and 15:23 UTC).
 - Shane (13:48 UTC): sent his passport and a recent gas or electric bill to Pat's office for the AML documents (not recorded here).
+- 13 Dec: John sent a Sunday Times Magazine feature 'Is AI making us more stupid?'; logged in cuan/market_intel_sunday_times_ai_making_us_stupid_dec2026.md.
