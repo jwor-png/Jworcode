@@ -11001,3 +11001,6 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 - **CRO forms:** John sent his signed B1 pages (one PDF "attachment 1", about 11 MB) to Pat at 13:53 UTC from john@noesisgroup.ai, cc accounts4, accounts3 and shane.mc@noesisgroup.ai ("Attached now"). Pat said earlier he will deal with separating the forms. Walter (accounts4) is out of the office until 17 Dec: Jacquie (accounts3) covers.
 - **Legacy debt:** John replied to OSM Partners at 13:39 UTC (through Power Solicitors, Kilmallock, after Christmas).
 - Otherwise newsletters and promotions.
+
+## 14 Dec 2026 (evening): Asterial AIB application sent
+- John confirms the Asterial application (15 relevant pages plus the certificate of incorporation) has been sent to AIB through the secure online onboarding, for AIB to review and confirm in order; awaiting AIB's reply. Full wet-signed original still to be couriered. Barber Republic call at 5:30pm tonight; John reviewing the UHL risk register materials beforehand.
