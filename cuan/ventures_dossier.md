@@ -11004,3 +11004,6 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 
 ## 14 Dec 2026 (evening): Asterial AIB application sent
 - John confirms the Asterial application (15 relevant pages plus the certificate of incorporation) has been sent to AIB through the secure online onboarding, for AIB to review and confirm in order; awaiting AIB's reply. Full wet-signed original still to be couriered. Barber Republic call at 5:30pm tonight; John reviewing the UHL risk register materials beforehand.
+
+## 14 Dec 2026: UHL remuneration committee chair
+- John: **Shane Feller** (board member; spelling as given, earlier notes had "Shane Fell") chairs the UHL remuneration committee, which deals with the appointment of the CEO and the chairperson and other board appointments. So executive and CEO succession (Keith Cronin's main concern) goes to Shane Feller, not the Audit and Risk Committee: John to speak to him, and the register can carry a succession risk owned by the remuneration committee. Not to be raised on any email copied to the CEO.
