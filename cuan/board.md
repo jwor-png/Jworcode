@@ -1,8 +1,14 @@
 # Board: Live Dashboard
 
-**As at Sun 13 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Mon 14 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
+
+## Mon 14 Dec
+- **Today:** 11:30 Teams, UHL risk register finalisation with Dave (updated December 2026 register received Thu 10 Dec: about 60 risks, seven Red; points list in cuan/scratch; Board Thu 17 Dec 2pm Brook Lodge). Email Pat Carroll's office for the nine missing CRO numbers and complete Schedule 1 of the deed.
+- **John must sign now:** the first annual returns (B1) for SanCelvio and Zubelsala: Shane signed and returned his pages (Sun 13 Dec); Shane's note says "needs to be signed now by you John". Pat's office sent the pages on 10 Dec; scan and send back to Walter (accounts4) and check whether the original must be posted. Business name forms (The Noesis Group, Asterial, Fabrica AI) signed by Shane and returned to Pat's office.
+- **Early this week:** call Liam at Glynns (AHL share valuation); reply to Butler & Co (S.682 report); Adrian at Lyons: Gmail draft ready for the Defender 110 D250 quote request (not sent); check Mam's heater schedule ran on its first evening; 17 Dec UHL Board.
+- **Sun 13 Dec (logged):** Asterial board call with Shane (about seven directors; candidate sheet prepared). Press clippings logged (Indo Money, Sunday Times AI, top earners, home insurance, Business Post cyber).
 
 ## Sun 13 Dec
 - **Today:** call with Shane on the Asterial board (about seven directors; advisory board versus board; investor nominee not confirmed). Candidate sheet ready (cuan/scratch/Asterial_Board_Candidate_Sheet_Sun13Dec2026.pdf): John's names Ó Céidigh, Little, Forbes; Cuan's Scanlon, O'Sullivan; suggested list adds Horn, Noble, Rooney, Honan, Traynor and McCabe. No approach before Shane agrees. Weekend: Mam's heater in Bantry set to a weekly schedule (21:00 to 22:00 daily) with a large print card; check it worked on the first evening.
