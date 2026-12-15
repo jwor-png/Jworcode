@@ -16,20 +16,23 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 6. End of day: tell Cuan what happened, so the board and priorities are updated.
 
 ## Today: Tue 15 Dec 2026
+**Done overnight (from Gmail)**
+- B1 annual returns (SanCelvio, Zubelsala) and business name forms: you sent your signed forms to Pat on 14 Dec 13:53; Jacquie (Pat Carroll's office) confirmed at 17:07 she has already submitted them to the CRO. Pat's rule for the future: CRO forms must stay as separate PDFs.
+- Shane told Deloitte on 14 Dec (23:46) that Asterial is going with another firm; he invited a January meeting about other group companies.
+
 **Owed by John (paperwork)**
-- Sign and return the first annual returns (B1) for SanCelvio and Zubelsala. Shane has signed his pages. Scan to Walter (accounts4) as separate PDFs; Walter is out until 17 Dec, Jacquie covers. Check whether the originals must be posted.
 - Email Pat Carroll's office for the nine missing CRO numbers, then complete Schedule 1 of the confidentiality deed.
 - Asterial AIB application: awaiting AIB's reply. Book the tracked, signed-for courier of the wet-signed original once you have the named AIB contact and address.
 - Deed (Draft 5) and board resolutions (Asterial, Noesis): confirm who has signed, and chase the rest.
 
 **With Shane (put to him today)**
-- Ask him for the "two priorities" he replied with (not yet seen by Cuan): send the message across.
+- Matheson (term sheet due; investor capital routed through an Irish SPV; dates for the meeting with the investor's representatives): Robert Maloney Derham asked Shane for the asset pack. Pat is to agree fees with Matheson and AML onboarding is pending. Ask: has the term sheet landed, and who attends the investor meeting?
+- His "two priorities" (not yet seen by Cuan): send the message across.
 - Barber Republic (Neil Dignam, Johnny): outcome of last night's call; no term sheet or fund detail without Shane. Tell Cuan what was said.
-- Asterial board seats: follow up the Sunday candidate sheet (who he wants approached first).
-- Seed round and Tom's option pool: any open question for the Kirkland and Ellis term sheet.
+- Asterial board seats: who to approach first from the Sunday candidate sheet.
 
 **Waiting on others**
-- AIB reply. EY engagement runs through the group emails (forward anything to Cuan). Matheson on the confidentiality deed.
+- AIB reply. Matheson (term sheet and asset pack). EY engagement (forward group emails to Cuan).
 
 **This week, not today**
 - Trademarks for the group brands (owner, clearance first, file before the January launch; Shane to align).
