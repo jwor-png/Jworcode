@@ -31,6 +31,8 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 - Barber Republic (Neil Dignam, Johnny): outcome of last night's call; no term sheet or fund detail without Shane. Tell Cuan what was said.
 - Asterial board seats: who to approach first from the Sunday candidate sheet.
 
+**Group live actions (Colin, 15 Dec):** asset pack to EY and Matheson tonight (Shane); demo call team prep and one-to-ones before the call; FDI screening advice from Matheson this week (could set the launch date). You own none; decide whether you join the call and the one-to-one.
+
 **Waiting on others**
 - AIB reply. Matheson (term sheet and asset pack). EY engagement (forward group emails to Cuan).
 
