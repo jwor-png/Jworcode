@@ -21,7 +21,7 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 - Shane told Deloitte on 14 Dec (23:46) that Asterial is going with another firm; he invited a January meeting about other group companies.
 
 **Owed by John (paperwork)**
-- Email Pat Carroll's office for the nine missing CRO numbers, then complete Schedule 1 of the confidentiality deed.
+- CRO numbers: received from Pat's office 15 Dec (12:33), including Asterial Labs now incorporated. Decide how to complete Schedule 1 of the signed deed (ask Jurgen or Matheson first).
 - Asterial AIB application: awaiting AIB's reply. Book the tracked, signed-for courier of the wet-signed original once you have the named AIB contact and address.
 - Deed signed 10 Dec by all nine parties: filed as done (John, 15 Dec). Noesis resolution left as is, by John's decision.
 
