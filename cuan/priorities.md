@@ -63,6 +63,8 @@ The pop-up at session start shows only the screen-safe label.
 
 36. [ ] Asterial demo commission agreement | Shane gave John a draft Commission and Fee-Sharing Agreement (Demo Engagements) on 14 Dec: 10 percent each of paid Demo Fees to Shane and Diarmuid Hudner (20 percent total); Hudner has signed; Asterial and Shane have not. John: noted only; do not sign or approve for Asterial. Before anyone signs: independent approval (Shane is sole director and a party), check against the hiring plan, investment proceeds outside Demo Fee, tax treatment, Matheson and EY view. Demo to the investors is next week.
 
+37. [ ] Asterial IP Transfer MOU v3 (Shane) | Draft MOU: Shane assigns Asterial-specific IP within 60 days after his 5 percent shareholding is registered; until then he owns it and the interim licence only starts at registration. John: noted only; do not sign or approve for Asterial. Before the demo and the raise: confirm share registration, scope (ODIN and Shane's wider IP), independent approval (Shane is sole director and the counterparty), tax, and Matheson's view on timing for investor due diligence.
+
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
 18. [ ] Watch a podcast | Johnny Baba podcast link he sent.
