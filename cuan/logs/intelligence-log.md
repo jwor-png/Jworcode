@@ -1303,3 +1303,5 @@ Photographed advice column: a widow in her seventies wants to leave nothing to a
 [Cuan → Meridian] 14 Dec 2026: UHL December risk register and Principal Risk Themes summary reviewed; notes for Jurgen (legal and governance) and Meridian written (`uhl_risk_register_dec2026_for_jurgen.md`, `uhl_risk_register_dec2026_for_meridian.md`). Draft reply to the CFO saved in Gmail, unsent.
 
 [Cuan → Meridian] 15 Dec 2026: press batch logged (`market_intel_press_batch_15dec2026.md`): AI and cyber threats (Weckler; NCSC serious issues 9 to 37), HSE dismissal process (Dear Vicki), Midleton flood scheme cost and delay, Volvo EX60 review. Supports Meridian's AI governance and cyber positioning; reported, unverified.
+
+[Cuan → Meridian] 15 Dec 2026: systems thinking document logged (`market_intel_systems_thinking_win_at_life_dec2026.md`): eleven plain-language ideas (bottlenecks, leverage points, delays, systems over goals); supports Meridian and Velocity AI training framing and John's daily page design; generic, unverified.

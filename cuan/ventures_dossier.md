@@ -11110,3 +11110,6 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 
 ### Tue 15 Dec 2026 (late): press clippings logged (John, five photos, no note)
 See `market_intel_press_batch_15dec2026.md`. Key: AI and cyber (Weckler, supports the UHL recommendations and LinkedIn post 2), HSE dismissal process (Dear Vicki; board process and succession), Midleton flood scheme delay and cost (Midleton PCC), Volvo EX60 (car search). No action by Cuan.
+
+### Tue 15 Dec 2026 (late): systems thinking document logged (John, five screenshots, no note)
+See `market_intel_systems_thinking_win_at_life_dec2026.md`. Fits the daily page (systems over goals), Noesis bottlenecks, leverage points. No action by Cuan.
