@@ -65,6 +65,8 @@ The pop-up at session start shows only the screen-safe label.
 
 37. [ ] Asterial IP Transfer MOU v3 (Shane) | Draft MOU: Shane assigns Asterial-specific IP within 60 days after his 5 percent shareholding is registered; until then he owns it and the interim licence only starts at registration. John: noted only; do not sign or approve for Asterial. UPDATE 15 Dec: a signed copy dated 2/4/26 (Shane both sides, no witness; extra clause 1.3) also exists: confirm which version is operative and when it was signed; condition (5 percent registered) was not met on 2 Dec; the MOU omits Shane's fee, the carve-out and title limits from 8 Nov. Background: Shane's Founder Statement of Intent (22 Oct 2025, self-signed) says he intends a founder shareholding in exchange for the IP. Before the demo and the raise: confirm share registration, scope (ODIN and Shane's wider IP), independent approval (Shane is sole director and the counterparty), tax, and Matheson's view on timing for investor due diligence.
 
+38. [ ] "When I Die" folder in John's future planning | John likes the idea (Instagram carousel, 15 Dec). Build it into the estate and retirement plan and onto the daily page (a box on page 2). John to review tonight. Irish checklist in `market_intel_when_i_die_folder_dec2026.md`. No account numbers, IBANs or tax numbers in the repo.
+
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
 18. [ ] Watch a podcast | Johnny Baba podcast link he sent.

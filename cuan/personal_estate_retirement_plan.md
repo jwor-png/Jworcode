@@ -714,3 +714,7 @@ revisit)
 - **Points to think through about Ger specifically:** he is a co-holder of Croom Lands with John and a co-owner of the Midleton applicant, so he could have interests of his own in the estate's assets; consider a **co-executor** (Majella or a solicitor or independent professional) so that nobody both sells and buys; his age, health and willingness; successor appointments if he cannot act; whether Majella is also a first-choice attorney and what she wants; what happens to the Noesis shares, Meridian 30%, Croom share and any claims (shares need the constitution and shareholders' agreement to allow transfer; Shane's own continuity item applies to John too).
 - **Do not rely on assumptions:** ask Ger first whether he is willing; nothing is appointed until signed.
 - **Next:** list the questions for the solicitor (not yet instructed); decide whether the will review goes with the personal solvency and estate solicitor already noted in item 3.1; confirm whether a current will exists.
+
+
+## 15 Dec 2026: "When I Die" folder (John likes it; revise tonight)
+See `market_intel_when_i_die_folder_dec2026.md` for the carousel summary and the Irish checklist. To do with John: choose where the physical folder lives, who knows, and which items go in it; keep account numbers, IBANs and tax numbers out of the repo. Add a box to the daily page.

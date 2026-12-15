@@ -11079,3 +11079,8 @@ Edited Jürgen's Draft 3 in place (no notes): recital that Shane owns Shane's IP
 - Cuan flags: priorities item 10 says "San Martino ruled out" but Catherine records it as a possible long-term site owned by MWCF; John Lawler's concept plan (item 35) lists 8 counselling rooms and 3 group rooms against Catherine's 3 therapy and 1 counselling; the brief should reconcile these before it goes to the council.
 - **Google security alert** (11:58 UTC): "You allowed OpenAI access to some of your Google Account data" on jwebborourke@gmail.com. John to confirm whether he did this (an earlier alert on 13 Dec was also unconfirmed); if not, review Google account permissions. It matters because the account holds sensitive mail.
 - Michael O'Driscoll's 10:33 email already logged. Otherwise newsletters and retail mail only. No reply yet from Dave or Shane; no term sheet.
+
+### Tue 15 Dec 2026, afternoon: Asterial and Noesis deal indication; bank account (John)
+- John says Shane now indicates the **deal is agreed** and a **draft term sheet** is expected **before tonight**. Nothing in writing seen by Cuan; no term sheet yet; currency, terms and conditions unconfirmed (SEDCO indication 250 for 30 percent). No commitment without Shane's alignment and Matheson's review; spend only after cleared funds; no personal guarantees.
+- John's focus now: opening the **Noesis business bank account** (AIB). Per Shane's earlier WhatsApp the Noesis signers are Tom, Shane and Pat (two to approve); John is not a Noesis signer; the Noesis and Fabrica forms were not started (John completed only Asterial). John to say what he needs.
+- John liked the "When I Die" folder idea (logged as item 38) and will revise the daily page and plan tonight.
