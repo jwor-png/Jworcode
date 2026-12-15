@@ -61,6 +61,8 @@ The pop-up at session start shows only the screen-safe label.
 
 35. [ ] Foundation concept plan for the new support centre | John Lawler (chairperson, MWCF) emailed 14 Dec 15:36 UTC "Spec", "as discussed", to John and Mairead: "concept plan for Cancer support centre.docx" (rooms: entry and welcome, quiet room, 3 group rooms, 8 counselling rooms, laundry, 4 offices, multipurpose room, kitchen, 4 accessible washrooms). Read it, give John Lawler and Mairead comments, and use it as the brief for the site search (Shannon lead, Moyross oncology campus, others).
 
+36. [ ] Asterial demo commission agreement | Shane gave John a draft Commission and Fee-Sharing Agreement (Demo Engagements) on 14 Dec: 10 percent each of paid Demo Fees to Shane and Diarmuid Hudner (20 percent total); Hudner has signed; Asterial and Shane have not. John: noted only; do not sign or approve for Asterial. Before anyone signs: independent approval (Shane is sole director and a party), check against the hiring plan, investment proceeds outside Demo Fee, tax treatment, Matheson and EY view. Demo to the investors is next week.
+
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
 18. [ ] Watch a podcast | Johnny Baba podcast link he sent.
