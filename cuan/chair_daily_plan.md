@@ -23,7 +23,7 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 **Owed by John (paperwork)**
 - Email Pat Carroll's office for the nine missing CRO numbers, then complete Schedule 1 of the confidentiality deed.
 - Asterial AIB application: awaiting AIB's reply. Book the tracked, signed-for courier of the wet-signed original once you have the named AIB contact and address.
-- Deed (Draft 5) and board resolutions (Asterial, Noesis): confirm who has signed, and chase the rest.
+- Deed (Draft 5): signed by all nine parties on 10 Dec (checked from your photos). Asterial resolution signed by Shane. Noesis resolution: Pat Carroll and Tom Stapleton still to sign. Ask Matheson or Jurgen about the witnessing, the overwritten witness name on page 9, and completing Schedule 1 after signing.
 
 **With Shane (put to him today)**
 - Matheson (term sheet due; investor capital routed through an Irish SPV; dates for the meeting with the investor's representatives): Robert Maloney Derham asked Shane for the asset pack. Pat is to agree fees with Matheson and AML onboarding is pending. Ask: has the term sheet landed, and who attends the investor meeting?
