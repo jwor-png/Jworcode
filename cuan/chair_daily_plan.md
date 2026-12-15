@@ -39,4 +39,4 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 - Shane's will and powers of attorney (item 11).
 
 ## Separate from Shane (do not mix)
-UHL Board Thu 17 Dec 2pm (risk register, Michael and Keith WhatsApp at 9am), AHL (Glynns valuation call, BDO fee note), Mam's heater, Lyons draft.
+UHL Board Thu 17 Dec 2pm (risk register recommendations sent to Dave 15 Dec 11:42 UTC; await his revised register; speak to Shane Felle on succession), AHL (Glynns valuation call, BDO fee note), Mam's heater, Lyons draft.
