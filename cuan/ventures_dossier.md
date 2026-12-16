@@ -11139,3 +11139,6 @@ See `market_intel_canada_digital_disruption_checklist_dec2026.md`. Ties to the U
 
 ### Wed 16 Dec 2026, 12:34 UTC: AIB acknowledgement (John, screenshots)
 - Isabelle Roden (cm.onboarding@aib.ie) replied to John's email: request logged and added to the queue; a team member will pick it up and review as soon as possible; **please do not post the originals until it has been picked up and reviewed first, as you may need to make amendments to the form.** John replied at 12:37 "Thank you, duly noted." So: no courier yet; AIB had not asked for AML documents in this message; John's idea of assembling AML copies (Diarmuid and Shane held in Gmail, Pat, John and Tom to find) is held until AIB asks. Reminder reset for 14:24 UTC.
+
+### Wed 16 Dec 2026, 12:50 UTC priority check (Cuan)
+- Sent mail: (1) 12:43 John to Paul O'Brien (Butler and Co, cc Michael Butler), "Re: Midentalcare Limited (IVL)": "Thank you, I will do so today": a promise to send the detailed answer on his other directorships (S.682 report) today; item 32 now due today. (2) 12:41 John emailed himself at john@noesisgroup.ai "AIB - Tom" with an attachment of about 1 MB (probably Tom Stapleton's AML documents for the AIB file); AML documents are held until AIB asks (see 12:34 note).
