@@ -15,31 +15,31 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 5. What must not go out without Shane's say.
 6. End of day: tell Cuan what happened, so the board and priorities are updated.
 
-## Today: Tue 15 Dec 2026
+## Today: Wed 16 Dec 2026
 **Done overnight (from Gmail)**
-- B1 annual returns (SanCelvio, Zubelsala) and business name forms: you sent your signed forms to Pat on 14 Dec 13:53; Jacquie (Pat Carroll's office) confirmed at 17:07 she has already submitted them to the CRO. Pat's rule for the future: CRO forms must stay as separate PDFs.
-- Shane told Deloitte on 14 Dec (23:46) that Asterial is going with another firm; he invited a January meeting about other group companies.
+- UHL risk register: Dave replied 15 Dec 18:25 UTC (Paul Candon copied) with an updated register and Final key risks report, answering each of the ten points: 1 amended, 2 updated, 3 done, 5 added, 10 included (succession risk now in the register). 4: penetration testing by external consultants is happening today (previous one in March, no major weaknesses found). 6: D&O policy papers attached (a 2026 management liability schedule with a 3.0m euro limit and the policy document). 7: NIS2 legal advice "will follow up". 8: no dates possible; board discussion areas for 2027. 9: noted, detailed review after the Board. You thanked him at 18:58 and sent it to Michael and Keith at 20:14. Board materials are on OnBoard (19:20 UTC). Board Thu 17 Dec, 2pm, Brook Lodge.
+- Google Workspace notice (23:41 UTC): the JWOR Ltd (jwor.ie) account is inactive for 180 days and will be deleted on or after 14 Jan 2027 unless you sign in to the Admin console; export data within 30 days if you want to keep it. Go to admin.google.com directly (do not use email links).
+- HDS monthly statement for Webbor Consultants Limited: account overdue (item 39).
+- Nothing yet from Shane (term sheet), Pat's office (Noesis register of members) or AIB.
 
 **Owed by John (paperwork)**
-- CRO numbers: received from Pat's office 15 Dec (12:33), including Asterial Labs now incorporated. Decide how to complete Schedule 1 of the signed deed (ask Jurgen or Matheson first).
-- Asterial AIB application: awaiting AIB's reply. Book the tracked, signed-for courier of the wet-signed original once you have the named AIB contact and address.
-- Deed signed 10 Dec by all nine parties: filed as done (John, 15 Dec). Noesis resolution left as is, by John's decision.
+- Read Dave's final register and report, and the D&O papers, before Thursday (UHL). Note what he did not accept: dates for the membership and brand agreements (item 8), ownership spread and review dates (item 9, after the Board), NIS2 advice (item 7, to follow).
+- Speak to Shane Felle (remuneration committee chair) on CEO and Chairperson succession before Thursday.
+- Noesis AIB form: pages 11 to 16 need Pat's register of members first (page 11 Shane only, 12 to 16 blank, then page 17).
+- Asterial AIB application: awaiting AIB's reply; book the tracked courier of the original.
+- Malachy: send the plain-English requirements (you told him today).
+- Check the HDS statement and the Google Workspace notice (items 39 and 40).
 
 **With Shane (put to him today)**
-- Matheson (term sheet due; investor capital routed through an Irish SPV; dates for the meeting with the investor's representatives): Robert Maloney Derham asked Shane for the asset pack. Pat is to agree fees with Matheson and AML onboarding is pending. Ask: has the term sheet landed, and who attends the investor meeting?
-- His "two priorities" (not yet seen by Cuan): send the message across.
-- Barber Republic (Neil Dignam, Johnny): outcome of last night's call; no term sheet or fund detail without Shane. Tell Cuan what was said.
-- Asterial board seats: who to approach first from the Sunday candidate sheet.
-
-**Colin's live action sheet (15 Dec):** held. Shane has not read it and told you to disregard it; noted only. Be mindful of who shares what under the deed. Demo to the investors is next week; you will share Shane's demo document.
+- Has the draft term sheet landed? Send it to Matheson before anyone reacts.
+- His "two priorities" (26); Asterial board seats; your part in next week's investor demo.
+- Items 36 and 37 (commission agreement, IP MOU): noted only; do not sign.
 
 **Waiting on others**
-- AIB reply. Matheson (term sheet and asset pack). EY engagement (forward group emails to Cuan).
+- Pat's office (Noesis register of members), AIB reply, Matheson (term sheet), Dave (post-Board review).
 
 **This week, not today**
-- Trademarks for the group brands (owner, clearance first, file before the January launch; Shane to align).
-- Shane's will and powers of attorney (item 11).
-- Asterial AI Academy (new group business raised at the 10 Dec meeting): get Shane's one-line purpose, owner and holding company; add as a proposed box on the group chart.
+- LinkedIn post 2 (governance and guardrails) after post 1. Trademarks for the group brands. Asterial AI Academy: Shane's one-line purpose. When I Die folder (item 38).
 
 ## Separate from Shane (do not mix)
 UHL Board Thu 17 Dec 2pm (risk register recommendations sent to Dave 15 Dec 11:42 UTC; await his revised register; speak to Shane Felle on succession), AHL (Glynns valuation call, BDO fee note), Mam's heater, Lyons draft.

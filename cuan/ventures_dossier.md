@@ -11116,3 +11116,9 @@ See `market_intel_systems_thinking_win_at_life_dec2026.md`. Fits the daily page 
 
 ### Wed 16 Dec 2026, 06:24: Canada Digital Disruption Checklist logged (John, two screenshots, no note)
 See `market_intel_canada_digital_disruption_checklist_dec2026.md`. Ties to the UHL cyber points, the When I Die folder (item 38) and group backup practice. No action by Cuan.
+
+### Wed 16 Dec 2026, 07:15 UTC: overnight email check (Cuan)
+- **Dave Geoghegan replied (15 Dec 18:25 UTC, Paul Candon copied)** with an updated register ("UHL Risk Register Update Dec 26.xlsx"), "Risk Register - Key Risks Report - December 2026 Final.docx" and two D&O papers ("2026 ML Schedule - 3.0m Limit.pdf", "Fin-Lines - ERS - SME - Policy Document 2026-03-26"), with answers in red against each of John's ten points: 1 Amended; 2 Updated; 3 Done; 4 key details included, penetration testing by external consultants carried out "tomorrow" (16 Dec), previous one in March with no major weaknesses; 5 Added; 6 see attached; 7 will follow up; 8 not possible to show dates, active board discussion areas for 2027; 9 noted, detailed review after the Board; 10 Included. John thanked him (18:58, Paul copied) and sent the thread to Michael and Keith (20:14). Cuan has not opened the new attachments; to check: succession wording, the 3.0m euro management liability limit against the 500k euro limit discussed in July, cyber cover.
+- OnBoard: UHL Board materials available (19:20 UTC); John requested a two-factor code at 19:41. Meeting Thu 17 Dec 2:00pm, Brook Lodge, Wicklow.
+- Google Workspace (23:41 UTC): JWOR Ltd, domain jwor.ie, inactive 180 days, deletion on or after 14 Jan 2027 unless an admin signs in; item 40.
+- HDS statement for Webbor Consultants Limited (15 Dec): overdue; item 39. Nothing from Shane, Pat, AIB; no term sheet; otherwise newsletters and retail.

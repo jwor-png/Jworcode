@@ -1,6 +1,6 @@
 # Board: Live Dashboard
 
-**As at Mon 14 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Wed 16 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
 
@@ -9,6 +9,10 @@ Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ 
 - **Tue 15 Dec (logged):** UHL risk register: ten Audit and Risk Committee recommendations sent to Dave (cc Michael, Keith) at 11:42 UTC after Keith and Michael agreed. Awaiting Dave's revised register; Board Thu 17 Dec 2pm. John to speak to Shane Felle on succession.
 
 - **New group idea recorded:** Asterial AI Academy (raised at the 10 Dec group meeting; handwritten on John's printed group chart). Concept stage; owner, holding company and purpose to confirm with Shane.
+
+## Wed 16 Dec
+- **UHL risk register:** Dave answered all ten Committee points on 15 Dec 18:25 UTC with an updated register and Final report (pen test today; D&O papers attached; NIS2 advice to follow; no dates for the agreements; succession included). John to read before the Board Thu 17 Dec 2pm; speak to Shane Felle. Board pack on OnBoard.
+- **New:** Google Workspace JWOR Ltd (jwor.ie) deletion notice (14 Jan 2027); HDS overdue statement (Webbor Consultants Limited); Noesis AIB form waits on Pat's register of members; term sheet from Shane awaited.
 
 ## Mon 14 Dec
 - **Today:** 11:30 Teams, UHL risk register finalisation with Dave (updated December 2026 register received Thu 10 Dec: about 60 risks, seven Red; points list in cuan/scratch; Board Thu 17 Dec 2pm Brook Lodge). CRO numbers received from Pat Carroll's office 15 Dec; Schedule 1 of the signed deed to be decided with advice.
