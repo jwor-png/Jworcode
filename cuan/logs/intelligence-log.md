@@ -1305,3 +1305,5 @@ Photographed advice column: a widow in her seventies wants to leave nothing to a
 [Cuan → Meridian] 15 Dec 2026: press batch logged (`market_intel_press_batch_15dec2026.md`): AI and cyber threats (Weckler; NCSC serious issues 9 to 37), HSE dismissal process (Dear Vicki), Midleton flood scheme cost and delay, Volvo EX60 review. Supports Meridian's AI governance and cyber positioning; reported, unverified.
 
 [Cuan → Meridian] 15 Dec 2026: systems thinking document logged (`market_intel_systems_thinking_win_at_life_dec2026.md`): eleven plain-language ideas (bottlenecks, leverage points, delays, systems over goals); supports Meridian and Velocity AI training framing and John's daily page design; generic, unverified.
+
+[Cuan → Meridian] 16 Dec 2026: Canada's Digital Disruption Checklist logged (`market_intel_canada_digital_disruption_checklist_dec2026.md`): government-style household and finance resilience steps; supports Meridian's cyber and governance content and the UHL cyber recommendations; second-hand source, unverified.

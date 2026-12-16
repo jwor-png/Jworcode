@@ -1,0 +1,16 @@
+# Canada's Digital Disruption Checklist (screenshots from John, 16 Dec 2026, 06:24, no note)
+
+Source: a Threads post by "prepcommandhq" (about 3 hours old at capture; 467 likes, 172 reposts, a prepper account, hashtags #Prepping #CyberAttack #Canada) headed "Canada is advising households to prepare for digital disruptions", plus page 1 of 2 of the checklist itself, which carries the Government of Canada wordmark. Cuan has seen only page 1 of the government document and has not checked it against the Canadian government site. The post's seven-step summary is the account's own wording: keep emergency cash; more than one payment option; back up data offline; print essential documents; family meeting places; backup communications; plan for medical equipment disruption.
+
+## The checklist as shown (page 1 of 2)
+- **Protect your technology:** strong unique passphrases; a password manager; multi-factor authentication on email, banking and other critical accounts; automatic updates; back up important files regularly and test that backups can be restored; an encrypted backup on an external drive stored offline; keep security features (MFA, encryption, device locks) on during a disruption.
+- **Prepare your finances:** more than one payment option (debit, credit, cash); a small amount of emergency cash in small bills; print and store securely bank account information, credit card contact numbers, insurance policy information and recent statements; if a payment or transfer appears to fail, do not repeat it immediately: record the details and verify the status through official channels.
+- **Make a household plan:** an out-of-area contact; written phone numbers; meeting places if phones or internet are down; regular check-in times; backup arrangements for anyone relying on medical devices, refrigerated medications, accessibility technologies or home care services.
+- **Keep essential records available:** printed copies of emergency contacts, medical information, local maps, insurance information, utility account information and service-provider contact details; store records in a safe, accessible place; review and update regularly.
+
+## Ties to John (Cuan's reading)
+- UHL risk register recommendations (cyber, incident response, backup restoration tested, AI-driven attacks) and the Weckler article logged on 15 Dec (`market_intel_press_batch_15dec2026.md`: NCSC serious incidents up from 9 to 37 in ten weeks): a government-style checklist for the household side of the same risk.
+- "When I Die" folder (item 38): the "essential records" and "finances" sections overlap; combine into one personal resilience folder (printed contacts, insurance, accounts list without numbers in the repo).
+- Group practice: tested offline backups of the signed deed, resolutions, CRO papers and AIB forms; "do not repeat a failed payment, verify through official channels" suits the group's AIB payments and any urgent payment request (fraud awareness, BDO fee note verification).
+- Household: Mam's house in Bantry (heating, medical needs), your own home. Irish equivalent guidance has not been checked.
+- Status: logged only; the source is a prepper account relaying a Canadian document; no action by Cuan.

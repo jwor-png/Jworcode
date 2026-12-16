@@ -11113,3 +11113,6 @@ See `market_intel_press_batch_15dec2026.md`. Key: AI and cyber (Weckler, support
 
 ### Tue 15 Dec 2026 (late): systems thinking document logged (John, five screenshots, no note)
 See `market_intel_systems_thinking_win_at_life_dec2026.md`. Fits the daily page (systems over goals), Noesis bottlenecks, leverage points. No action by Cuan.
+
+### Wed 16 Dec 2026, 06:24: Canada Digital Disruption Checklist logged (John, two screenshots, no note)
+See `market_intel_canada_digital_disruption_checklist_dec2026.md`. Ties to the UHL cyber points, the When I Die folder (item 38) and group backup practice. No action by Cuan.
