@@ -71,6 +71,8 @@ The pop-up at session start shows only the screen-safe label.
 
 40. [ ] Google Workspace account JWOR Ltd (jwor.ie) due for deletion | Google notice 15 Dec 23:41 UTC: inactive for 180 days; account deleted on or after 14 Jan 2027 unless John signs in to the Admin console; data export within 30 days if he wants to keep it. Decide whether the jwor.ie account is still needed (jwor@ambrion.ai and other addresses may depend on it); go to admin.google.com directly, not via email links.
 
+41. [ ] UHL: Shane's invoice for AI orchestrations; John's interest | Shane McCarthy (from his Velocity AI address, 16 Dec 08:40 UTC) sent UHL (Paul Candon, Dave Geoghegan, David Shakeshaft; John cc'd) "United Hardware Ltd - Invoice 31 - December 2026" for the Orchestrations (four on-site visits for iterations, upgrades and migration; PDF not opened by Cuan, amount unknown). John is a UHL director and sits on the Audit and Risk Committee and holds 20 percent of Mainly Velocity (Velocity AI) per Pat's 2 Dec schedule. Before Thursday: confirm John's interest in Velocity AI and Ambrion AI is declared and minuted at UHL, do not approve or comment on the invoice as a director, and let UHL management and its own approvals process deal with it.
+
 ## Less pressing
 17. [ ] Small donation | Revolut Pay: Late Late Toy Show appeal.
 18. [ ] Watch a podcast | Johnny Baba podcast link he sent.
