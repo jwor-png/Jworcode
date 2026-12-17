@@ -1,6 +1,6 @@
 # Board: Live Dashboard
 
-**As at Wed 16 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Thu 17 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
 
@@ -9,6 +9,12 @@ Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ 
 - **Tue 15 Dec (logged):** UHL risk register: ten Audit and Risk Committee recommendations sent to Dave (cc Michael, Keith) at 11:42 UTC after Keith and Michael agreed. Awaiting Dave's revised register; Board Thu 17 Dec 2pm. John to speak to Shane Felle on succession.
 
 - **New group idea recorded:** Asterial AI Academy (raised at the 10 Dec group meeting; handwritten on John's printed group chart). Concept stage; owner, holding company and purpose to confirm with Shane.
+
+## Thu 17 Dec
+- **Today:** UHL Board, Brook Lodge, Wicklow: lunch 1pm, meeting 2pm to 5pm. Before it: short meeting with Michael O'Driscoll and Keith Cronin on the Kehoes (Homevalue) draft budget (Michael asked at 21:30 UTC); read Dave's final register and report and the Glantus breach update; speak to Shane Felle on succession; declare interest on Shane's Invoice 31.
+- **Done Wed 16 Dec (logged):** Q23(g) reply sent to Paul O'Brien (14:55 UTC; item 32 done); corrected Noesis AIB application resent to Isabelle Roden (14:42 UTC) and status note to Niall Mackey (two case numbers: CAS-70840-C6K9Q8 and CAS-70541-J5M3L4); AIB review not back, originals held. Noesis role confirmed by John: director and company secretary (10 Nov 2026); informal Group Chairman role not formalised.
+- **Shane (WhatsApp 16:20 UTC):** Asterial advisory board paper (15 AI-generated names, Shane's own shortlist to follow; John: none appeal; Denn then Kiely suggested, Scanlon on hold) and a property idea (East Point Business Park, Dublin 3): no price, entity or funding; no commitment.
+- **Waiting:** AIB review; Pat's register of members; Matheson term sheet; Paul O'Brien follow-up (Q23(f): take advice).
 
 ## Wed 16 Dec
 - **UHL risk register:** Dave answered all ten Committee points on 15 Dec 18:25 UTC with an updated register and Final report (pen test today; D&O papers attached; NIS2 advice to follow; no dates for the agreements; succession included). John to read before the Board Thu 17 Dec 2pm; speak to Shane Felle. Board pack on OnBoard.
