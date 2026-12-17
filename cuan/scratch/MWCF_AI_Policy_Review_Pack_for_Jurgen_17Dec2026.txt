@@ -1,0 +1,119 @@
+COVER NOTE FOR JURGEN
+
+Jurgen, John would like your review of the attached draft AI policy for the Midwest Cancer Foundation (MWCF), a cancer support charity. It is for the General Manager (Mairead) and her staff and volunteers. A separate, short AI governance policy for the Board (including John) is still to be drafted. The draft was prompted by a routine marketing post; nothing of concern. It is written as a general framework for everyone, not as a response to any person. It is an original draft and does not use any other organisation's policy text.
+
+PART 1: NOTES (Cuan, 17 Dec 2026)
+
+Design choices
+- Plain, short staff policy (3 pages) plus Annex A compliance watch list for the General Manager and Board.
+- Green, amber, red guide: green = public, non-confidential drafting and editing; amber = ask the General Manager first (personal data, images or voices of real people, fundraising stories, funding applications, health information, AI note-takers, public chatbots, new tools); red = never (information about people supported, counselling or session notes, safeguarding concerns, donor details, staff matters, passwords, Board papers, partner confidences, AI deciding about a person, invented stories or photos passed off as real).
+- General Manager owns the policy and an AI register (tool, purpose, owner, data allowed, date approved, review date). Only registered tools for Foundation work.
+- Human sign-off by the General Manager or a named delegate before anything public is published. Health information checked against a reliable source or clinical adviser.
+- Label AI-generated content that looks real; tell people when they deal with AI.
+- Short induction and yearly refresher. Same-day incident reporting, no-blame tone; General Manager decides on Data Protection Commission notification with advice and informs the Chairperson.
+- Annual review and whenever the law or tools change.
+
+What is verified and what is not (all dates are from secondary sources, not the legal texts; tagged REPORTED)
+- EU AI Act (Reg 2024/1689) as amended by the Digital Omnibus, Regulation (EU) 2026/1744, in force 27 July 2026: Article 50 transparency applies from 2 Aug 2026 (grace to 2 Dec 2026 for marking by systems already on the market); high-risk Annex III moved to 2 Dec 2027 and Annex I to 2 Aug 2028; prohibitions not postponed.
+- CONFLICT: Article 4 (AI literacy). One source says it was softened to "take measures to support"; another says it is unchanged. Please check the amended text.
+- Minor conflict: sources give 6 or 7 May 2026 for the political deal; Parliament vote reported 16 June 2026, Council 29 June, Official Journal 24 July 2026.
+- Ireland: Regulation of Artificial Intelligence Act 2026 signed 21 July 2026; AI Office of Ireland as central body; 15 national competent authorities (distributed model). I could not find a single enforcement or penalty commencement date. Please check commencement provisions.
+- GDPR: 72-hour breach notification is existing law. The Digital Omnibus (Commission proposal 19 Nov 2025, procedure 2025/0360(COD)) proposes 96 hours and a single high-risk threshold; I could not confirm its current stage, so the draft uses 72 hours.
+- NIS2: not transposed in Ireland; Commission referred Ireland to the CJEU on 8 July 2026; Government approved the National Cyber Security Bill 2026 on 1 Dec 2026. CONFLICT on whether it has been published or introduced (one firm says 11 Dec). Scope for a small charity not checked.
+- Cyber Resilience Act: reporting obligations on manufacturers from 11 Sep 2026; main obligations from 11 Dec 2027. No source describes obligations on ordinary software users.
+- Charity law: annual report and Governance Code compliance record (record kept, not filed; approved by trustees first). I did not confirm the annual report filing deadline. One firm reports charity law changes from 30 Oct 2026; unconfirmed.
+
+Sources used (secondary)
+- https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/
+- https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/
+- https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/
+- https://kdscybersecurity.com/guides/eu-digital-omnibus-ai
+- https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/press-releases/ireland-leads-the-way-in-eu-ai-regulation/
+- https://www.arthurcox.com/knowledge/ireland-publishes-its-national-cyber-security-bill-2026/
+- https://regdossier.eu/nis2-ireland/
+- https://www.whitecase.com/insight-alert/gdpr-under-revision-key-takeaways-from-digital-omnibus-regulation-proposal
+- https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation
+- https://www.charitiesregulator.ie/en/information-for-charities/charities-governance-code
+
+Questions for Jurgen
+1. Is a short acceptable-use policy plus a separate Board policy the right split for a charity of this size?
+2. Are the dates and statements in Annex A accurate? In particular Article 4, Article 50 labelling for charity marketing, and the Irish AI Act commencement.
+3. Data protection: are the DPIA and supplier-contract points right for health and beneficiary data? Anything to add on special category data, safeguarding and consent for photos?
+4. How should AI meeting note-takers and transcription be treated?
+5. Is NIS2 likely to catch the charity, directly or through its suppliers?
+6. Any Charities Regulator or Data Protection Commission guidance that should be cross-referred?
+7. Tone and length for non-technical staff and volunteers.
+
+Not done: Board AI governance policy; Mairead's input; legal advice. Nothing has been sent to anyone.
+
+PART 2: THE DRAFT POLICY (as at 17 Dec 2026)
+
+Midwest Cancer Foundation
+Policy on the Use of Artificial Intelligence by Staff and Volunteers
+DRAFT 1 for discussion with the General Manager. 17 December 2026. Not yet adopted by the Board.
+1. Why we have this policy
+AI tools can save us time, but we look after people who are going through cancer, their families, our donors and our reputation. This policy lets us use AI safely and honestly, and it protects everyone, including you. It is a general framework for all of us.
+2. Who and what it covers
+All staff, volunteers, contractors and Board members acting for the Foundation, on any device, including personal ones. It covers any AI tool: chatbots, writing and image tools, transcription and meeting note-takers, browser add-ons, and AI features built into software we already use.
+3. Our principles
+- People first: protect the people we support and our donors first.
+- A human is responsible: a named person always checks AI output and is accountable for it. AI never decides anything about a person.
+- Honest: we say so when AI has materially shaped what we publish, and we never pass off invented material as real.
+- Lawful: we follow data protection, safeguarding and charity law.
+4. Approved tools and the AI register
+The General Manager keeps a short AI register: each tool, what it is used for, who owns it, what data it may handle, the date approved and the review date. Use only registered tools for Foundation work, and ask before trying a new one. Do not use free or personal accounts for Foundation information. Before a tool is approved, check its terms: our information must not be used to train the tool, and the tool must meet our data protection duties.
+5. Green, amber and red
+* GREEN OK to use (registered tools only) (Public, non-confidential material only): Drafting and editing newsletters, event notices and social posts from public information. Summarising public documents. Brainstorming ideas. Formatting, spelling and spreadsheet formulas. Alt text for images.
+* AMBER Ask the General Manager first (Anything with a higher risk): Any use involving personal data, even if you remove names. Images, voices or videos of real people, or AI-made images of people. Fundraising stories about individuals. Funding applications. Health or medical information. AI note-takers or transcription in any meeting. Any public-facing chatbot. Any new tool.
+* RED Never (Not permitted): Putting information about people we support, their families, counselling or session notes, or safeguarding concerns into any AI tool. Donor personal details and giving history. Staff or volunteer personal or HR matters. Passwords and financial account details. Board papers, minutes and unpublished plans. Confidential information from partners or funders. Using AI to decide anything about an individual. Inventing or composing stories, quotes or photos and presenting them as real.
+
+Rule of thumb: if you would not put it on a public noticeboard, do not put it into an AI tool.
+6. Checking before you use or publish
+- Read every word. AI can invent facts, figures, names, references and quotations.
+- Check anything about health, treatment or services against a reliable source or a clinical adviser before it goes out.
+- Check that images and text do not copy someone else's work and that licences allow our use.
+- Nothing public-facing is published without sign-off by the General Manager or a named delegate.
+7. Being open about AI
+- Label AI-generated images, video or audio, and anything that looks real but is not.
+- Tell people when they are dealing with an AI tool rather than a person.
+- EU rules on AI transparency have applied since 2 August 2026 (see Annex A). The General Manager will take advice on exactly what must be labelled.
+8. Training
+Everyone completes a short induction on this policy before using AI for Foundation work, and a short refresher each year. The General Manager keeps a simple record.
+9. If something goes wrong
+If sensitive information goes into an AI tool, or AI output causes an error or harm, tell the General Manager the same day. Telling us early is always the right thing and will be treated positively. The General Manager will log it, decide whether it must be reported to the Data Protection Commission (the legal time limit can be as short as 72 hours), take advice, and inform the Chairperson.
+10. Roles
+- Everyone: follow this policy, ask when unsure, check everything, report problems.
+- General Manager: owns this policy and the AI register, approves tools and amber uses, arranges training, and handles incidents.
+- Board: oversees AI risk through a separate Board policy and receives an annual report and any serious incident.
+11. Review and breaches
+We review this policy every year and whenever the law or our tools change. Breaches are handled under our existing staff and volunteer procedures. Honest, early reporting is taken into account. Read this policy together with our data protection, safeguarding, social media and volunteer policies.
+Points for the General Manager to settle before adoption: the named delegate for sign-off; the first list of registered tools; who gives clinical or health review; where the register is kept; the existing data protection and safeguarding policies to cross-refer to.
+Annex A: Compliance watch list
+For the General Manager and the Board. As at 17 December 2026. Dates come from published commentary, not from the legal texts, so confirm them with a legal adviser before relying on them. The Foundation is a user of AI tools (a "deployer"), not a developer.
+EU Artificial Intelligence Act (as amended by the Digital Omnibus, in force 27 July 2026)
+* Since 2 Feb 2025: Prohibited AI practices. AI literacy duty (Article 4). | For us: Never use banned practices. Train staff. The Omnibus softened Article 4 to "take measures to support" AI literacy, but sources differ, so treat training as expected.
+* Since 2 Aug 2026: Transparency duties (Article 50): label AI-generated or altered images, video and audio that look real, and tell people when they are dealing with an AI system. | For us: Applies to our marketing and public content now. A short grace period for marking by existing systems ended on 2 Dec 2026.
+* 2 Dec 2027: High-risk AI systems in areas such as employment, education and access to services (Annex III) were postponed to this date. | For us: Relevant only if we use AI to help decide on recruitment, staff, or who receives a service. The policy says: never.
+* 2 Aug 2028: High-risk AI built into regulated products (Annex I). | For us: Not expected to affect us directly.
+* Ireland: Regulation of Artificial Intelligence Act 2026 signed 21 July 2026. AI Office of Ireland is the central body, with 15 sector regulators. | For us: Check how the penalties and enforcement are commenced and which authority would deal with a charity.
+
+Data protection (GDPR)
+* Always: Report a personal data breach to the Data Protection Commission within 72 hours of becoming aware, if it risks people's rights. Tell affected people if the risk is high. | For us: This is why staff must report any AI-related slip the same day. The EU has proposed a longer 96-hour limit (Digital Omnibus, Nov 2025). I could not confirm its status, so use 72 hours.
+* Before any new use: Data protection impact assessment for high-risk use of personal data. Written contracts with AI suppliers who handle personal data. | For us: Health and beneficiary data means any AI tool touching it needs a DPIA and a contract. The policy keeps that data out of AI tools altogether.
+* Always: People can ask what we hold about them, normally answered within one month. | For us: Keep the AI register and records so we can answer.
+
+Cybersecurity
+* Not yet law: NIS2 (EU network and information security rules). Ireland missed the Oct 2024 deadline. The Commission referred Ireland to the EU Court on 8 July 2026. The Government approved the National Cyber Security Bill 2026 on 1 Dec 2026; reports differ on whether it has been published or introduced. | For us: We probably fall outside it as a small charity, but the Board should confirm with advice. If it applies, the Board would have to approve and oversee cyber risk measures.
+* Since 11 Sep 2026: Cyber Resilience Act: manufacturers must report actively exploited vulnerabilities and serious incidents. | For us: Mostly a supplier duty. It means our suppliers should tell us about serious problems. Ask them.
+* 11 Dec 2027: Cyber Resilience Act: main product requirements apply. | For us: Prefer suppliers who can show they comply.
+
+Charity law
+* Every year: File the annual report with the Charities Regulator on time. Trustees approve the Governance Code compliance record at a Board meeting first (the form is kept, not filed). | For us: Add AI and cyber oversight to the compliance record. Confirm the filing deadline with the Regulator. One law firm reports charity law changes from 30 Oct 2026, which I could not confirm.
+
+Our own proposed milestones (for discussion)
+- January 2027: Board adopts this policy and the Board policy; General Manager named as owner.
+- By end January 2027: no-blame list of every AI tool in use, to start the register.
+- By end March 2027: induction for all staff and volunteers.
+- Every quarter: General Manager reports register changes and any incidents.
+- Every December: review the policy; check these dates again.
+- Before 2 Dec 2027: check whether any high-risk use applies, and whether NIS2 has become law.
