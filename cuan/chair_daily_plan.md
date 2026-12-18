@@ -15,32 +15,35 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 5. What must not go out without Shane's say.
 6. End of day: tell Cuan what happened, so the board and priorities are updated.
 
-## Today: Thu 17 Dec 2026
-**UHL Board day:** lunch 1pm, meeting 2pm to 5pm, Brook Lodge, Wicklow (separate from Shane, but it fills the day).
+## Today: Fri 18 Dec 2026
+**Asterial completion target:** 18 Dec was the latest date set for Asterial (accounts open). Your own hope was Friday, otherwise Monday with Asterial first. AIB has not confirmed.
 
 **Done yesterday (from Gmail and the session)**
-- Q23(g) reply sent to Paul O'Brien (14:55 UTC, cc Michael Butler): full list of directorships, Noesis as director and company secretary (10 Nov 2026), Barpat flagged with the 25 Sep 2026 date conflict. Item 32 done. Watch for a follow-up on Q23(f); take solicitor advice before answering.
-- AIB: corrected Noesis application (directors) resent to Isabelle Roden at 14:42 UTC (case CAS-70840-C6K9Q8); status note to Niall Mackey at 14:40 (his reference CAS-70541-J5M3L4: two case numbers, ask Isabelle). No AIB review back yet. Do not courier originals until AIB confirms. Your timetable: Friday if possible, otherwise Monday with Asterial first.
-- Shane, 16:20 to 16:21 UTC: the Asterial advisory board paper (15 AI-generated names; Shane's own shortlist to follow) and a Daft link: "Think we might buy this group of buildings" (East Point Business Park, Dublin 3). No price, entity or funding stated.
-- Adviser research: none of the 15 appeal; Aine Denn first, Dan Kiely second, Patricia Scanlon on hold (new AI Office board). Nothing approved; no approach until Shane's list, an NDA and the IP position.
-- UHL papers: Glantus breach update from Paul Candon (10:15 UTC); Shane's Invoice 31 to UHL (declare Velocity AI and Ambrion AI interest, do not approve); Tim Cahill's forward on the branding agreement (do not ambush Robert); Dave's draft budget for Kehoes (Homevalue) Limited.
-- CRO: account created and three document orders (13:33 to 14:20 UTC) for the Noesis check; check your inbox for the documents.
+- UHL Board, 2pm, Brook Lodge: the Audit and Risk Committee introduction was prepared (two pages, Word and PDF, emailed to you; the longer report and speaking notes kept as backup). Outcome of the meeting not yet logged: tell Cuan what was agreed so the board and priorities can be updated.
+- Cuan notes: Glantus breach (Paul Candon, 16 Dec) is the live cyber issue; ask where the formal Glantus report, the 72-hour data protection position and the pen test results stand. The Zurich policy is D&O cover, not cyber cover.
+- MWCF AI policy: draft for Mairead (staff) plus compliance annex ready; review pack for Jurgen prepared (your copy and paste). A separate Board AI policy still to draft. WhatsApp note to Mairead drafted for you to send yourself.
+- Lyons: Adrian replied (diesel Defender means much higher VRT and no VAT reclaim).
+- Barber Republic: Neil Dignam agrees the funding needs a concrete position from Rob and his US colleagues; Shane copied.
+- No overnight email from AIB, Paul O'Brien, Shane (term sheet) or Pat's office.
 
 **Owed by John (paperwork)**
-- Before the Board: short meeting with Michael O'Driscoll and Keith Cronin on the Kehoes budget (Michael asked at 21:30; you forwarded it with your recommendation at 20:52). Read Dave's final register and report, D&O papers and the Glantus update; speak to Shane Felle on CEO and Chairperson succession; declare your interest on Shane's invoice. OnBoard prep was 66% yesterday.
-- Noesis AIB: page 11 still needs Pat's register of members (not yet received). Delete the scans from the Desktop after AIB confirms.
-- Reply to Dave on the Kehoes and Expert budgets if still needed (Expert not yet run).
+- Reply to Pat Carroll (open since 17 Dec 09:05): which AIB accounts exist, with the exact company names. At present none is confirmed open, so say what is true; no account numbers in email beyond what Pat needs.
+- AIB: check the secure portal for Isabelle's review of both applications and the two case references (CAS-70840-C6K9Q8 and CAS-70541-J5M3L4). Do not courier originals until confirmed.
+- Noesis page 11: Shane's percentage still waits on Pat's register of members. Delete the scans from the Desktop after AIB confirms.
+- UHL: ask Dave for the post-Board follow-ups (pen test results, Glantus report, Expert budget, register alignment). Declare and minute your interest on Shane's Invoice 31 if not done.
+- CRO documents you ordered on 16 Dec: check your inbox and confirm your role at Noesis and the group companies.
 
 **With Shane (put to him today)**
-- Property idea: which entity, what purpose, how funded; no contact with the agent before that.
-- Advisory board paper: who prepared it, when his own shortlist arrives; NDA, IP MOU and commission agreement before any approach (items 36 and 37: noted only, do not sign).
-- Has the draft term sheet landed? Send it to Matheson before anyone reacts. His "two priorities" (26).
+- Draft term sheet: has it landed? Send it to Matheson before anyone reacts.
+- Property idea (East Point, Dublin 3): which entity, purpose and funding; no agent contact first.
+- Advisory board: his own shortlist; who prepared the 15 names; NDA, IP MOU and commission agreement before any approach. Items 36 and 37: do not sign.
+- His two priorities (item 26).
 
 **Waiting on others**
-- AIB review (both applications), Pat's office (register of members), Matheson (term sheet), Paul O'Brien (any follow-up), Dave (post-Board review, Expert budget).
+- AIB review, Pat's office (register of members), Matheson (term sheet), Dave (post-Board review), Jurgen (MWCF policy review), Mairead (policy and note).
 
 **This week, not today**
-- Item 33 (Glynns, Liam): you said early this week; item 27 (Clann Credo, Dominic Mackin); item 21 (date for Wez Pooley, not Thu 17); LinkedIn post 2; trademarks; item 40 (Google Workspace, before 14 Jan 2027); health insurance renewal check (January).
+- Item 33 (Glynns, Liam), item 27 (Clann Credo, Dominic Mackin), item 21 (call date for Wez Pooley), item 40 (Google Workspace by 14 Jan 2027), LinkedIn post 2, health insurance renewal check (January).
 
 ## Separate from Shane (do not mix)
 UHL Board Thu 17 Dec 2pm (risk register recommendations sent to Dave 15 Dec 11:42 UTC; await his revised register; speak to Shane Felle on succession), AHL (Glynns valuation call, BDO fee note), Mam's heater, Lyons draft.
