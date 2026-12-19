@@ -11200,3 +11200,4 @@ See `market_intel_canada_digital_disruption_checklist_dec2026.md`. Ties to the U
 - 18 Dec: Skills assessment (15 Dec) received; saved as cuan/skills_assessment_15Dec2026.md; folded into Chairman's desk (shared design rule; private fit note Skills_Fit_PRIVATE_18Dec2026).
 - 19 Dec: Combined review of Chairman's desk received; revised paper produced; see cuan/chairman_desk_review_19Dec2026.md.
 - 19 Dec evening: Shane asked how Noesis is led operationally; John sees himself leading the group. One-page Group Operational Leader role drafted (cuan/scratch/Group_Operational_Leader_Role_19Dec2026). Open: title, chair split, limits, written service agreement (board-approved without John), not yet sent.
+- 19 Dec evening: Desk B working spec (private, 3 pages) saved in cuan/scratch; John considering; not for sharing.
