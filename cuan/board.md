@@ -1,6 +1,6 @@
 # Board: Live Dashboard
 
-**As at Fri 18 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Sat 19 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
 
@@ -9,6 +9,10 @@ Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ 
 - **Tue 15 Dec (logged):** UHL risk register: ten Audit and Risk Committee recommendations sent to Dave (cc Michael, Keith) at 11:42 UTC after Keith and Michael agreed. Awaiting Dave's revised register; Board Thu 17 Dec 2pm. John to speak to Shane Felle on succession.
 
 - **New group idea recorded:** Asterial AI Academy (raised at the 10 Dec group meeting; handwritten on John's printed group chart). Concept stage; owner, holding company and purpose to confirm with Shane.
+
+## Sat 19 Dec
+- **Today:** weekend. No overnight email from AIB, Shane, Matheson, Dave or Pat's office. Chairman's desk paper finalised (4 pages) for Shane's build. Limerick shows 2027 list and calendar file made; 6pm reminder set.
+- **Waiting:** AIB review (two case references), Pat's register of members and company forms, Matheson term sheet, Dave post-Board, Jurgen on MWCF policy, Mairead.
 
 ## Fri 18 Dec
 - **Today:** latest target for Asterial completion (AIB accounts); AIB review of both applications awaited (two case references); reply to Pat Carroll on bank accounts (open since 17 Dec). Ask Dave for UHL post-Board follow-ups (pen test, Glantus report, 72-hour data protection position, Expert budget, register alignment). Tell Cuan the UHL Board outcome.
