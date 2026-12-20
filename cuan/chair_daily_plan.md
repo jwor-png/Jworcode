@@ -15,26 +15,25 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 5. What must not go out without Shane's say.
 6. End of day: tell Cuan what happened, so the board and priorities are updated.
 
-## Today: Sat 19 Dec 2026
-**Weekend. Nothing fixed in the diary.** No overnight email from AIB, Shane, Matheson, Dave or Pat's office since Pat's two property emails and "shareholdings and paperwork" (18 Dec, 11:38 to 13:30 UTC). Asterial completion (AIB accounts open) was not confirmed on Fri 18 Dec; next realistic date is Monday, Asterial first.
+## Today: Sun 20 Dec 2026
+**Sunday. Nothing fixed in the diary.** No overnight email from AIB, Shane, Matheson, Dave or Pat's office (only newsletters). Shane's note (19 Dec): the Noesis group should come "hopefully just before Christmas once the bank account is active". AIB has not confirmed.
 
 **Done yesterday (from Gmail and the session)**
-- Chairman's desk paper finalised (4 pages, Word and PDF) for Shane's personal intelligence build: role of the chair, transitional work to 31 Jan 2027, five lines, bank relationship kept at senior level. Shadow director question left for later with the group's lawyers.
-- Limerick shows 2027: list and calendar file prepared; reminder to decide set for 6pm today.
-- Pat Carroll (13:30): forms to sign will come one email per company, some need Shane's signature.
+- Shane is happy with the Chairman's briefing. The parallel role is drafted: The Group Leader's Desk (4 pages), and the combined role document (Part 1 two roles, Part 2 the Chairman's briefing). The leadership role is standing with no end date: build, hand over, steward, performed through Noesis Operations (the new 16th company). Nothing sent.
+- Shane sent a skills and plugins questionnaire (six skills and six plugins, up to eight each) and the Noesis Glossary (49 terms). Draft answers prepared for you to review; you send the form yourself. Payments rule recorded: two authorised signatories per company account.
+- Limerick shows 2027 list and calendar file made.
 
 **Owed by John (paperwork)**
 - Reply to Pat Carroll (open since 17 Dec 09:05): which AIB accounts exist, exact company names; say what is true (none confirmed open).
 - AIB: check the portal for Isabelle's review and the two case references (CAS-70840-C6K9Q8, CAS-70541-J5M3L4). Do not courier originals until confirmed.
-- Noesis page 11 percentage waits on Pat's register of members.
-- UHL: ask Dave for post-Board follow-ups (pen test results, Glantus report, 72-hour data protection position, Expert budget, register alignment). Declare and minute your interest on Shane's Invoice 31 if not done. Log the Board outcome with Cuan.
-- CRO documents ordered 16 Dec: confirm your role at Noesis and the group companies.
+- Forms from Pat's office: one email per company, some need Shane's signature. Noesis page 11 percentage waits on the register of members.
+- UHL: ask Dave for the post-Board follow-ups (pen test results, Glantus report, 72-hour data protection position, Expert budget, register alignment). Declare and minute your interest on Shane's Invoice 31 if not done. Log the Board outcome with Cuan.
 
-**With Shane (put to him when the week starts)**
+**With Shane (put to him this week)**
+- The two roles: which one leads Noesis Operations and what it covers.
 - Draft term sheet: has it landed? Send it to Matheson before anyone reacts.
-- East Point idea: which entity, purpose and funding; no agent contact first; no commitment before cleared funds.
-- Advisory board: his own shortlist; NDA, IP MOU and commission agreement before any approach. Items 36 and 37: do not sign.
-- The Chairman's desk paper (his build).
+- East Point idea: which entity, purpose and funding; no commitment before cleared funds.
+- Advisory board shortlist; NDA, IP MOU and commission agreement before any approach. Items 36 and 37: do not sign.
 
 **Waiting on others**
 - AIB review, Pat's office (register of members, forms), Matheson (term sheet), Dave (post-Board), Jurgen (MWCF policy), Mairead.
