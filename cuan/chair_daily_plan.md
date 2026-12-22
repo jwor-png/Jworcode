@@ -21,7 +21,7 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 **Overnight (from Gmail):** no email from AIB, Shane, Matheson, Pat's office or Dave. Still open from yesterday: Paul Dempsey (Addleshaw Goddard) chased you at 16:35 UTC on the AHL "Smyths" matter: motion to join AHL as a third party is before Mullingar Circuit Court on 15 Jan 2027; he wants a call this week or early January and needs the history first. Give him your availability (draft reply offered; do not paste his emails into an AI tool, he warns it may lose privilege). Also: Revenue Sheriffs Office confirmed the warrant is closed out due to your appeal (keep the email).
 
 **Done yesterday (from the session)**
-- Group Leader's Desk revised (plainer, Silicon Valley lens merged into section 1, five lines extended, 14 pt); combined with the Chairman's briefing as Part 2. A further version to add the "build, hand over, steward" wording and the bank point is pending your go-ahead.
+- Group Leader's Desk revised (plainer, Silicon Valley lens merged into section 1, five lines extended, 14 pt); combined with the Chairman's briefing as Part 2. The build, hand over, steward wording is in; Part 2 Safeguards waits for your read.
 - Matheson meeting brief read and logged. Shane's skills and plugins form: draft answers ready once the documents are final.
 
 **Owed by John (paperwork)**
