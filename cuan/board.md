@@ -1,6 +1,6 @@
 # Board: Live Dashboard
 
-**As at Mon 21 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Tue 22 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
 
@@ -9,6 +9,10 @@ Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ 
 - **Tue 15 Dec (logged):** UHL risk register: ten Audit and Risk Committee recommendations sent to Dave (cc Michael, Keith) at 11:42 UTC after Keith and Michael agreed. Awaiting Dave's revised register; Board Thu 17 Dec 2pm. John to speak to Shane Felle on succession.
 
 - **New group idea recorded:** Asterial AI Academy (raised at the 10 Dec group meeting; handwritten on John's printed group chart). Concept stage; owner, holding company and purpose to confirm with Shane.
+
+## Tue 22 Dec
+- **Today:** Matheson meeting outcome (Mon 21 Dec, 4pm) still to be logged by John. AHL: Paul Dempsey (Addleshaw Goddard) chased on the Smyths third-party motion (Mullingar Circuit Court, 15 Jan 2027); wants a call this week or early January. No overnight email from AIB, Shane, Matheson, Pat's office or Dave.
+- **Waiting:** AIB review (two case references), Pat's register of members and forms, Matheson steps and screening view, Dave post-Board, Jurgen on MWCF policy, Mairead.
 
 ## Mon 21 Dec
 - **Today:** 4pm meeting with Matheson (Shane leads; Shane, Tom, Colin, John). John's item: the advisory board. Overnight: Matheson onboarding thread (CDD for Asterial Limited; ownership structure sent by Shane; register of members to follow). No new email from AIB, Pat's office or Dave.
