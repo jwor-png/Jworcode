@@ -15,19 +15,20 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 5. What must not go out without Shane's say.
 6. End of day: tell Cuan what happened, so the board and priorities are updated.
 
-## Today: Wed 23 Dec 2026
-**Matheson meeting (Mon 21 Dec): outcome still to be logged.** Tell Cuan what Matheson committed to, what they need from us, and by when. Cover over Christmas: Matheson availability 24 Dec to 2 Jan was to be confirmed; investor paper (term sheet, demonstration agreement) was expected before the new year.
+## Today: Thu 24 Dec 2026 (Christmas Eve)
+**Matheson meeting (Mon 21 Dec): outcome still to be logged.** Tell Cuan what Matheson committed to, what they need from us, and by when. Their Christmas cover (24 Dec to 2 Jan) was to be confirmed; investor paper (term sheet, demonstration agreement) was expected before the new year. If the term sheet arrives, it goes to Matheson the same hour.
 
-**Overnight (from Gmail):** nothing from AIB, Shane, Matheson, Dave or Paul Dempsey. Still open from yesterday:
-- Pat's office (Walter, 16:34 UTC 22 Dec): two Asterial stock transfer forms to arrange for signature (Noesis to Diarmuid 10 percent, Noesis to Shane 5 percent): Shane signs as transferor, Diarmuid signs on his form, Shane signs below his own name on his. You are not a signatory; scan and return. Before they are signed: Noesis board resolution (you are a Noesis director), consideration and stamp duty (Matheson, EY), then update the Asterial register of members (you are secretary).
-- Paul Dempsey (Addleshaw Goddard), AHL Smyths third-party motion, Mullingar Circuit Court 15 Jan 2027: give him your availability for a call this week or early January.
-- Two scans you signed (Noesis shares confirmation, Asterial shareholders letter) were forwarded by Pat's office; contents not seen by Cuan.
-- Personal: a Startselect account and order were made on 22 Dec (17:20 to 17:24 UTC), after your Transcash question. If a code is for a payment to someone else, do not send it until the payee is verified. Startselect's welcome email shows your password: delete that email and change the password.
+**Overnight (from Gmail):** nothing from AIB, Shane, Matheson, Dave, Pat's office or Paul Dempsey; only Christmas greetings, newsletters and receipts. Still open:
+- Pat Carroll (23 Dec, 11:16 UTC): "Noesis Performance B 2 Percent Agreement v1" to sign in ink, then forward to Shane to sign in ink, then scan and return. You are a party and beneficiary: read it against Pat's signed copy first, check what the percentages and any performance step-up mean, take independent advice, and confirm Shane's alignment. Do not sign yet.
+- Pat's office (Walter, 22 Dec): two Asterial stock transfer forms to arrange for signature (Noesis to Diarmuid 10 percent, Noesis to Shane 5 percent). You are not a signatory. Before they are signed: Noesis board resolution (you are a Noesis director), consideration and stamp duty (Matheson, EY); then update the Asterial register of members (you are secretary).
+- Paul Dempsey (Addleshaw Goddard), AHL Smyths third-party motion, Mullingar Circuit Court 15 Jan 2027: give him your availability for a call, this week or early January.
+- Revolut security alert (23 Dec, 16:21 UTC, new device login): confirm it was you; if not, lock the card, change the passcode and use in-app chat only. A transfer you were expecting had not arrived: contact support through the app, not by any number or link sent to you.
+- Startselect account and order (22 Dec): if a voucher code is for a payment to someone else, do not send it until the payee is verified; delete Startselect's welcome email (it shows your password) and change the password.
 
-**Done yesterday (from the session and Gmail)**
-- AHL directors' fees: you asked Dave on 22 Dec to pay the six directors today; Dave confirmed processing.
+**Done recently (from the session and Gmail)**
+- AHL directors' fees: Dave confirmed processing on 22 Dec.
 - MWCF January board meeting invitation received: Thu 14 Jan 2027, 4pm, Mungret (accept it yourself).
-- AHL 2026 board meetings listed: 22 Apr (Teams), 14 Sep (Teams), 23 Sep (in person, before the AGM).
+- Group Leader's Desk and Chairman's briefing are in one document (10 pages); Part 2 Safeguards waits for your read. Form answers for Shane's skills and plugins questionnaire follow once the documents are final.
 
 **Owed by John (paperwork)**
 - Reply to Pat Carroll (open since 17 Dec 09:05): which AIB accounts exist, exact company names; say what is true (none confirmed open).
@@ -36,16 +37,16 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 - UHL: ask Dave for the post-Board follow-ups (pen test results, Glantus report, 72-hour data protection position, Expert budget, register alignment). Declare and minute your interest on Shane's Invoice 31 if not done. Log the Board outcome with Cuan.
 - AHL: phone Liam at Glynns on the share valuation (promised for early this week). 23 Sep board minutes: confirm they were written up.
 
-**With Shane (put to him this week)**
+**With Shane (put to him after Christmas)**
 - The amounts in the Matheson brief (250 million seed, 550 million Series A) against the earlier plan and your AIB email (35 million): which is right before anything goes to AIB.
-- The 10 percent each for Shane and Diarmuid (item 36, do not sign) and the transfer forms above: independent approval and conflicts. The Deed of Assignment: who signs.
+- The 10 percent each for Shane and Diarmuid (item 36, do not sign), the B shares agreement and the transfer forms: independent approval and conflicts. The Deed of Assignment: who signs.
 - Which role leads Noesis Operations. East Point idea: no commitment before cleared funds.
 
 **Waiting on others**
 - AIB review, Pat's office (register of members, forms), Matheson (steps and screening view in writing), Dave (post-Board), Jurgen (MWCF policy), Mairead.
 
 **Personal, not today's work**
-- Lyons: reply to Adrian (trade-in, finance, delivery, loan car) still open; Evoque recovery price from Arklow; Enterprise Kuga hire running (short fuel range).
+- Lyons: reply to Adrian (trade-in, finance, delivery, loan car) still open; Evoque recovery price from Arklow; Enterprise Kuga hire running (short fuel range). Apple subscriptions started: ChatGPT Plus (renews 21 Jan) and Paramount+ (renews 23 Jan).
 
 **This week, not today**
 - Item 27 (Clann Credo), item 21 (Wez Pooley call date), item 40 (Google Workspace by 14 Jan 2027), LinkedIn posts 3 to 5, health insurance renewal check (January), Limerick shows: Emilio Santoro decide by 30 Dec, Trumpet Tales by 5 Jan.

@@ -1,6 +1,6 @@
 # Board: Live Dashboard
 
-**As at Wed 23 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
+**As at Thu 24 Dec 2026, 07:15.** One line per item: what, status, next action. Organised by the six Operating Creed disciplines (`operating_creed.md`), with Noesis first because it is John's focus. Anything older than 14 days is tagged **[last known date, confirm]**. Full detail lives in `ventures_dossier.md`; the previous full board is archived at `logs/board-archive-2026-11-03.md`.
 
 Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ not started
 
@@ -9,6 +9,10 @@ Key: 🔴 blocked by someone else · 🟡 waiting on John · 🟢 moving · ⚪ 
 - **Tue 15 Dec (logged):** UHL risk register: ten Audit and Risk Committee recommendations sent to Dave (cc Michael, Keith) at 11:42 UTC after Keith and Michael agreed. Awaiting Dave's revised register; Board Thu 17 Dec 2pm. John to speak to Shane Felle on succession.
 
 - **New group idea recorded:** Asterial AI Academy (raised at the 10 Dec group meeting; handwritten on John's printed group chart). Concept stage; owner, holding company and purpose to confirm with Shane.
+
+## Thu 24 Dec
+- **Today:** Christmas Eve. Matheson outcome (21 Dec) still to be logged by John. Signing requests waiting on John: Pat's Noesis Performance B 2 Percent Agreement (read first; do not sign yet), and the two Asterial share transfer forms (check Noesis board approval, consideration and stamp duty first). AHL: Paul Dempsey waiting on John's availability for a call before 15 Jan. Revolut new device login alert (23 Dec) to confirm. No overnight email from AIB, Shane, Matheson, Dave or Pat's office.
+- **Waiting:** AIB review (two case references), Pat's register of members and forms, Matheson steps and screening view, Dave post-Board, Jurgen on MWCF policy, Mairead.
 
 ## Wed 23 Dec
 - **Today:** Matheson outcome (21 Dec) still to be logged by John. Pat's office sent two Asterial share transfer forms to arrange for signature (Noesis to Diarmuid 10 percent, Noesis to Shane 5 percent); check Noesis board approval, consideration and stamp duty first. AHL: Paul Dempsey waiting on John's availability for a call before 15 Jan. MWCF board invitation for 14 Jan to be accepted by John. No overnight email from AIB, Shane, Matheson or Dave.
