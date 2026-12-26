@@ -15,10 +15,10 @@ Standing file. Cuan refreshes the "Today" section each morning (carried in the 0
 5. What must not go out without Shane's say.
 6. End of day: tell Cuan what happened, so the board and priorities are updated.
 
-## Today: Fri 25 Dec 2026 (Christmas Day)
+## Today: Sat 26 Dec 2026 (St Stephen's Day)
 **Matheson meeting (Mon 21 Dec): outcome still to be logged.** Tell Cuan what Matheson committed to, what they need from us, and by when. Their Christmas cover (24 Dec to 2 Jan) was to be confirmed; investor paper (term sheet, demonstration agreement) was expected before the new year. If the term sheet arrives, it goes to Matheson the same hour.
 
-**Overnight (from Gmail):** nothing from AIB, Shane, Matheson, Dave, Pat's office or Paul Dempsey; only Christmas greetings, newsletters and receipts (and an Irish Life Health claim payment notice, personal). Quiet day: nothing needs doing today. Still open, waiting for after Christmas:
+**Overnight (from Gmail):** nothing from AIB, Shane, Matheson, Dave, Pat's office or Paul Dempsey; only newsletters and charity appeals. Quiet day: nothing needs doing today. Still open, waiting for after Christmas:
 - Pat Carroll (23 Dec, 11:16 UTC): "Noesis Performance B 2 Percent Agreement v1" to sign in ink, then forward to Shane to sign in ink, then scan and return. You are a party and beneficiary: read it against Pat's signed copy first, check what the percentages and any performance step-up mean, take independent advice, and confirm Shane's alignment. Do not sign yet.
 - Pat's office (Walter, 22 Dec): two Asterial stock transfer forms to arrange for signature (Noesis to Diarmuid 10 percent, Noesis to Shane 5 percent). You are not a signatory. Before they are signed: Noesis board resolution (you are a Noesis director), consideration and stamp duty (Matheson, EY); then update the Asterial register of members (you are secretary).
 - More signing requests from Pat's office on 24 Dec (Walter): Asterial Labs transfer (Shane signs for Noesis and for Asterial Labs); Praeco AI Media transfers (three: Shane as transferor, each transferee signs); Fabrica share increase signature page (Shane signs and dates); Tairseach AI transfer (Shane and Thomas Weinberg). All via you, none signed. Same checks: Noesis board resolution, consideration, stamp duty, register updates (Matheson, EY). A one-page signing tracker is offered.
